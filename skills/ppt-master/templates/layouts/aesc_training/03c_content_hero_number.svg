@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Roboto, Source Han Sans SC, PingFang SC, Microsoft YaHei, Arial">
+  <rect width="1280" height="720" fill="#F7F9FA"/>
+  <g id="header">
+    <text x="72" y="76" fill="#102B3A" font-size="22" font-weight="600">{{BRAND_LABEL}}</text>
+    <text x="596" y="65" fill="#34454D" font-size="14">1 政策</text>
+    <text x="684" y="65" fill="#34454D" font-size="14">2 需求</text>
+    <rect x="760" y="42" width="84" height="34" fill="#007F86"/>
+    <text x="772" y="65" fill="#F7F9FA" font-size="14" font-weight="600">3 系统</text>
+    <text x="860" y="65" fill="#34454D" font-size="14">4 设备</text>
+    <text x="948" y="65" fill="#34454D" font-size="14">5 方案</text>
+    <text x="1036" y="65" fill="#34454D" font-size="14">6 工程</text>
+    <text x="1124" y="65" fill="#34454D" font-size="14">7 服务</text>
+    <text x="1208" y="100" text-anchor="end" fill="#34454D" font-size="16">{{SECTION_NAME}}</text>
+  </g>
+  <g id="title">
+    <rect x="72" y="116" width="4" height="32" fill="#007F86"/>
+    <text x="92" y="142" fill="#102B3A" font-size="32" font-weight="600">{{PAGE_TITLE}}</text>
+    <text x="72" y="180" fill="#34454D" font-size="20">{{KEY_MESSAGE}}</text>
+    <line x1="72" y1="198" x2="1208" y2="198" stroke="#CFDADD" stroke-width="1"/>
+  </g>
+  <g id="hero-metric">
+    <text x="72" y="258" fill="#102B3A" font-size="24" font-weight="600">{{METRIC_LABEL}}</text>
+    <text x="72" y="360" fill="#007F86" font-size="80" font-weight="700">{{VALUE}}</text>
+    <text x="72" y="404" fill="#34454D" font-size="22">{{UNIT}}</text>
+    <line x1="72" y1="434" x2="600" y2="434" stroke="#CFDADD" stroke-width="1"/>
+    <text x="72" y="476" fill="#34454D" font-size="20">{{BASELINE}}</text>
+    <text x="72" y="514" fill="#34454D" font-size="16">参数口径：额定／可用、交流／直流、测试条件需明确</text>
+  </g>
+  <g id="figure-equipment">
+    <image href="equipment_pcs.png" x="792" y="216" width="300" height="300" preserveAspectRatio="xMidYMid meet"/>
+    <text x="942" y="538" text-anchor="middle" fill="#34454D" font-size="14">PCS 通用外观示意，以项目资料为准</text>
+  </g>
+  <g id="takeaway">
+    <rect x="72" y="558" width="1136" height="56" fill="#DCEBED"/>
+    <rect x="88" y="574" width="4" height="24" fill="#007F86"/>
+    <text x="108" y="594" fill="#102B3A" font-size="20" font-weight="600">参数启示</text>
+    <text x="280" y="594" fill="#34454D" font-size="20">{{IMPLICATION}}</text>
+  </g>
+  <g id="footer">
+    <text x="72" y="648" fill="#34454D" font-size="14">{{SOURCE}}</text>
+    <text x="1208" y="648" text-anchor="end" fill="#34454D" font-size="14">{{PAGE_NUM}}</text>
+  </g>
+</svg>

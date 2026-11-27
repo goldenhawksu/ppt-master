@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Roboto, Source Han Sans SC, PingFang SC, Microsoft YaHei, Arial">
+  <rect width="1280" height="720" fill="#102B3A"/>
+  <g id="header">
+    <text x="72" y="77" fill="#F7F9FA" font-size="24" font-weight="600">{{BRAND_LABEL}}</text>
+    <text x="596" y="65" fill="#AABBC1" font-size="14">1 政策</text>
+    <text x="684" y="65" fill="#AABBC1" font-size="14">2 需求</text>
+    <text x="772" y="65" fill="#AABBC1" font-size="14">3 系统</text>
+    <text x="860" y="65" fill="#AABBC1" font-size="14">4 设备</text>
+    <text x="948" y="65" fill="#AABBC1" font-size="14">5 方案</text>
+    <text x="1036" y="65" fill="#AABBC1" font-size="14">6 工程</text>
+    <text x="1124" y="65" fill="#AABBC1" font-size="14">7 服务</text>
+    <line x1="72" y1="108" x2="1208" y2="108" stroke="#AABBC1" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+  <g id="title">
+    <rect x="72" y="218" width="56" height="6" fill="#007F86"/>
+    <text x="72" y="312" fill="#F7F9FA" font-size="54" font-weight="600">{{THANK_YOU}}</text>
+    <text x="72" y="376" fill="#DCEBED" font-size="26">从理解系统，到做好每一次工程交付</text>
+    <text x="72" y="438" fill="#AABBC1" font-size="20">回顾关键边界 · 讨论现场问题 · 明确下一步行动</text>
+  </g>
+  <g id="circuit-motif">
+    <path d="M976 220 H1152 V460 H976 Z M1000 244 H1128 V436 H1000 Z" fill="none" stroke="#AABBC1" stroke-opacity="0.3" stroke-width="1"/>
+    <path d="M1000 304 H1064 V376 H1128 M1064 304 V244" fill="none" stroke="#DCEBED" stroke-opacity="0.5" stroke-width="1"/>
+    <path d="M952 398 H1024 V422 H1096" fill="none" stroke="#007F86" stroke-width="3"/>
+    <circle cx="1024" cy="398" r="5" fill="#007F86"/>
+    <circle cx="1096" cy="422" r="5" fill="#007F86"/>
+  </g>
+  <g id="footer">
+    <line x1="72" y1="566" x2="1208" y2="566" stroke="#AABBC1" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="72" y="610" fill="#DCEBED" font-size="20">{{CONTACT_INFO}}</text>
+    <text x="72" y="648" fill="#AABBC1" font-size="16">{{DATE}}</text>
+    <text x="1208" y="648" text-anchor="end" fill="#AABBC1" font-size="14">交流 · 复盘 · 持续改进</text>
+  </g>
+</svg>

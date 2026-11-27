@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Roboto, Source Han Sans SC, PingFang SC, Microsoft YaHei, Arial">
+  <rect width="1280" height="720" fill="#102B3A"/>
+  <g id="header">
+    <text x="72" y="76" fill="#F7F9FA" font-size="22" font-weight="600">{{BRAND_LABEL}}</text>
+    <text x="596" y="65" fill="#AABBC1" font-size="14">1 政策</text>
+    <text x="684" y="65" fill="#AABBC1" font-size="14">2 需求</text>
+    <rect x="760" y="42" width="84" height="34" fill="#007F86"/>
+    <text x="772" y="65" fill="#F7F9FA" font-size="14" font-weight="600">3 系统</text>
+    <text x="860" y="65" fill="#AABBC1" font-size="14">4 设备</text>
+    <text x="948" y="65" fill="#AABBC1" font-size="14">5 方案</text>
+    <text x="1036" y="65" fill="#AABBC1" font-size="14">6 工程</text>
+    <text x="1124" y="65" fill="#AABBC1" font-size="14">7 服务</text>
+    <text x="1208" y="104" text-anchor="end" fill="#DCEBED" font-size="16">{{SECTION_NAME}}</text>
+  </g>
+  <g id="title">
+    <text x="72" y="242" fill="#DCEBED" font-size="72" font-weight="600">{{CHAPTER_NUM}}</text>
+    <rect x="72" y="278" width="56" height="6" fill="#007F86"/>
+    <text x="72" y="358" fill="#F7F9FA" font-size="46" font-weight="600">{{CHAPTER_TITLE}}</text>
+    <text x="72" y="416" fill="#DCEBED" font-size="22">{{CHAPTER_DESC}}</text>
+  </g>
+  <g id="learning-objective">
+    <line x1="72" y1="508" x2="1208" y2="508" stroke="#AABBC1" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="72" y="550" fill="#AABBC1" font-size="16">完成本层后，你应能够</text>
+    <text x="72" y="592" fill="#F7F9FA" font-size="24" font-weight="600">{{LEARNING_GOAL}}</text>
+  </g>
+  <!-- 简化层级线框，强调由总体到局部 -->
+  <g id="layer-motif">
+    <path d="M976 216 H1208 V246 H976 Z M1008 270 H1208 V300 H1008 Z M1040 324 H1208 V354 H1040 Z" fill="none" stroke="#AABBC1" stroke-opacity="0.4" stroke-width="1"/>
+    <path d="M952 232 H936 V338 H1024" fill="none" stroke="#007F86" stroke-width="2"/>
+    <circle cx="1024" cy="338" r="4" fill="#007F86"/>
+  </g>
+  <g id="footer">
+    <text x="72" y="648" fill="#AABBC1" font-size="14">从学习目标到工程应用</text>
+    <text x="1208" y="648" text-anchor="end" fill="#AABBC1" font-size="14">{{PAGE_NUM}}</text>
+  </g>
+</svg>

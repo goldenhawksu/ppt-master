@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Roboto, Source Han Sans SC, PingFang SC, Microsoft YaHei, Arial">
+  <rect width="1280" height="720" fill="#F7F9FA"/>
+  <g id="header">
+    <text x="72" y="76" fill="#102B3A" font-size="22" font-weight="600">{{BRAND_LABEL}}</text>
+    <rect x="584" y="42" width="84" height="34" fill="#007F86"/>
+    <text x="596" y="65" fill="#F7F9FA" font-size="14" font-weight="600">1 政策</text>
+    <text x="684" y="65" fill="#34454D" font-size="14">2 需求</text>
+    <text x="772" y="65" fill="#34454D" font-size="14">3 系统</text>
+    <text x="860" y="65" fill="#34454D" font-size="14">4 设备</text>
+    <text x="948" y="65" fill="#34454D" font-size="14">5 方案</text>
+    <text x="1036" y="65" fill="#34454D" font-size="14">6 工程</text>
+    <text x="1124" y="65" fill="#34454D" font-size="14">7 服务</text>
+    <text x="1208" y="100" text-anchor="end" fill="#34454D" font-size="16">{{SECTION_NAME}}</text>
+  </g>
+  <g id="title">
+    <rect x="72" y="116" width="4" height="32" fill="#007F86"/>
+    <text x="92" y="142" fill="#102B3A" font-size="32" font-weight="600">{{PAGE_TITLE}}</text>
+    <text x="72" y="180" fill="#34454D" font-size="20">{{KEY_MESSAGE}}</text>
+    <line x1="72" y1="198" x2="1208" y2="198" stroke="#CFDADD" stroke-width="1"/>
+  </g>
+  <g id="timeline">
+    <text x="72" y="246" fill="#102B3A" font-size="24" font-weight="600">{{CONTENT_AREA}}</text>
+    <line x1="144" y1="358" x2="1104" y2="358" stroke="#AABBC1" stroke-width="1"/>
+    <line x1="144" y1="358" x2="464" y2="358" stroke="#007F86" stroke-width="3"/>
+    <text x="144" y="318" text-anchor="middle" fill="#34454D" font-size="20">{{DATE_1}}</text>
+    <text x="464" y="318" text-anchor="middle" fill="#34454D" font-size="20">{{DATE_2}}</text>
+    <text x="784" y="318" text-anchor="middle" fill="#34454D" font-size="20">{{DATE_3}}</text>
+    <text x="1104" y="318" text-anchor="middle" fill="#34454D" font-size="20">{{DATE_4}}</text>
+    <circle cx="144" cy="358" r="8" fill="#007F86"/>
+    <circle cx="464" cy="358" r="8" fill="#007F86"/>
+    <circle cx="784" cy="358" r="8" fill="#AABBC1"/>
+    <circle cx="1104" cy="358" r="8" fill="#AABBC1"/>
+    <text x="144" y="412" text-anchor="middle" fill="#102B3A" font-size="20" font-weight="600">{{EVENT_1}}</text>
+    <text x="464" y="412" text-anchor="middle" fill="#102B3A" font-size="20" font-weight="600">{{EVENT_2}}</text>
+    <text x="784" y="412" text-anchor="middle" fill="#102B3A" font-size="20" font-weight="600">{{EVENT_3}}</text>
+    <text x="1104" y="412" text-anchor="middle" fill="#102B3A" font-size="20" font-weight="600">{{EVENT_4}}</text>
+    <text x="144" y="450" text-anchor="middle" fill="#34454D" font-size="18">发布／修订</text>
+    <text x="464" y="450" text-anchor="middle" fill="#34454D" font-size="18">适用范围变化</text>
+    <text x="784" y="450" text-anchor="middle" fill="#34454D" font-size="18">技术要求更新</text>
+    <text x="1104" y="450" text-anchor="middle" fill="#34454D" font-size="18">工程落实节点</text>
+    <text x="72" y="520" fill="#34454D" font-size="14">时间轴示例：替换真实日期并按时间间距重排节点；未确认日期明确标注待核验</text>
+  </g>
+  <g id="takeaway">
+    <rect x="72" y="558" width="1136" height="56" fill="#DCEBED"/>
+    <rect x="88" y="574" width="4" height="24" fill="#007F86"/>
+    <text x="108" y="594" fill="#102B3A" font-size="20" font-weight="600">政策启示</text>
+    <text x="280" y="594" fill="#34454D" font-size="20">{{TAKEAWAY}}</text>
+  </g>
+  <g id="footer">
+    <text x="72" y="648" fill="#34454D" font-size="14">{{SOURCE}}</text>
+    <text x="1208" y="648" text-anchor="end" fill="#34454D" font-size="14">{{PAGE_NUM}}</text>
+  </g>
+</svg>

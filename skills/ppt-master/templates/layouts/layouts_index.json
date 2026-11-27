@@ -34,6 +34,16 @@
       "work-package"
     ]
   },
+  "aesc_training": {
+    "summary": "面向储能项目、工程与服务人员的工业科技培训模板，采用咨询式信息设计、分层导航与优先生图的设备插图。",
+    "keywords": [
+      "储能培训",
+      "工程服务",
+      "多层导航",
+      "设备生图",
+      "咨询式信息图"
+    ]
+  },
   "ai_ops": {
     "summary": "Telecom AI operations architecture, IT system overviews, digital transformation proposals, smart infrastructure reports.",
     "keywords": [

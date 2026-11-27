@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Roboto, Source Han Sans SC, PingFang SC, Microsoft YaHei, Arial">
+  <rect width="1280" height="720" fill="#102B3A"/>
+  <!-- 固定导航示例，按实际培训目录修改 -->
+  <g id="header">
+    <text x="72" y="77" fill="#F7F9FA" font-size="24" font-weight="600">{{BRAND_LABEL}}</text>
+    <text x="596" y="65" fill="#AABBC1" font-size="14">1 政策</text>
+    <text x="684" y="65" fill="#AABBC1" font-size="14">2 需求</text>
+    <text x="772" y="65" fill="#AABBC1" font-size="14">3 系统</text>
+    <text x="860" y="65" fill="#AABBC1" font-size="14">4 设备</text>
+    <text x="948" y="65" fill="#AABBC1" font-size="14">5 方案</text>
+    <text x="1036" y="65" fill="#AABBC1" font-size="14">6 工程</text>
+    <text x="1124" y="65" fill="#AABBC1" font-size="14">7 服务</text>
+    <line x1="72" y1="108" x2="1208" y2="108" stroke="#AABBC1" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+  <g id="title">
+    <rect x="72" y="196" width="56" height="6" fill="#007F86"/>
+    <text x="72" y="258" fill="#DCEBED" font-size="18" letter-spacing="3">储能系统 · 工程与服务培训</text>
+    <text x="72" y="350" fill="#F7F9FA" font-size="54" font-weight="600">{{TITLE}}</text>
+    <text x="72" y="410" fill="#DCEBED" font-size="24">{{SUBTITLE}}</text>
+  </g>
+  <!-- 抽象电气线框，不代表具体设备或施工接线 -->
+  <g id="circuit-motif">
+    <path d="M912 192 H1152 V476 H912 Z M936 216 H1128 V452 H936 Z" fill="none" stroke="#AABBC1" stroke-opacity="0.3" stroke-width="1"/>
+    <path d="M936 268 H1000 V326 H1072 V394 H1128 M1000 268 V216 M1072 326 H1128" fill="none" stroke="#DCEBED" stroke-opacity="0.55" stroke-width="1"/>
+    <path d="M912 394 H984 V430 H1072" fill="none" stroke="#007F86" stroke-width="3"/>
+    <circle cx="984" cy="394" r="5" fill="#007F86"/>
+    <circle cx="1072" cy="430" r="5" fill="#007F86"/>
+  </g>
+  <g id="footer">
+    <line x1="72" y1="566" x2="1208" y2="566" stroke="#AABBC1" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="72" y="610" fill="#F7F9FA" font-size="20">{{AUTHOR}}</text>
+    <text x="72" y="648" fill="#AABBC1" font-size="16">{{DATE}}</text>
+    <text x="1208" y="648" text-anchor="end" fill="#AABBC1" font-size="14">理解系统 · 明确边界 · 落实交付</text>
+  </g>
+</svg>

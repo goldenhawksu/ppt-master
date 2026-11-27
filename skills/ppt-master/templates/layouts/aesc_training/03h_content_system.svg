@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Roboto, Source Han Sans SC, PingFang SC, Microsoft YaHei, Arial">
+  <rect width="1280" height="720" fill="#F7F9FA"/>
+  <g id="header">
+    <text x="72" y="76" fill="#102B3A" font-size="22" font-weight="600">{{BRAND_LABEL}}</text>
+    <text x="596" y="65" fill="#34454D" font-size="14">1 政策</text>
+    <text x="684" y="65" fill="#34454D" font-size="14">2 需求</text>
+    <rect x="760" y="42" width="84" height="34" fill="#007F86"/>
+    <text x="772" y="65" fill="#F7F9FA" font-size="14" font-weight="600">3 系统</text>
+    <text x="860" y="65" fill="#34454D" font-size="14">4 设备</text>
+    <text x="948" y="65" fill="#34454D" font-size="14">5 方案</text>
+    <text x="1036" y="65" fill="#34454D" font-size="14">6 工程</text>
+    <text x="1124" y="65" fill="#34454D" font-size="14">7 服务</text>
+    <text x="1208" y="100" text-anchor="end" fill="#34454D" font-size="16">{{SECTION_NAME}}</text>
+  </g>
+  <g id="title">
+    <rect x="72" y="116" width="4" height="32" fill="#007F86"/>
+    <text x="92" y="142" fill="#102B3A" font-size="32" font-weight="600">{{PAGE_TITLE}}</text>
+    <text x="72" y="180" fill="#34454D" font-size="20">{{KEY_MESSAGE}}</text>
+    <line x1="72" y1="198" x2="1208" y2="198" stroke="#CFDADD" stroke-width="1"/>
+  </g>
+  <g id="control-layer">
+    <text x="72" y="234" fill="#102B3A" font-size="22" font-weight="600">{{CONTENT_AREA}}</text>
+    <rect x="432" y="248" width="512" height="40" fill="#DCEBED" stroke="#CFDADD" stroke-width="1"/>
+    <text x="688" y="275" text-anchor="middle" fill="#102B3A" font-size="18">EMS · 监控与协调功能层</text>
+    <path d="M464 288 V302 H176 V316 M688 288 V302 H512 V316" fill="none" stroke="#102B3A" stroke-width="1" stroke-dasharray="5 4"/>
+  </g>
+  <g id="figure-devices">
+    <image href="equipment_battery_cabinet.png" x="96" y="316" width="160" height="160" preserveAspectRatio="xMidYMid meet"/>
+    <image href="equipment_pcs.png" x="432" y="316" width="160" height="160" preserveAspectRatio="xMidYMid meet"/>
+    <image href="equipment_transformer.png" x="784" y="316" width="160" height="160" preserveAspectRatio="xMidYMid meet"/>
+    <text x="176" y="500" text-anchor="middle" fill="#102B3A" font-size="20" font-weight="600">电池系统</text>
+    <text x="176" y="526" text-anchor="middle" fill="#34454D" font-size="16">含 BMS 管理功能</text>
+    <text x="512" y="500" text-anchor="middle" fill="#102B3A" font-size="20" font-weight="600">PCS</text>
+    <text x="512" y="526" text-anchor="middle" fill="#34454D" font-size="16">交直流能量转换</text>
+    <text x="864" y="500" text-anchor="middle" fill="#102B3A" font-size="20" font-weight="600">变压器</text>
+    <text x="864" y="526" text-anchor="middle" fill="#34454D" font-size="16">按项目电压等级选配</text>
+    <rect x="1056" y="360" width="152" height="64" fill="#DCEBED" stroke="#CFDADD" stroke-width="1"/>
+    <text x="1132" y="399" text-anchor="middle" fill="#102B3A" font-size="20">并网点／负载</text>
+  </g>
+  <g id="energy-path">
+    <line x1="280" y1="396" x2="408" y2="396" stroke="#007F86" stroke-width="3"/>
+    <polygon points="280,396 290,390 290,402" fill="#007F86"/>
+    <polygon points="408,396 398,390 398,402" fill="#007F86"/>
+    <text x="344" y="374" text-anchor="middle" fill="#34454D" font-size="16">DC 双向</text>
+    <line x1="616" y1="396" x2="760" y2="396" stroke="#007F86" stroke-width="3"/>
+    <polygon points="616,396 626,390 626,402" fill="#007F86"/>
+    <polygon points="760,396 750,390 750,402" fill="#007F86"/>
+    <text x="688" y="374" text-anchor="middle" fill="#34454D" font-size="16">AC 双向</text>
+    <line x1="968" y1="396" x2="1032" y2="396" stroke="#007F86" stroke-width="3"/>
+    <polygon points="968,396 978,390 978,402" fill="#007F86"/>
+    <polygon points="1032,396 1022,390 1022,402" fill="#007F86"/>
+  </g>
+  <g id="takeaway">
+    <rect x="72" y="558" width="1136" height="56" fill="#DCEBED"/>
+    <rect x="88" y="574" width="4" height="24" fill="#007F86"/>
+    <text x="108" y="594" fill="#102B3A" font-size="20" font-weight="600">系统启示</text>
+    <text x="280" y="594" fill="#34454D" font-size="20">{{TAKEAWAY}}</text>
+  </g>
+  <g id="footer">
+    <text x="72" y="630" fill="#34454D" font-size="14">功能示意：青绿实线为能量路径，深蓝虚线为控制联系；省略开关保护等设备，不作施工接线依据</text>
+    <text x="72" y="648" fill="#34454D" font-size="14">{{SOURCE}}</text>
+    <text x="1208" y="648" text-anchor="end" fill="#34454D" font-size="14">{{PAGE_NUM}}</text>
+  </g>
+</svg>

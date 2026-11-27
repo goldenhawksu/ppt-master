@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Inter, Roboto, Source Han Sans SC, PingFang SC, Microsoft YaHei, Arial">
+  <rect width="1280" height="720" fill="#F7F9FA"/>
+  <g id="header">
+    <text x="72" y="76" fill="#102B3A" font-size="22" font-weight="600">{{BRAND_LABEL}}</text>
+    <text x="596" y="65" fill="#34454D" font-size="14">1 政策</text>
+    <text x="684" y="65" fill="#34454D" font-size="14">2 需求</text>
+    <text x="772" y="65" fill="#34454D" font-size="14">3 系统</text>
+    <text x="860" y="65" fill="#34454D" font-size="14">4 设备</text>
+    <text x="948" y="65" fill="#34454D" font-size="14">5 方案</text>
+    <text x="1036" y="65" fill="#34454D" font-size="14">6 工程</text>
+    <text x="1124" y="65" fill="#34454D" font-size="14">7 服务</text>
+    <line x1="596" y1="80" x2="1208" y2="80" stroke="#CFDADD" stroke-width="1"/>
+  </g>
+  <g id="title">
+    <text x="72" y="146" fill="#102B3A" font-size="36" font-weight="600">培训地图</text>
+    <text x="72" y="184" fill="#34454D" font-size="20">从外部要求到现场行动，逐层建立系统理解</text>
+    <text x="184" y="224" fill="#34454D" font-size="14">章节主题</text>
+    <text x="680" y="224" fill="#34454D" font-size="14">本层学习目标</text>
+  </g>
+  <g id="training-map">
+    <text x="104" y="270" fill="#007F86" font-size="22" font-weight="600">01</text>
+    <text x="184" y="270" fill="#102B3A" font-size="20">{{TOC_ITEM_1_TITLE}}</text>
+    <text x="680" y="270" fill="#34454D" font-size="18">{{TOC_ITEM_1_DESC}}</text>
+    <line x1="72" y1="288" x2="1208" y2="288" stroke="#CFDADD" stroke-width="1"/>
+    <text x="104" y="320" fill="#007F86" font-size="22" font-weight="600">02</text>
+    <text x="184" y="320" fill="#102B3A" font-size="20">{{TOC_ITEM_2_TITLE}}</text>
+    <text x="680" y="320" fill="#34454D" font-size="18">{{TOC_ITEM_2_DESC}}</text>
+    <line x1="72" y1="338" x2="1208" y2="338" stroke="#CFDADD" stroke-width="1"/>
+    <text x="104" y="370" fill="#007F86" font-size="22" font-weight="600">03</text>
+    <text x="184" y="370" fill="#102B3A" font-size="20">{{TOC_ITEM_3_TITLE}}</text>
+    <text x="680" y="370" fill="#34454D" font-size="18">{{TOC_ITEM_3_DESC}}</text>
+    <line x1="72" y1="388" x2="1208" y2="388" stroke="#CFDADD" stroke-width="1"/>
+    <text x="104" y="420" fill="#007F86" font-size="22" font-weight="600">04</text>
+    <text x="184" y="420" fill="#102B3A" font-size="20">{{TOC_ITEM_4_TITLE}}</text>
+    <text x="680" y="420" fill="#34454D" font-size="18">{{TOC_ITEM_4_DESC}}</text>
+    <line x1="72" y1="438" x2="1208" y2="438" stroke="#CFDADD" stroke-width="1"/>
+    <text x="104" y="470" fill="#007F86" font-size="22" font-weight="600">05</text>
+    <text x="184" y="470" fill="#102B3A" font-size="20">{{TOC_ITEM_5_TITLE}}</text>
+    <text x="680" y="470" fill="#34454D" font-size="18">{{TOC_ITEM_5_DESC}}</text>
+    <line x1="72" y1="488" x2="1208" y2="488" stroke="#CFDADD" stroke-width="1"/>
+    <text x="104" y="520" fill="#007F86" font-size="22" font-weight="600">06</text>
+    <text x="184" y="520" fill="#102B3A" font-size="20">{{TOC_ITEM_6_TITLE}}</text>
+    <text x="680" y="520" fill="#34454D" font-size="18">{{TOC_ITEM_6_DESC}}</text>
+    <line x1="72" y1="538" x2="1208" y2="538" stroke="#CFDADD" stroke-width="1"/>
+    <text x="104" y="570" fill="#007F86" font-size="22" font-weight="600">07</text>
+    <text x="184" y="570" fill="#102B3A" font-size="20">{{TOC_ITEM_7_TITLE}}</text>
+    <text x="680" y="570" fill="#34454D" font-size="18">{{TOC_ITEM_7_DESC}}</text>
+  </g>
+  <g id="footer">
+    <line x1="72" y1="618" x2="1208" y2="618" stroke="#CFDADD" stroke-width="1"/>
+    <text x="72" y="648" fill="#34454D" font-size="14">目录为可编辑示例，按实际课程删减章节并同步导航</text>
+    <text x="1208" y="648" text-anchor="end" fill="#34454D" font-size="14">{{PAGE_NUM}}</text>
+  </g>
+</svg>
