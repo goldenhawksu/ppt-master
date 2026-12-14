@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <g id="header">
+    <text x="54" y="25" fill="#1A1818" font-size="18" font-weight="bold">远景动力</text>
+    <text x="480" y="24" text-anchor="middle" fill="#9B9B9B" font-size="12">aesc-group.com</text>
+    <text x="906" y="24" text-anchor="middle" fill="#9B9B9B" font-size="12">document level : confidential</text>
+    <text x="1232" y="23" text-anchor="end" fill="#9B9B9B" font-size="11">{{PAGE_NUM}}</text>
+    <line x1="320" y1="0" x2="320" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="1172" y1="0" x2="1172" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="0" y1="36" x2="1280" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+  </g>
+  <g id="logo">
+    <image href="logo_aesc_cts.png" x="1050" y="40" width="182" height="26" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <g id="title">
+    <text x="56" y="62" fill="#0F172A" font-size="28" font-weight="bold">{{PAGE_TITLE}}</text>
+    <text x="620" y="62" fill="#64748B" font-size="14">{{SUBTITLE}}</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="#0F172A" stroke-width="1.2"/>
+  </g>
+  <g id="toc-list">
+    <text x="56" y="176" fill="#0F243E" font-size="26" font-weight="bold">01</text>
+    <text x="144" y="176" fill="#0F172A" font-size="20" font-weight="bold">{{TOC_ITEM_1_TITLE}}</text>
+    <text x="620" y="176" fill="#64748B" font-size="14">{{TOC_ITEM_1_DESC}}</text>
+    <line x1="56" y1="206" x2="1224" y2="206" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="56" y="288" fill="#10A37F" font-size="26" font-weight="bold">02</text>
+    <text x="144" y="288" fill="#0F172A" font-size="20" font-weight="bold">{{TOC_ITEM_2_TITLE}}</text>
+    <text x="620" y="288" fill="#64748B" font-size="14">{{TOC_ITEM_2_DESC}}</text>
+    <line x1="56" y1="318" x2="1224" y2="318" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="56" y="400" fill="#4A7EAF" font-size="26" font-weight="bold">03</text>
+    <text x="144" y="400" fill="#0F172A" font-size="20" font-weight="bold">{{TOC_ITEM_3_TITLE}}</text>
+    <text x="620" y="400" fill="#64748B" font-size="14">{{TOC_ITEM_3_DESC}}</text>
+    <line x1="56" y1="430" x2="1224" y2="430" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="56" y="512" fill="#D5862D" font-size="26" font-weight="bold">04</text>
+    <text x="144" y="512" fill="#0F172A" font-size="20" font-weight="bold">{{TOC_ITEM_4_TITLE}}</text>
+    <text x="620" y="512" fill="#64748B" font-size="14">{{TOC_ITEM_4_DESC}}</text>
+    <line x1="56" y1="542" x2="1224" y2="542" stroke="#E2E8F0" stroke-width="1"/>
+  </g>
+  <g id="toc-note">
+    <text x="56" y="606" fill="#94A3B8" font-size="11">目录页为可编辑示例，按实际汇报结构增减条目</text>
+  </g>
+</svg>

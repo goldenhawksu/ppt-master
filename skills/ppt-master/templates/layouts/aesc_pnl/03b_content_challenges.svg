@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <g id="header">
+    <text x="54" y="25" fill="#1A1818" font-size="18" font-weight="bold">远景动力</text>
+    <text x="480" y="24" text-anchor="middle" fill="#9B9B9B" font-size="12">aesc-group.com</text>
+    <text x="906" y="24" text-anchor="middle" fill="#9B9B9B" font-size="12">document level : confidential</text>
+    <text x="1232" y="23" text-anchor="end" fill="#9B9B9B" font-size="11">{{PAGE_NUM}}</text>
+    <line x1="320" y1="0" x2="320" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="1172" y1="0" x2="1172" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="0" y1="36" x2="1280" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+  </g>
+  <g id="logo">
+    <image href="logo_aesc_cts.png" x="1050" y="40" width="182" height="26" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <g id="title">
+    <text x="56" y="62" fill="#0F172A" font-size="28" font-weight="bold">{{PAGE_TITLE}}</text>
+    <text x="620" y="62" fill="#64748B" font-size="14">{{SUBTITLE}}</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="#0F172A" stroke-width="1.2"/>
+  </g>
+
+
+  <g id="pain-chip-strip">
+    <rect x="56" y="96" width="88" height="30" rx="6" fill="#0F243E"/>
+    <text x="100" y="116" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="bold">四大痛点</text>
+    <rect x="152" y="96" width="262" height="30" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="172" cy="111" r="9" fill="#0F243E"/>
+    <text x="172" y="115" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">1</text>
+    <text x="188" y="115" fill="#1F2937" font-size="11.5">{{CHIP_1}}</text>
+    <rect x="422" y="96" width="262" height="30" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="442" cy="111" r="9" fill="#10A37F"/>
+    <text x="442" y="115" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">2</text>
+    <text x="458" y="115" fill="#1F2937" font-size="11.5">{{CHIP_2}}</text>
+    <rect x="692" y="96" width="262" height="30" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="712" cy="111" r="9" fill="#4A7EAF"/>
+    <text x="712" y="115" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">3</text>
+    <text x="728" y="115" fill="#1F2937" font-size="11.5">{{CHIP_3}}</text>
+    <rect x="962" y="96" width="262" height="30" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="982" cy="111" r="9" fill="#D5862D"/>
+    <text x="982" y="115" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">4</text>
+    <text x="998" y="115" fill="#1F2937" font-size="11.5">{{CHIP_4}}</text>
+  </g>
+
+  <g id="card-challenge-1">
+    <rect x="56" y="140" width="576" height="225" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+    <circle cx="90" cy="167" r="10" fill="#0F243E"/>
+    <text x="90" y="171" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">1</text>
+    <text x="108" y="173" fill="#0F172A" font-size="15" font-weight="bold">{{CARD_1_TITLE}}</text>
+    <rect x="516" y="156" width="96" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="564" y="171" text-anchor="middle" fill="#4D5361" font-size="10.5">{{CARD_1_TAG}}</text>
+    <rect x="76" y="188" width="536" height="163" rx="8" fill="#F4F7FA"/>
+    <rect x="94" y="204" width="76" height="22" rx="11" fill="#C00000"/>
+    <text x="132" y="219" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">核心痛点</text>
+    <text x="182" y="219" fill="#0F172A" font-size="12.5" font-weight="bold">{{CARD_1_PAIN}}</text>
+    <rect x="94" y="234" width="76" height="22" rx="11" fill="#0F243E"/>
+    <text x="132" y="249" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">破局路径</text>
+    <text x="182" y="249" fill="#1F2937" font-size="12.5">① {{CARD_1_PATH_1}}</text>
+    <text x="182" y="273" fill="#1F2937" font-size="12.5">② {{CARD_1_PATH_2}}</text>
+    <text x="182" y="297" fill="#1F2937" font-size="12.5">③ {{CARD_1_PATH_3}}</text>
+    <text x="182" y="321" fill="#1F2937" font-size="12.5">④ {{CARD_1_PATH_4}}</text>
+  </g>
+
+  <g id="card-challenge-2">
+    <rect x="648" y="140" width="576" height="225" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+    <circle cx="682" cy="167" r="10" fill="#0F243E"/>
+    <text x="682" y="171" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">2</text>
+    <text x="700" y="173" fill="#0F172A" font-size="15" font-weight="bold">{{CARD_2_TITLE}}</text>
+    <rect x="1108" y="156" width="96" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="1156" y="171" text-anchor="middle" fill="#4D5361" font-size="10.5">{{CARD_2_TAG}}</text>
+    <rect x="668" y="188" width="536" height="163" rx="8" fill="#F4F7FA"/>
+    <rect x="686" y="204" width="76" height="22" rx="11" fill="#C00000"/>
+    <text x="724" y="219" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">核心痛点</text>
+    <text x="774" y="219" fill="#0F172A" font-size="12.5" font-weight="bold">{{CARD_2_PAIN}}</text>
+    <rect x="686" y="234" width="76" height="22" rx="11" fill="#0F243E"/>
+    <text x="724" y="249" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">破局路径</text>
+    <text x="774" y="249" fill="#1F2937" font-size="12.5">① {{CARD_2_PATH_1}}</text>
+    <text x="774" y="273" fill="#1F2937" font-size="12.5">② {{CARD_2_PATH_2}}</text>
+    <text x="774" y="297" fill="#1F2937" font-size="12.5">③ {{CARD_2_PATH_3}}</text>
+    <text x="774" y="321" fill="#1F2937" font-size="12.5">④ {{CARD_2_PATH_4}}</text>
+  </g>
+
+  <g id="card-challenge-3">
+    <rect x="56" y="379" width="576" height="225" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+    <circle cx="90" cy="406" r="10" fill="#0F243E"/>
+    <text x="90" y="410" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">3</text>
+    <text x="108" y="412" fill="#0F172A" font-size="15" font-weight="bold">{{CARD_3_TITLE}}</text>
+    <rect x="516" y="395" width="96" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="564" y="410" text-anchor="middle" fill="#4D5361" font-size="10.5">{{CARD_3_TAG}}</text>
+    <rect x="76" y="427" width="536" height="163" rx="8" fill="#F4F7FA"/>
+    <rect x="94" y="443" width="76" height="22" rx="11" fill="#C00000"/>
+    <text x="132" y="458" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">核心痛点</text>
+    <text x="182" y="458" fill="#0F172A" font-size="12.5" font-weight="bold">{{CARD_3_PAIN}}</text>
+    <rect x="94" y="473" width="76" height="22" rx="11" fill="#0F243E"/>
+    <text x="132" y="488" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">破局路径</text>
+    <text x="182" y="488" fill="#1F2937" font-size="12.5">① {{CARD_3_PATH_1}}</text>
+    <text x="182" y="512" fill="#1F2937" font-size="12.5">② {{CARD_3_PATH_2}}</text>
+    <text x="182" y="536" fill="#1F2937" font-size="12.5">③ {{CARD_3_PATH_3}}</text>
+    <text x="182" y="560" fill="#1F2937" font-size="12.5">④ {{CARD_3_PATH_4}}</text>
+  </g>
+
+  <g id="card-challenge-4">
+    <rect x="648" y="379" width="576" height="225" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1"/>
+    <circle cx="682" cy="406" r="10" fill="#0F243E"/>
+    <text x="682" y="410" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="bold">4</text>
+    <text x="700" y="412" fill="#0F172A" font-size="15" font-weight="bold">{{CARD_4_TITLE}}</text>
+    <rect x="1108" y="395" width="96" height="22" rx="11" fill="#F1F5F9"/>
+    <text x="1156" y="410" text-anchor="middle" fill="#4D5361" font-size="10.5">{{CARD_4_TAG}}</text>
+    <rect x="668" y="427" width="536" height="163" rx="8" fill="#F4F7FA"/>
+    <rect x="686" y="443" width="76" height="22" rx="11" fill="#C00000"/>
+    <text x="724" y="458" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">核心痛点</text>
+    <text x="774" y="458" fill="#0F172A" font-size="12.5" font-weight="bold">{{CARD_4_PAIN}}</text>
+    <rect x="686" y="473" width="76" height="22" rx="11" fill="#0F243E"/>
+    <text x="724" y="488" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="bold">破局路径</text>
+    <text x="774" y="488" fill="#1F2937" font-size="12.5">① {{CARD_4_PATH_1}}</text>
+    <text x="774" y="512" fill="#1F2937" font-size="12.5">② {{CARD_4_PATH_2}}</text>
+    <text x="774" y="536" fill="#1F2937" font-size="12.5">③ {{CARD_4_PATH_3}}</text>
+    <text x="774" y="560" fill="#1F2937" font-size="12.5">④ {{CARD_4_PATH_4}}</text>
+  </g>
+
+  <g id="core-shift-bar">
+    <rect x="56" y="620" width="1168" height="40" rx="8" fill="#0F243E"/>
+    <text x="76" y="646" fill="#FFFFFF" font-size="14" font-weight="bold">核心转变</text>
+    <rect x="172" y="628" width="255" height="24" rx="12" fill="#24415F"/>
+    <text x="300" y="645" text-anchor="middle" fill="#FFFFFF" font-size="11.5">{{SHIFT_1}}</text>
+    <rect x="435" y="628" width="255" height="24" rx="12" fill="#24415F"/>
+    <text x="563" y="645" text-anchor="middle" fill="#FFFFFF" font-size="11.5">{{SHIFT_2}}</text>
+    <rect x="698" y="628" width="255" height="24" rx="12" fill="#24415F"/>
+    <text x="826" y="645" text-anchor="middle" fill="#FFFFFF" font-size="11.5">{{SHIFT_3}}</text>
+    <rect x="961" y="628" width="255" height="24" rx="12" fill="#24415F"/>
+    <text x="1089" y="645" text-anchor="middle" fill="#FFFFFF" font-size="11.5">{{SHIFT_4}}</text>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-# Page Layout Template Library (18 Templates)
+# Page Layout Template Library (19 Templates)
 
 Pre-built PPT page layout templates supporting multiple styles and use cases.
 
@@ -15,6 +15,7 @@ Pre-built PPT page layout templates supporting multiple styles and use cases.
 | Template Name | Category | Use Cases | Primary Color | Design Tone |
 |---------------|----------|-----------|---------------|-------------|
 | `academic_defense` | General | Thesis defense, academic presentations, research progress reports, grant applications | `#003366` | Professional, rigorous, research-oriented, clear hierarchy |
+| `aesc_pnl` | Brand | CTS 经营业绩（PO/营收/利润）达成汇报、挑战与破局复盘、年度机会点与降本增效规划 | `#0F243E` | 白底清爽、信息密集、四象限卡片化、结论与决策并重的咨询式经营汇报 |
 | `aesc_ppt` | Brand | CTS 业务汇报、海外项目分析、质量表现报告、售后物流方案、战略规划 | `#2563EB` | Clean, data-dense, professional, evidence-led, bilingual-capable (default English) |
 | `aesc_project` | Brand | 储能工程项目管理、周度例会汇报、PMO状态看板、甘特排程推进、工作包交付跟踪 | `#3B3B44` | Rigorous, data-dense, engineering-focused, structured, bilingual-capable (default English ΛESC, Chinese 远景动力) |
 | `aesc_training` | Scenario | 储能项目培训、工程交付培训、运维与服务培训 | `#007F86` | 工业科技、咨询式手册、扁平工程线稿、克制清晰 |

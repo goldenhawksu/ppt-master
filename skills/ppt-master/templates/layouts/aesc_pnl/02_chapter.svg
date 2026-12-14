@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <g id="header">
+    <text x="54" y="25" fill="#1A1818" font-size="18" font-weight="bold">远景动力</text>
+    <text x="480" y="24" text-anchor="middle" fill="#9B9B9B" font-size="12">aesc-group.com</text>
+    <text x="906" y="24" text-anchor="middle" fill="#9B9B9B" font-size="12">document level : confidential</text>
+    <text x="1232" y="23" text-anchor="end" fill="#9B9B9B" font-size="11">{{PAGE_NUM}}</text>
+    <line x1="320" y1="0" x2="320" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="1172" y1="0" x2="1172" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+    <line x1="0" y1="36" x2="1280" y2="36" stroke="#8A8A8A" stroke-width="1"/>
+  </g>
+  <g id="logo">
+    <image href="logo_aesc_cts.png" x="1050" y="40" width="182" height="26" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <g id="title">
+    <text x="56" y="62" fill="#10A37F" font-size="13" font-weight="bold" letter-spacing="2">CHAPTER</text>
+    <line x1="56" y1="82" x2="1224" y2="82" stroke="#0F172A" stroke-width="1.2"/>
+  </g>
+  <g id="chapter-title">
+    <rect x="56" y="188" width="6" height="300" fill="#0F243E"/>
+    <text x="96" y="296" fill="#DCE6F2" font-size="110" font-weight="bold">{{CHAPTER_NUM}}</text>
+    <text x="96" y="392" fill="#0F172A" font-size="42" font-weight="bold">{{CHAPTER_TITLE}}</text>
+    <rect x="96" y="420" width="40" height="5" fill="#0F243E"/>
+    <rect x="136" y="420" width="40" height="5" fill="#10A37F"/>
+    <rect x="176" y="420" width="40" height="5" fill="#D5862D"/>
+    <text x="96" y="472" fill="#4D5361" font-size="18">{{CHAPTER_DESC}}</text>
+  </g>
+  <g id="decoration-quadrants">
+    <rect x="864" y="222" width="156" height="124" rx="14" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1"/>
+    <rect x="1032" y="222" width="156" height="124" rx="14" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1"/>
+    <rect x="864" y="358" width="156" height="124" rx="14" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1"/>
+    <rect x="1032" y="358" width="156" height="124" rx="14" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1"/>
+    <rect x="888" y="258" width="4" height="52" rx="2" fill="#0F243E"/>
+    <rect x="1056" y="258" width="4" height="52" rx="2" fill="#10A37F"/>
+    <rect x="888" y="394" width="4" height="52" rx="2" fill="#4A7EAF"/>
+    <rect x="1056" y="394" width="4" height="52" rx="2" fill="#D5862D"/>
+    <rect x="906" y="264" width="84" height="8" rx="4" fill="#DCE3EB"/>
+    <rect x="906" y="282" width="56" height="8" rx="4" fill="#E8EEF4"/>
+    <rect x="1074" y="264" width="84" height="8" rx="4" fill="#DCE3EB"/>
+    <rect x="1074" y="282" width="56" height="8" rx="4" fill="#E8EEF4"/>
+    <rect x="906" y="400" width="84" height="8" rx="4" fill="#DCE3EB"/>
+    <rect x="906" y="418" width="56" height="8" rx="4" fill="#E8EEF4"/>
+    <rect x="1074" y="400" width="84" height="8" rx="4" fill="#DCE3EB"/>
+    <rect x="1074" y="418" width="56" height="8" rx="4" fill="#E8EEF4"/>
+  </g>
+</svg>
