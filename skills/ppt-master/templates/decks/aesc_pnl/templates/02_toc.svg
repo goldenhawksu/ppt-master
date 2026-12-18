@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_pnl_master" data-pptx-master-name="AESC CTS PNL Review" data-pptx-layout="aesc_pnl_toc" data-pptx-layout-name="AESC PNL · Agenda">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="header-brand" x="54" y="25" font-size="18" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">远景动力</text>
+<text id="header-domain" x="480" y="24" font-size="12" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
+<text id="header-classification" x="906" y="24" font-size="12" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
+<line id="header-divider-320" x1="320" y1="0" x2="320" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-divider-640" x1="640" y1="0" x2="640" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-divider-1172" x1="1172" y1="0" x2="1172" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-bottom" x1="0" y1="36" x2="1280" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="header-logo" href="../images/logo_aesc_cts.png" x="1050" y="47" width="182" height="26" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="title-rule" x1="56" y1="82" x2="1224" y2="82" stroke="#0F172A" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-1" x="56" y="176" font-size="26" font-weight="700" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+<line id="toc-rule-1" x1="56" y1="206" x2="1224" y2="206" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-2" x="56" y="288" font-size="26" font-weight="700" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+<line id="toc-rule-2" x1="56" y1="318" x2="1224" y2="318" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-3" x="56" y="400" font-size="26" font-weight="700" fill="#4A7EAF" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+<line id="toc-rule-3" x1="56" y1="430" x2="1224" y2="430" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-4" x="56" y="512" font-size="26" font-weight="700" fill="#D5862D" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+<line id="toc-rule-4" x1="56" y1="542" x2="1224" y2="542" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-note" x="56" y="606" font-size="11" fill="#94A3B8" data-pptx-layer="layout" data-pptx-editable="false">目录页为可编辑示例，按实际汇报结构增减条目</text>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="56 44 548 40"><text id="page-title-carrier" x="56" y="73" font-size="28" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+<g id="page-subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="620 48 416 32"><text id="page-subtitle-carrier" x="620" y="73" font-size="14" fill="#64748B" data-pptx-carrier="true">{{SUBTITLE}}</text></g>
+<g id="toc-item-1-title" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="144 152 456 32"><text id="toc-item-1-title-carrier" x="144" y="176" font-size="20" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{TOC_ITEM_1_TITLE}}</text></g>
+<g id="toc-item-1-desc" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="620 158 604 28"><text id="toc-item-1-desc-carrier" x="620" y="176" font-size="14" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_1_DESC}}</text></g>
+<g id="toc-item-2-title" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="144 264 456 32"><text id="toc-item-2-title-carrier" x="144" y="288" font-size="20" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{TOC_ITEM_2_TITLE}}</text></g>
+<g id="toc-item-2-desc" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="620 270 604 28"><text id="toc-item-2-desc-carrier" x="620" y="288" font-size="14" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_2_DESC}}</text></g>
+<g id="toc-item-3-title" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="144 376 456 32"><text id="toc-item-3-title-carrier" x="144" y="400" font-size="20" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{TOC_ITEM_3_TITLE}}</text></g>
+<g id="toc-item-3-desc" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="620 382 604 28"><text id="toc-item-3-desc-carrier" x="620" y="400" font-size="14" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_3_DESC}}</text></g>
+<g id="toc-item-4-title" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="144 488 456 32"><text id="toc-item-4-title-carrier" x="144" y="512" font-size="20" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{TOC_ITEM_4_TITLE}}</text></g>
+<g id="toc-item-4-desc" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="620 494 604 28"><text id="toc-item-4-desc-carrier" x="620" y="512" font-size="14" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_4_DESC}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1176 8 56 24"><text id="page-number-carrier" x="1232" y="23" font-size="11" fill="#9B9B9B" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

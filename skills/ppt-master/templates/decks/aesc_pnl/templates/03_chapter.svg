@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_pnl_master" data-pptx-master-name="AESC CTS PNL Review" data-pptx-layout="aesc_pnl_chapter" data-pptx-layout-name="AESC PNL · Chapter">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="header-brand" x="54" y="25" font-size="18" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">远景动力</text>
+<text id="header-domain" x="480" y="24" font-size="12" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
+<text id="header-classification" x="906" y="24" font-size="12" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
+<line id="header-divider-320" x1="320" y1="0" x2="320" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-divider-640" x1="640" y1="0" x2="640" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-divider-1172" x1="1172" y1="0" x2="1172" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-bottom" x1="0" y1="36" x2="1280" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="header-logo" href="../images/logo_aesc_cts.png" x="1050" y="47" width="182" height="26" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="chapter-tag" x="56" y="62" font-size="13" font-weight="700" fill="#10A37F" letter-spacing="2" data-pptx-layer="layout" data-pptx-editable="false">CHAPTER</text>
+<line id="title-rule" x1="56" y1="82" x2="1224" y2="82" stroke="#0F172A" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-left-bar" x="56" y="188" width="6" height="300" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-bar-navy" x="96" y="420" width="40" height="5" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-bar-teal" x="136" y="420" width="40" height="5" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-bar-amber" x="176" y="420" width="40" height="5" fill="#D5862D" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-card-0" x="864" y="222" width="156" height="124" rx="14" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-card-1" x="1032" y="222" width="156" height="124" rx="14" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-card-2" x="864" y="358" width="156" height="124" rx="14" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-card-3" x="1032" y="358" width="156" height="124" rx="14" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-accent-0" x="888" y="258" width="4" height="52" rx="2" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-bar-a-0" x="906" y="264" width="84" height="8" rx="4" fill="#DCE3EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-bar-b-0" x="906" y="282" width="56" height="8" rx="4" fill="#E8EEF4" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-accent-1" x="1056" y="258" width="4" height="52" rx="2" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-bar-a-1" x="1074" y="264" width="84" height="8" rx="4" fill="#DCE3EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-bar-b-1" x="1074" y="282" width="56" height="8" rx="4" fill="#E8EEF4" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-accent-2" x="888" y="394" width="4" height="52" rx="2" fill="#4A7EAF" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-bar-a-2" x="906" y="400" width="84" height="8" rx="4" fill="#DCE3EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-bar-b-2" x="906" y="418" width="56" height="8" rx="4" fill="#E8EEF4" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-accent-3" x="1056" y="394" width="4" height="52" rx="2" fill="#D5862D" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-bar-a-3" x="1074" y="400" width="84" height="8" rx="4" fill="#DCE3EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="chapter-dec-bar-b-3" x="1074" y="418" width="56" height="8" rx="4" fill="#E8EEF4" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="chapter-number" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="96 196 420 144"><text id="chapter-number-carrier" x="96" y="296" font-size="110" font-weight="700" fill="#DCE6F2" data-pptx-carrier="true">{{CHAPTER_NUM}}</text></g>
+<g id="chapter-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="96 350 720 64"><text id="chapter-title-carrier" x="96" y="392" font-size="42" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CHAPTER_TITLE}}</text></g>
+<g id="chapter-desc" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="96 450 720 40"><text id="chapter-desc-carrier" x="96" y="472" font-size="18" fill="#4D5361" data-pptx-carrier="true">{{CHAPTER_DESC}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1176 8 56 24"><text id="page-number-carrier" x="1232" y="23" font-size="11" fill="#9B9B9B" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

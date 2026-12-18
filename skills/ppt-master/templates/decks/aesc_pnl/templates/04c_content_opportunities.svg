@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_pnl_master" data-pptx-master-name="AESC CTS PNL Review" data-pptx-layout="aesc_pnl_opportunities" data-pptx-layout-name="AESC PNL · Opportunities and Efficiency">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="header-brand" x="54" y="25" font-size="18" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">远景动力</text>
+<text id="header-domain" x="480" y="24" font-size="12" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
+<text id="header-classification" x="906" y="24" font-size="12" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
+<line id="header-divider-320" x1="320" y1="0" x2="320" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-divider-640" x1="640" y1="0" x2="640" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-divider-1172" x1="1172" y1="0" x2="1172" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-bottom" x1="0" y1="36" x2="1280" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="header-logo" href="../images/logo_aesc_cts.png" x="1050" y="47" width="182" height="26" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="title-rule" x1="56" y1="82" x2="1224" y2="82" stroke="#0F172A" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-card-1" x="56" y="96" width="576" height="266" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="opp-badge-1" cx="88" cy="124" r="12" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="opp-badge-num-1" x="88" y="129" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">1</text>
+<rect id="opp-sub-a-1" x="76" y="150" width="536" height="88" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-bar-a-1" x="86" y="162" width="4" height="64" rx="2" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-sub-b-1" x="76" y="250" width="536" height="88" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-bar-b-1" x="86" y="262" width="4" height="64" rx="2" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-card-2" x="648" y="96" width="576" height="266" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="opp-badge-2" cx="680" cy="124" r="12" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="opp-badge-num-2" x="680" y="129" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2</text>
+<rect id="opp-sub-a-2" x="668" y="150" width="536" height="88" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-bar-a-2" x="678" y="162" width="4" height="64" rx="2" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-sub-b-2" x="668" y="250" width="536" height="88" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-bar-b-2" x="678" y="262" width="4" height="64" rx="2" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-card-3" x="56" y="376" width="576" height="266" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="opp-badge-3" cx="88" cy="404" r="12" fill="#4A7EAF" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="opp-badge-num-3" x="88" y="409" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">3</text>
+<rect id="opp-sub-a-3" x="76" y="430" width="536" height="88" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-bar-a-3" x="86" y="442" width="4" height="64" rx="2" fill="#4A7EAF" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-sub-b-3" x="76" y="530" width="536" height="88" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-bar-b-3" x="86" y="542" width="4" height="64" rx="2" fill="#4A7EAF" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-card-4" x="648" y="376" width="576" height="266" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="opp-badge-4" cx="680" cy="404" r="12" fill="#D5862D" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="opp-badge-num-4" x="680" y="409" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">4</text>
+<rect id="opp-sub-a-4" x="668" y="430" width="536" height="88" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-bar-a-4" x="678" y="442" width="4" height="64" rx="2" fill="#D5862D" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-sub-b-4" x="668" y="530" width="536" height="88" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-bar-b-4" x="678" y="542" width="4" height="64" rx="2" fill="#D5862D" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="opp-tag-bg-4" x="1120" y="392" width="84" height="22" rx="11" fill="#F1F5F9" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="56 44 548 40"><text id="page-title-carrier" x="56" y="73" font-size="28" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+<g id="page-subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="620 48 416 32"><text id="page-subtitle-carrier" x="620" y="73" font-size="14" fill="#64748B" data-pptx-carrier="true">{{SUBTITLE}}</text></g>
+<g id="card-1-title" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="108 112 160 28"><text id="card-1-title-carrier" x="108" y="130" font-size="16" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_1_TITLE}}</text></g>
+<g id="card-1-subtitle" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="276 114 334 24"><text id="card-1-subtitle-carrier" x="276" y="130" font-size="13" fill="#64748B" data-pptx-carrier="true">{{CARD_1_SUBTITLE}}</text></g>
+<g id="card-1a-title" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="104 164 500 22"><text id="card-1a-title-carrier" x="104" y="180" font-size="14" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_1A_TITLE}}</text></g>
+<g id="card-1a-body-1" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="104 190 500 20"><text id="card-1a-body-1-carrier" x="104" y="204" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_1A_BODY_1}}</text></g>
+<g id="card-1a-body-2" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="104 210 500 20"><text id="card-1a-body-2-carrier" x="104" y="224" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_1A_BODY_2}}</text></g>
+<g id="card-1b-title" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="104 264 500 22"><text id="card-1b-title-carrier" x="104" y="280" font-size="14" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_1B_TITLE}}</text></g>
+<g id="card-1b-body-1" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="104 290 500 20"><text id="card-1b-body-1-carrier" x="104" y="304" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_1B_BODY_1}}</text></g>
+<g id="card-1b-body-2" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="104 310 500 20"><text id="card-1b-body-2-carrier" x="104" y="324" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_1B_BODY_2}}</text></g>
+<g id="card-2-title" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="700 112 160 28"><text id="card-2-title-carrier" x="700" y="130" font-size="16" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_2_TITLE}}</text></g>
+<g id="card-2-subtitle" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="868 114 334 24"><text id="card-2-subtitle-carrier" x="868" y="130" font-size="13" fill="#64748B" data-pptx-carrier="true">{{CARD_2_SUBTITLE}}</text></g>
+<g id="card-2a-title" data-pptx-placeholder="body" data-pptx-idx="12" data-pptx-bounds="696 164 500 22"><text id="card-2a-title-carrier" x="696" y="180" font-size="14" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_2A_TITLE}}</text></g>
+<g id="card-2a-body-1" data-pptx-placeholder="body" data-pptx-idx="13" data-pptx-bounds="696 190 500 20"><text id="card-2a-body-1-carrier" x="696" y="204" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_2A_BODY_1}}</text></g>
+<g id="card-2a-body-2" data-pptx-placeholder="body" data-pptx-idx="14" data-pptx-bounds="696 210 500 20"><text id="card-2a-body-2-carrier" x="696" y="224" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_2A_BODY_2}}</text></g>
+<g id="card-2b-title" data-pptx-placeholder="body" data-pptx-idx="15" data-pptx-bounds="696 264 500 22"><text id="card-2b-title-carrier" x="696" y="280" font-size="14" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_2B_TITLE}}</text></g>
+<g id="card-2b-body-1" data-pptx-placeholder="body" data-pptx-idx="16" data-pptx-bounds="696 290 500 20"><text id="card-2b-body-1-carrier" x="696" y="304" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_2B_BODY_1}}</text></g>
+<g id="card-2b-body-2" data-pptx-placeholder="body" data-pptx-idx="17" data-pptx-bounds="696 310 500 20"><text id="card-2b-body-2-carrier" x="696" y="324" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_2B_BODY_2}}</text></g>
+<g id="card-3-title" data-pptx-placeholder="body" data-pptx-idx="18" data-pptx-bounds="108 392 160 28"><text id="card-3-title-carrier" x="108" y="410" font-size="16" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_3_TITLE}}</text></g>
+<g id="card-3-subtitle" data-pptx-placeholder="body" data-pptx-idx="19" data-pptx-bounds="276 394 334 24"><text id="card-3-subtitle-carrier" x="276" y="410" font-size="13" fill="#64748B" data-pptx-carrier="true">{{CARD_3_SUBTITLE}}</text></g>
+<g id="card-3a-title" data-pptx-placeholder="body" data-pptx-idx="20" data-pptx-bounds="104 444 500 22"><text id="card-3a-title-carrier" x="104" y="460" font-size="14" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_3A_TITLE}}</text></g>
+<g id="card-3a-body-1" data-pptx-placeholder="body" data-pptx-idx="21" data-pptx-bounds="104 470 500 20"><text id="card-3a-body-1-carrier" x="104" y="484" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_3A_BODY_1}}</text></g>
+<g id="card-3a-body-2" data-pptx-placeholder="body" data-pptx-idx="22" data-pptx-bounds="104 490 500 20"><text id="card-3a-body-2-carrier" x="104" y="504" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_3A_BODY_2}}</text></g>
+<g id="card-3b-title" data-pptx-placeholder="body" data-pptx-idx="23" data-pptx-bounds="104 544 500 22"><text id="card-3b-title-carrier" x="104" y="560" font-size="14" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_3B_TITLE}}</text></g>
+<g id="card-3b-body-1" data-pptx-placeholder="body" data-pptx-idx="24" data-pptx-bounds="104 570 500 20"><text id="card-3b-body-1-carrier" x="104" y="584" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_3B_BODY_1}}</text></g>
+<g id="card-3b-body-2" data-pptx-placeholder="body" data-pptx-idx="25" data-pptx-bounds="104 590 500 20"><text id="card-3b-body-2-carrier" x="104" y="604" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_3B_BODY_2}}</text></g>
+<g id="card-4-title" data-pptx-placeholder="body" data-pptx-idx="26" data-pptx-bounds="700 392 160 28"><text id="card-4-title-carrier" x="700" y="410" font-size="16" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_4_TITLE}}</text></g>
+<g id="card-4-subtitle" data-pptx-placeholder="body" data-pptx-idx="27" data-pptx-bounds="868 394 248 24"><text id="card-4-subtitle-carrier" x="868" y="410" font-size="13" fill="#64748B" data-pptx-carrier="true">{{CARD_4_SUBTITLE}}</text></g>
+<g id="card-4-tag" data-pptx-placeholder="body" data-pptx-idx="28" data-pptx-bounds="1120 394 84 20"><text id="card-4-tag-carrier" x="1162" y="407" font-size="10.5" fill="#4D5361" text-anchor="middle" data-pptx-carrier="true">{{CARD_4_TAG}}</text></g>
+<g id="card-4a-title" data-pptx-placeholder="body" data-pptx-idx="29" data-pptx-bounds="696 444 500 22"><text id="card-4a-title-carrier" x="696" y="460" font-size="14" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_4A_TITLE}}</text></g>
+<g id="card-4a-body-1" data-pptx-placeholder="body" data-pptx-idx="30" data-pptx-bounds="696 470 500 20"><text id="card-4a-body-1-carrier" x="696" y="484" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_4A_BODY_1}}</text></g>
+<g id="card-4a-body-2" data-pptx-placeholder="body" data-pptx-idx="31" data-pptx-bounds="696 490 500 20"><text id="card-4a-body-2-carrier" x="696" y="504" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_4A_BODY_2}}</text></g>
+<g id="card-4b-title" data-pptx-placeholder="body" data-pptx-idx="32" data-pptx-bounds="696 544 500 22"><text id="card-4b-title-carrier" x="696" y="560" font-size="14" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_4B_TITLE}}</text></g>
+<g id="card-4b-body-1" data-pptx-placeholder="body" data-pptx-idx="33" data-pptx-bounds="696 570 500 20"><text id="card-4b-body-1-carrier" x="696" y="584" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_4B_BODY_1}}</text></g>
+<g id="card-4b-body-2" data-pptx-placeholder="body" data-pptx-idx="34" data-pptx-bounds="696 590 500 20"><text id="card-4b-body-2-carrier" x="696" y="604" font-size="12.5" fill="#3F4A5A" data-pptx-carrier="true">{{CARD_4B_BODY_2}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1176 8 56 24"><text id="page-number-carrier" x="1232" y="23" font-size="11" fill="#9B9B9B" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

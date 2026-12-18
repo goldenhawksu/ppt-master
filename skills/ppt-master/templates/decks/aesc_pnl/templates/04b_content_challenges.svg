@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_pnl_master" data-pptx-master-name="AESC CTS PNL Review" data-pptx-layout="aesc_pnl_challenges" data-pptx-layout-name="AESC PNL · Challenges and Breakthroughs">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="header-brand" x="54" y="25" font-size="18" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">远景动力</text>
+<text id="header-domain" x="480" y="24" font-size="12" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
+<text id="header-classification" x="906" y="24" font-size="12" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
+<line id="header-divider-320" x1="320" y1="0" x2="320" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-divider-640" x1="640" y1="0" x2="640" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-divider-1172" x1="1172" y1="0" x2="1172" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="header-bottom" x1="0" y1="36" x2="1280" y2="36" stroke="#8A8A8A" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="header-logo" href="../images/logo_aesc_cts.png" x="1050" y="47" width="182" height="26" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="title-rule" x1="56" y1="82" x2="1224" y2="82" stroke="#0F172A" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="pain-strip-badge" x="56" y="96" width="88" height="30" rx="6" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="pain-strip-label" x="100" y="116" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">四大痛点</text>
+<rect id="chip-bg-1" x="152" y="96" width="262" height="30" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="chip-dot-1" cx="172" cy="111" r="9" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="chip-num-1" x="172" y="115" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">1</text>
+<rect id="chip-bg-2" x="422" y="96" width="262" height="30" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="chip-dot-2" cx="442" cy="111" r="9" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="chip-num-2" x="442" y="115" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2</text>
+<rect id="chip-bg-3" x="692" y="96" width="262" height="30" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="chip-dot-3" cx="712" cy="111" r="9" fill="#4A7EAF" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="chip-num-3" x="712" y="115" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">3</text>
+<rect id="chip-bg-4" x="962" y="96" width="262" height="30" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="chip-dot-4" cx="982" cy="111" r="9" fill="#D5862D" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="chip-num-4" x="982" y="115" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">4</text>
+<rect id="ch-card-1" x="56" y="140" width="576" height="225" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="ch-badge-1" cx="90" cy="167" r="10" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-badge-num-1" x="90" y="171" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">1</text>
+<rect id="ch-tag-bg-1" x="516" y="156" width="96" height="22" rx="11" fill="#F1F5F9" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ch-panel-1" x="76" y="188" width="536" height="163" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ch-pain-pill-1" x="94" y="204" width="76" height="22" rx="11" fill="#C00000" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-pain-lbl-1" x="132" y="219" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">核心痛点</text>
+<rect id="ch-path-pill-1" x="94" y="234" width="76" height="22" rx="11" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-path-lbl-1" x="132" y="249" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">破局路径</text>
+<text id="ch-bullet-1-1" x="182" y="249" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">①</text>
+<text id="ch-bullet-1-2" x="182" y="273" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">②</text>
+<text id="ch-bullet-1-3" x="182" y="297" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">③</text>
+<text id="ch-bullet-1-4" x="182" y="321" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">④</text>
+<rect id="ch-card-2" x="648" y="140" width="576" height="225" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="ch-badge-2" cx="682" cy="167" r="10" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-badge-num-2" x="682" y="171" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2</text>
+<rect id="ch-tag-bg-2" x="1108" y="156" width="96" height="22" rx="11" fill="#F1F5F9" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ch-panel-2" x="668" y="188" width="536" height="163" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ch-pain-pill-2" x="686" y="204" width="76" height="22" rx="11" fill="#C00000" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-pain-lbl-2" x="724" y="219" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">核心痛点</text>
+<rect id="ch-path-pill-2" x="686" y="234" width="76" height="22" rx="11" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-path-lbl-2" x="724" y="249" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">破局路径</text>
+<text id="ch-bullet-2-1" x="774" y="249" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">①</text>
+<text id="ch-bullet-2-2" x="774" y="273" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">②</text>
+<text id="ch-bullet-2-3" x="774" y="297" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">③</text>
+<text id="ch-bullet-2-4" x="774" y="321" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">④</text>
+<rect id="ch-card-3" x="56" y="379" width="576" height="225" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="ch-badge-3" cx="90" cy="406" r="10" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-badge-num-3" x="90" y="410" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">3</text>
+<rect id="ch-tag-bg-3" x="516" y="395" width="96" height="22" rx="11" fill="#F1F5F9" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ch-panel-3" x="76" y="427" width="536" height="163" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ch-pain-pill-3" x="94" y="443" width="76" height="22" rx="11" fill="#C00000" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-pain-lbl-3" x="132" y="458" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">核心痛点</text>
+<rect id="ch-path-pill-3" x="94" y="473" width="76" height="22" rx="11" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-path-lbl-3" x="132" y="488" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">破局路径</text>
+<text id="ch-bullet-3-1" x="182" y="488" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">①</text>
+<text id="ch-bullet-3-2" x="182" y="512" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">②</text>
+<text id="ch-bullet-3-3" x="182" y="536" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">③</text>
+<text id="ch-bullet-3-4" x="182" y="560" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">④</text>
+<rect id="ch-card-4" x="648" y="379" width="576" height="225" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="ch-badge-4" cx="682" cy="406" r="10" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-badge-num-4" x="682" y="410" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">4</text>
+<rect id="ch-tag-bg-4" x="1108" y="395" width="96" height="22" rx="11" fill="#F1F5F9" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ch-panel-4" x="668" y="427" width="536" height="163" rx="8" fill="#F4F7FA" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ch-pain-pill-4" x="686" y="443" width="76" height="22" rx="11" fill="#C00000" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-pain-lbl-4" x="724" y="458" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">核心痛点</text>
+<rect id="ch-path-pill-4" x="686" y="473" width="76" height="22" rx="11" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ch-path-lbl-4" x="724" y="488" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">破局路径</text>
+<text id="ch-bullet-4-1" x="774" y="488" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">①</text>
+<text id="ch-bullet-4-2" x="774" y="512" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">②</text>
+<text id="ch-bullet-4-3" x="774" y="536" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">③</text>
+<text id="ch-bullet-4-4" x="774" y="560" font-size="12.5" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">④</text>
+<rect id="core-shift-bg" x="56" y="620" width="1168" height="40" rx="8" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="core-shift-label" x="76" y="646" font-size="14" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">核心转变</text>
+<rect id="shift-bg-1" x="172" y="628" width="255" height="24" rx="12" fill="#24415F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="shift-bg-2" x="435" y="628" width="255" height="24" rx="12" fill="#24415F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="shift-bg-3" x="698" y="628" width="255" height="24" rx="12" fill="#24415F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="shift-bg-4" x="961" y="628" width="255" height="24" rx="12" fill="#24415F" data-pptx-layer="layout" data-pptx-editable="false"/>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="56 44 548 40"><text id="page-title-carrier" x="56" y="73" font-size="28" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+<g id="page-subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="620 48 416 32"><text id="page-subtitle-carrier" x="620" y="73" font-size="14" fill="#64748B" data-pptx-carrier="true">{{SUBTITLE}}</text></g>
+<g id="chip-1" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="186 100 222 22"><text id="chip-1-carrier" x="188" y="115" font-size="11.5" fill="#1F2937" data-pptx-carrier="true">{{CHIP_1}}</text></g>
+<g id="chip-2" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="456 100 222 22"><text id="chip-2-carrier" x="458" y="115" font-size="11.5" fill="#1F2937" data-pptx-carrier="true">{{CHIP_2}}</text></g>
+<g id="chip-3" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="726 100 222 22"><text id="chip-3-carrier" x="728" y="115" font-size="11.5" fill="#1F2937" data-pptx-carrier="true">{{CHIP_3}}</text></g>
+<g id="chip-4" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="996 100 222 22"><text id="chip-4-carrier" x="998" y="115" font-size="11.5" fill="#1F2937" data-pptx-carrier="true">{{CHIP_4}}</text></g>
+<g id="card-1-title" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="108 156 400 24"><text id="card-1-title-carrier" x="108" y="173" font-size="15" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_1_TITLE}}</text></g>
+<g id="card-1-tag" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="516 158 96 20"><text id="card-1-tag-carrier" x="564" y="171" font-size="10.5" fill="#4D5361" text-anchor="middle" data-pptx-carrier="true">{{CARD_1_TAG}}</text></g>
+<g id="card-1-pain" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="182 204 420 22"><text id="card-1-pain-carrier" x="182" y="219" font-size="12.5" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_1_PAIN}}</text></g>
+<g id="card-1-path-1" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="200 235 404 22"><text id="card-1-path-1-carrier" x="200" y="249" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_1_PATH_1}}</text></g>
+<g id="card-1-path-2" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="200 259 404 22"><text id="card-1-path-2-carrier" x="200" y="273" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_1_PATH_2}}</text></g>
+<g id="card-1-path-3" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="200 283 404 22"><text id="card-1-path-3-carrier" x="200" y="297" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_1_PATH_3}}</text></g>
+<g id="card-1-path-4" data-pptx-placeholder="body" data-pptx-idx="12" data-pptx-bounds="200 307 404 22"><text id="card-1-path-4-carrier" x="200" y="321" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_1_PATH_4}}</text></g>
+<g id="card-2-title" data-pptx-placeholder="body" data-pptx-idx="13" data-pptx-bounds="700 156 400 24"><text id="card-2-title-carrier" x="700" y="173" font-size="15" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_2_TITLE}}</text></g>
+<g id="card-2-tag" data-pptx-placeholder="body" data-pptx-idx="14" data-pptx-bounds="1108 158 96 20"><text id="card-2-tag-carrier" x="1156" y="171" font-size="10.5" fill="#4D5361" text-anchor="middle" data-pptx-carrier="true">{{CARD_2_TAG}}</text></g>
+<g id="card-2-pain" data-pptx-placeholder="body" data-pptx-idx="15" data-pptx-bounds="774 204 420 22"><text id="card-2-pain-carrier" x="774" y="219" font-size="12.5" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_2_PAIN}}</text></g>
+<g id="card-2-path-1" data-pptx-placeholder="body" data-pptx-idx="16" data-pptx-bounds="792 235 404 22"><text id="card-2-path-1-carrier" x="792" y="249" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_2_PATH_1}}</text></g>
+<g id="card-2-path-2" data-pptx-placeholder="body" data-pptx-idx="17" data-pptx-bounds="792 259 404 22"><text id="card-2-path-2-carrier" x="792" y="273" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_2_PATH_2}}</text></g>
+<g id="card-2-path-3" data-pptx-placeholder="body" data-pptx-idx="18" data-pptx-bounds="792 283 404 22"><text id="card-2-path-3-carrier" x="792" y="297" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_2_PATH_3}}</text></g>
+<g id="card-2-path-4" data-pptx-placeholder="body" data-pptx-idx="19" data-pptx-bounds="792 307 404 22"><text id="card-2-path-4-carrier" x="792" y="321" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_2_PATH_4}}</text></g>
+<g id="card-3-title" data-pptx-placeholder="body" data-pptx-idx="20" data-pptx-bounds="108 395 400 24"><text id="card-3-title-carrier" x="108" y="412" font-size="15" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_3_TITLE}}</text></g>
+<g id="card-3-tag" data-pptx-placeholder="body" data-pptx-idx="21" data-pptx-bounds="516 397 96 20"><text id="card-3-tag-carrier" x="564" y="410" font-size="10.5" fill="#4D5361" text-anchor="middle" data-pptx-carrier="true">{{CARD_3_TAG}}</text></g>
+<g id="card-3-pain" data-pptx-placeholder="body" data-pptx-idx="22" data-pptx-bounds="182 443 420 22"><text id="card-3-pain-carrier" x="182" y="458" font-size="12.5" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_3_PAIN}}</text></g>
+<g id="card-3-path-1" data-pptx-placeholder="body" data-pptx-idx="23" data-pptx-bounds="200 474 404 22"><text id="card-3-path-1-carrier" x="200" y="488" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_3_PATH_1}}</text></g>
+<g id="card-3-path-2" data-pptx-placeholder="body" data-pptx-idx="24" data-pptx-bounds="200 498 404 22"><text id="card-3-path-2-carrier" x="200" y="512" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_3_PATH_2}}</text></g>
+<g id="card-3-path-3" data-pptx-placeholder="body" data-pptx-idx="25" data-pptx-bounds="200 522 404 22"><text id="card-3-path-3-carrier" x="200" y="536" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_3_PATH_3}}</text></g>
+<g id="card-3-path-4" data-pptx-placeholder="body" data-pptx-idx="26" data-pptx-bounds="200 546 404 22"><text id="card-3-path-4-carrier" x="200" y="560" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_3_PATH_4}}</text></g>
+<g id="card-4-title" data-pptx-placeholder="body" data-pptx-idx="27" data-pptx-bounds="700 395 400 24"><text id="card-4-title-carrier" x="700" y="412" font-size="15" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_4_TITLE}}</text></g>
+<g id="card-4-tag" data-pptx-placeholder="body" data-pptx-idx="28" data-pptx-bounds="1108 397 96 20"><text id="card-4-tag-carrier" x="1156" y="410" font-size="10.5" fill="#4D5361" text-anchor="middle" data-pptx-carrier="true">{{CARD_4_TAG}}</text></g>
+<g id="card-4-pain" data-pptx-placeholder="body" data-pptx-idx="29" data-pptx-bounds="774 443 420 22"><text id="card-4-pain-carrier" x="774" y="458" font-size="12.5" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{CARD_4_PAIN}}</text></g>
+<g id="card-4-path-1" data-pptx-placeholder="body" data-pptx-idx="30" data-pptx-bounds="792 474 404 22"><text id="card-4-path-1-carrier" x="792" y="488" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_4_PATH_1}}</text></g>
+<g id="card-4-path-2" data-pptx-placeholder="body" data-pptx-idx="31" data-pptx-bounds="792 498 404 22"><text id="card-4-path-2-carrier" x="792" y="512" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_4_PATH_2}}</text></g>
+<g id="card-4-path-3" data-pptx-placeholder="body" data-pptx-idx="32" data-pptx-bounds="792 522 404 22"><text id="card-4-path-3-carrier" x="792" y="536" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_4_PATH_3}}</text></g>
+<g id="card-4-path-4" data-pptx-placeholder="body" data-pptx-idx="33" data-pptx-bounds="792 546 404 22"><text id="card-4-path-4-carrier" x="792" y="560" font-size="12.5" fill="#1F2937" data-pptx-carrier="true">{{CARD_4_PATH_4}}</text></g>
+<g id="shift-1" data-pptx-placeholder="body" data-pptx-idx="34" data-pptx-bounds="176 630 248 22"><text id="shift-1-carrier" x="300" y="645" font-size="11.5" fill="#FFFFFF" text-anchor="middle" data-pptx-carrier="true">{{SHIFT_1}}</text></g>
+<g id="shift-2" data-pptx-placeholder="body" data-pptx-idx="35" data-pptx-bounds="439 630 248 22"><text id="shift-2-carrier" x="563" y="645" font-size="11.5" fill="#FFFFFF" text-anchor="middle" data-pptx-carrier="true">{{SHIFT_2}}</text></g>
+<g id="shift-3" data-pptx-placeholder="body" data-pptx-idx="36" data-pptx-bounds="702 630 248 22"><text id="shift-3-carrier" x="826" y="645" font-size="11.5" fill="#FFFFFF" text-anchor="middle" data-pptx-carrier="true">{{SHIFT_3}}</text></g>
+<g id="shift-4" data-pptx-placeholder="body" data-pptx-idx="37" data-pptx-bounds="965 630 248 22"><text id="shift-4-carrier" x="1089" y="645" font-size="11.5" fill="#FFFFFF" text-anchor="middle" data-pptx-carrier="true">{{SHIFT_4}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1176 8 56 24"><text id="page-number-carrier" x="1232" y="23" font-size="11" fill="#9B9B9B" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

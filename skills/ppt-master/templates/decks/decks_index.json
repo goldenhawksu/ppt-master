@@ -1,4 +1,10 @@
 {
+  "aesc_pnl": {
+    "summary": "AESC CTS 经营业绩与损益复盘品牌模板——白底四象限卡片、编号经营仪表盘、痛点破局双徽标与核心转变横条，全页右上角固定 AESC | CTS GLOBAL SERVICE Logo。",
+    "canvas_format": "ppt169",
+    "page_count": 8,
+    "primary_color": "#0F243E"
+  },
   "aesc_ppt": {
     "summary": "AESC corporate management reviews for CTS, quality, cost, and service logistics — storyline-led, evidence-first decks that turn data into decisions and follow-up actions.",
     "canvas_format": "ppt169",
