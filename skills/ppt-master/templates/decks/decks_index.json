@@ -23,6 +23,12 @@
     "page_count": 10,
     "primary_color": "#3B3B44"
   },
+  "aesc_report": {
+    "summary": "AESC 综合工作汇报与管理决策模板（整合经营损益复盘、原生数据洞察与专项决策申报，提供四类汇报场景选择，统一采用公司摄影封面封底与四分区保密页眉）。",
+    "canvas_format": "ppt169",
+    "page_count": 13,
+    "primary_color": "#2563EB"
+  },
   "aesc_training": {
     "summary": "面向储能项目、工程交付与运维服务人员的工业科技培训模板，采用双母版分层导航、结论—证据—启示结构与优先生图的通用设备插图。",
     "canvas_format": "ppt169",
