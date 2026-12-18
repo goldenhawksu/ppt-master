@@ -1,4 +1,10 @@
 {
+  "aesc_ppt": {
+    "summary": "AESC corporate management reviews for CTS, quality, cost, and service logistics — storyline-led, evidence-first decks that turn data into decisions and follow-up actions.",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#2563EB"
+  },
   "中国电信": {
     "summary": "中国电信政企数字化方案、转型规划与内部评审，用于说明方案并对齐决策和下一步；采用克制的红灰品牌视觉。",
     "canvas_format": "ppt169",

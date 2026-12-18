@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif"
+  data-pptx-master="aesc_corporate_master" data-pptx-master-name="AESC Corporate"
+  data-pptx-layout="aesc_corporate_chart_insight" data-pptx-layout-name="AESC Corporate · Chart and Insight">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="header-divider-320" x1="320" y1="10" x2="320" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="header-divider-640" x1="640" y1="10" x2="640" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="header-divider-1120" x1="1120" y1="10" x2="1120" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="header-domain" x="480" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
+  <text id="header-confidential" x="880" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
+  <line id="header-bottom" x1="0" y1="38" x2="1280" y2="38" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-accent" x="56" y="55" width="5" height="38" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-underline" x1="68" y1="98" x2="268" y2="98" stroke="#2563EB" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-separator" x1="56" y1="148" x2="1224" y2="148" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="insight-rail-divider" x1="808" y1="184" x2="808" y2="598" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <use id="insight-icon" data-icon="chunk-filled/lightbulb" x="840" y="186" width="24" height="24" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="insight-heading" x="874" y="204" fill="#6B7280" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">CONCLUSION</text>
+  <use id="evidence-icon" data-icon="chunk-filled/chart-bar" x="840" y="316" width="24" height="24" fill="#6B7280" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="evidence-heading" x="874" y="334" fill="#6B7280" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">EVIDENCE</text>
+  <use id="action-icon" data-icon="chunk-filled/flag" x="840" y="446" width="24" height="24" fill="#6B7280" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="action-heading" x="874" y="464" fill="#6B7280" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">ACTION</text>
+  <g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="97" data-pptx-bounds="24 6 280 28">
+    <text id="brand-label-carrier" data-pptx-carrier="true" x="24" y="24" fill="#1A1818" font-size="16" font-weight="700" letter-spacing="2">{{BRAND_LABEL}}</text>
+  </g>
+  <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1140 6 120 28">
+    <text id="page-number-carrier" data-pptx-carrier="true" x="1200" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13">{{PAGE_NUM}}</text>
+  </g>
+  <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="68 50 1156 48">
+    <text id="page-title-carrier" data-pptx-carrier="true" x="68" y="84" fill="#1A1818" font-size="32" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="68 106 1156 36">
+    <text id="key-message-carrier" data-pptx-carrier="true" x="68" y="128" fill="#374151" font-size="20">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="chart-evidence-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-binding="proxy" data-pptx-bounds="56 184 728 414">
+    <line id="chart-evidence-axis" x1="166" y1="232" x2="166" y2="520" stroke="#DDDDDD" stroke-width="1"/>
+    <g id="chart-evidence-labels" fill="#374151" font-size="16" text-anchor="end">
+      <text id="chart-cat-0" x="150" y="268">Region A</text>
+      <text id="chart-cat-1" x="150" y="330">Region B</text>
+      <text id="chart-cat-2" x="150" y="392">Region C</text>
+      <text id="chart-cat-3" x="150" y="454">Other</text>
+    </g>
+    <rect id="chart-bar-0" x="166" y="244" width="473.76" height="32" fill="#2563EB"/>
+    <g id="chart-bars-context" fill="#6B7280">
+      <rect id="chart-bar-1" x="166" y="306" width="315.84" height="32"/>
+      <rect id="chart-bar-2" x="166" y="368" width="203.04" height="32"/>
+      <rect id="chart-bar-3" x="166" y="430" width="135.36" height="32"/>
+    </g>
+    <g id="chart-evidence-values" fill="#374151" font-size="18" font-weight="700">
+      <text id="chart-val-0" x="651.76" y="268">42</text>
+      <text id="chart-val-1" x="493.84" y="330">28</text>
+      <text id="chart-val-2" x="381.04" y="392">18</text>
+      <text id="chart-val-3" x="313.36" y="454">12</text>
+    </g>
+    <text id="chart-evidence-note" x="166" y="566" fill="#6B7280" font-size="12">Illustrative units; replace chart, unit, period and source before use</text>
+  </g>
+  <g id="insight" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="840 214 384 86">
+    <text id="insight-carrier" data-pptx-carrier="true" x="840" y="242" fill="#2563EB" font-size="24" font-weight="700">{{INSIGHT}}</text>
+  </g>
+  <g id="evidence" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="840 344 384 86">
+    <text id="evidence-carrier" data-pptx-carrier="true" x="840" y="366" fill="#374151" font-size="20">{{EVIDENCE}}</text>
+  </g>
+  <g id="action" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="840 474 384 104">
+    <text id="action-carrier" data-pptx-carrier="true" x="840" y="496" fill="#374151" font-size="20">{{ACTION}}</text>
+  </g>
+  <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="56 682 1168 28">
+    <text id="source-carrier" data-pptx-carrier="true" x="56" y="700" fill="#9B9B9B" font-size="12">{{SOURCE}}</text>
+  </g>
+</svg>

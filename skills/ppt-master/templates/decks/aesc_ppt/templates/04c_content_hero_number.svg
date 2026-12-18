@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif"
+  data-pptx-master="aesc_corporate_master" data-pptx-master-name="AESC Corporate"
+  data-pptx-layout="aesc_corporate_hero_number" data-pptx-layout-name="AESC Corporate · Hero Metric">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="header-divider-320" x1="320" y1="10" x2="320" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="header-divider-640" x1="640" y1="10" x2="640" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="header-divider-1120" x1="1120" y1="10" x2="1120" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="header-domain" x="480" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
+  <text id="header-confidential" x="880" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
+  <line id="header-bottom" x1="0" y1="38" x2="1280" y2="38" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-accent" x="56" y="55" width="5" height="38" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-underline" x1="68" y1="98" x2="268" y2="98" stroke="#2563EB" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-separator" x1="56" y1="148" x2="1224" y2="148" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <use id="baseline-trend-icon" data-icon="chunk-filled/arrow-trend-down" x="56" y="404" width="28" height="28" fill="#6B7280" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="hero-implication-rule" x1="56" y1="468" x2="508" y2="468" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="hero-divider" x1="548" y1="184" x2="548" y2="598" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="97" data-pptx-bounds="24 6 280 28">
+    <text id="brand-label-carrier" data-pptx-carrier="true" x="24" y="24" fill="#1A1818" font-size="16" font-weight="700" letter-spacing="2">{{BRAND_LABEL}}</text>
+  </g>
+  <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1140 6 120 28">
+    <text id="page-number-carrier" data-pptx-carrier="true" x="1200" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13">{{PAGE_NUM}}</text>
+  </g>
+  <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="68 50 1156 48">
+    <text id="page-title-carrier" data-pptx-carrier="true" x="68" y="84" fill="#1A1818" font-size="32" font-weight="700">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="68 106 1156 36">
+    <text id="key-message-carrier" data-pptx-carrier="true" x="68" y="128" fill="#374151" font-size="20">{{KEY_MESSAGE}}</text>
+  </g>
+  <g id="metric-label" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="56 186 452 40">
+    <text id="metric-label-carrier" data-pptx-carrier="true" x="56" y="214" fill="#374151" font-size="22">{{METRIC_LABEL}}</text>
+  </g>
+  <g id="metric-value" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="56 248 452 120">
+    <text id="metric-value-carrier" data-pptx-carrier="true" x="56" y="336" fill="#2563EB" font-size="80" font-weight="700">{{VALUE}}</text>
+  </g>
+  <g id="metric-baseline" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="96 398 412 44">
+    <text id="metric-baseline-carrier" data-pptx-carrier="true" x="96" y="426" fill="#6B7280" font-size="22">{{BASELINE}}</text>
+  </g>
+  <g id="metric-implication" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="56 492 452 106">
+    <text id="metric-implication-carrier" data-pptx-carrier="true" x="56" y="524" fill="#374151" font-size="24" font-weight="700">{{IMPLICATION}}</text>
+  </g>
+  <g id="supporting-trend-slot" data-pptx-placeholder="object" data-pptx-idx="6" data-pptx-binding="proxy" data-pptx-bounds="588 184 636 414">
+    <line id="trend-axis" x1="636" y1="494" x2="1172" y2="494" stroke="#DDDDDD" stroke-width="1"/>
+    <polyline id="trend-line" points="636,297.33 814.67,317 993.33,336.67 1172,356.33" fill="none" stroke="#2563EB" stroke-width="3"/>
+    <g id="trend-points" fill="#2563EB">
+      <circle id="trend-pt-0" cx="636" cy="297.33" r="4"/>
+      <circle id="trend-pt-1" cx="814.67" cy="317" r="4"/>
+      <circle id="trend-pt-2" cx="993.33" cy="336.67" r="4"/>
+      <circle id="trend-pt-3" cx="1172" cy="356.33" r="4"/>
+    </g>
+    <g id="trend-values" fill="#374151" font-size="18" font-weight="700" text-anchor="middle">
+      <text id="trend-val-0" x="636" y="283.33">20</text>
+      <text id="trend-val-1" x="814.67" y="303">18</text>
+      <text id="trend-val-2" x="993.33" y="322.67">16</text>
+      <text id="trend-val-3" x="1172" y="342.33">14</text>
+    </g>
+    <g id="trend-periods" fill="#374151" font-size="16" text-anchor="middle">
+      <text id="trend-per-0" x="636" y="522">P1</text>
+      <text id="trend-per-1" x="814.67" y="522">P2</text>
+      <text id="trend-per-2" x="993.33" y="522">P3</text>
+      <text id="trend-per-3" x="1172" y="522">P4</text>
+    </g>
+    <text id="trend-note" x="636" y="552" fill="#6B7280" font-size="12">Illustrative periods; replace before use</text>
+  </g>
+  <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="56 682 1168 28">
+    <text id="source-carrier" data-pptx-carrier="true" x="56" y="700" fill="#9B9B9B" font-size="12">{{SOURCE}}</text>
+  </g>
+</svg>
