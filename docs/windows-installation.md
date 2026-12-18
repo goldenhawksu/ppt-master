@@ -191,6 +191,22 @@ python -c "import sys, sysconfig; print(sys.version); print(sysconfig.get_platfo
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
+### Optional `uv` Virtual Environment Workflow
+
+For an isolated local runtime managed by `uv`, create `.venv` at the repository root and use the bundled batch helpers:
+
+```powershell
+uv venv
+uv pip install -r requirements.txt
+activate_env.bat
+```
+
+For one-off commands without activating the shell:
+
+```powershell
+run_ppt_python.bat skills\ppt-master\scripts\project_manager.py validate projects\demo_ppt169
+```
+
 ---
 
 ## Still stuck?

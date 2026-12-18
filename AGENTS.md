@@ -21,6 +21,7 @@ PPT Master turns source material into natively editable DrawingML PPTX.
 - **Style rules**: follow [`docs/rules/`](docs/rules/) when editing prompts under `skills/ppt-master/references/`, Python under `skills/ppt-master/scripts/`, or prose.
 - **Prompt layers & ownership**: follow [`docs/rules/prompt-layers.md`](docs/rules/prompt-layers.md) and [`docs/rules/ownership.md`](docs/rules/ownership.md) (one owner per cross-file rule in [`docs/rules/rule-owners.md`](docs/rules/rule-owners.md); craft and minimal authoring contract in prompts, enforced grammar and importer behavior in [`scripts/docs/`](skills/ppt-master/scripts/docs/)).
 - **Markdown language**: follow [`docs/rules/language.md`](docs/rules/language.md) — one language per file matching its siblings; non-English text in an English file only as quoted content (trigger text, sample values, rendered labels, proper nouns), never as rule wording. Never hard-code chat reply language.
+- **Windows export ACL check**: after exporting any PPTX under `projects/*/exports/` or `templates/**/exports/` on Windows, confirm the file inherits readable desktop permissions via `icacls <pptx>` (including `BUILTIN\Users:(RX)` or equivalent); if PowerPoint refuses to open a package whose ZIP/XML check passes, repair with `icacls <pptx> /inheritance:e` before modifying PPTX generation code.
 
 ## Compatibility Boundary
 

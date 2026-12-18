@@ -191,6 +191,22 @@ python -c "import sys, sysconfig; print(sys.version); print(sysconfig.get_platfo
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
+### 可选 `uv` 虚拟环境工作流
+
+如需在仓库根目录固定维护一套由 `uv` 管理的独立 `.venv` 环境，可使用根目录附带的批处理助手：
+
+```powershell
+uv venv
+uv pip install -r requirements.txt
+activate_env.bat
+```
+
+单条命令可直接通过封装脚本执行：
+
+```powershell
+run_ppt_python.bat skills\ppt-master\scripts\project_manager.py validate projects\demo_ppt169
+```
+
 ---
 
 ## 还是搞不定？
