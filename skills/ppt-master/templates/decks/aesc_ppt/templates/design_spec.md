@@ -183,6 +183,8 @@ For recurring AESC management reviews (CTS, overseas projects, quality, cost, se
 - Label values directly; drop redundant gridlines and legends; sort ranked bars by value; start bar axes at zero; preserve true calendar spacing on time axes.
 - Show period, unit, denominator, baseline/target, and source wherever interpretation depends on them; annotate exceptions directly and apply `#DC2626` only under the §II semantic-red rule.
 
+**AESC data-visualization grammar & supplementary audit**: after `aesc_ppt` is selected, read `${SKILL_DIR}/templates/decks/aesc_ppt_data_viz/templates/design_spec.md` §VIII (which owns the AESC adaptation of `${SKILL_DIR}/references/data-viz-grammar/SKILL.md` and triggers `${SKILL_DIR}/scripts/check_aesc_viz.py "<project_path>" --require-charts --json` before Verify Charts and final SVG gates). Resolve these paths from the retained absolute Skill root, apply them to this workspace's own 10 prototypes and Layout keys, and audit filled evidence rather than unfilled template markers.
+
 ## X. Icons as Evidence Marks
 
 - **Locked icon library**: `chunk-filled` (`data-icon="chunk-filled/<name>"`). Sync needed icons into `<workspace>/icons/chunk-filled/` via `icon_sync.py`.
