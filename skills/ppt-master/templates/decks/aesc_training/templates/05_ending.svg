@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_training_dark_master" data-pptx-master-name="AESC Training Dark" data-pptx-layout="aesc_training_ending" data-pptx-layout-name="AESC Training · Closing">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#102B3A" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="nav-item-1" x="596" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">1 政策</text>
+<text id="nav-item-2" x="684" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">2 需求</text>
+<text id="nav-item-3" x="772" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">3 系统</text>
+<text id="nav-item-4" x="860" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">4 设备</text>
+<text id="nav-item-5" x="948" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">5 方案</text>
+<text id="nav-item-6" x="1036" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">6 工程</text>
+<text id="nav-item-7" x="1124" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">7 服务</text>
+<rect id="ending-accent" x="72" y="218" width="56" height="6" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ending-sub" x="72" y="376" font-size="26" fill="#DCEBED" data-pptx-layer="layout" data-pptx-editable="false">从理解系统，到做好每一次工程交付</text>
+<text id="ending-desc" x="72" y="438" font-size="20" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">回顾关键边界 · 讨论现场问题 · 明确下一步行动</text>
+<path id="ending-motif-box" d="M976 220 H1152 V460 H976 Z M1000 244 H1128 V436 H1000 Z" fill="none" stroke="#AABBC1" stroke-opacity="0.3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path id="ending-motif-bus" d="M1000 304 H1064 V376 H1128 M1064 304 V244" fill="none" stroke="#DCEBED" stroke-opacity="0.5" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path id="ending-motif-active" d="M952 398 H1024 V422 H1096" fill="none" stroke="#007F86" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="ending-dot-1" cx="1024" cy="398" r="5" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="ending-dot-2" cx="1096" cy="422" r="5" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="ending-ftr-rule" x1="72" y1="566" x2="1208" y2="566" stroke="#AABBC1" stroke-opacity="0.35" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ending-motto" x="1208" y="648" font-size="14" fill="#AABBC1" text-anchor="end" data-pptx-layer="layout" data-pptx-editable="false">交流 · 复盘 · 持续改进</text>
+<g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="72 52 360 36"><text id="brand-label-carrier" x="72" y="77" font-size="24" font-weight="600" fill="#F7F9FA" data-pptx-carrier="true">{{BRAND_LABEL}}</text></g>
+<g id="ending-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 252 800 84"><text id="ending-title-carrier" x="72" y="312" font-size="54" font-weight="600" fill="#F7F9FA" data-pptx-carrier="true">{{THANK_YOU}}</text></g>
+<g id="ending-contact" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="72 586 720 34"><text id="ending-contact-carrier" x="72" y="610" font-size="20" fill="#DCEBED" data-pptx-carrier="true">{{CONTACT_INFO}}</text></g>
+<g id="ending-date" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="72 628 720 28"><text id="ending-date-carrier" x="72" y="648" font-size="16" fill="#AABBC1" data-pptx-carrier="true">{{DATE}}</text></g>
+</svg>

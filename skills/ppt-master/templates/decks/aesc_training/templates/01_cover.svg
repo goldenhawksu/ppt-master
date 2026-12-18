@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_training_dark_master" data-pptx-master-name="AESC Training Dark" data-pptx-layout="aesc_training_cover" data-pptx-layout-name="AESC Training · Cover">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#102B3A" data-pptx-layer="master" data-pptx-editable="false"/>
+<text id="nav-item-1" x="596" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">1 政策</text>
+<text id="nav-item-2" x="684" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">2 需求</text>
+<text id="nav-item-3" x="772" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">3 系统</text>
+<text id="nav-item-4" x="860" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">4 设备</text>
+<text id="nav-item-5" x="948" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">5 方案</text>
+<text id="nav-item-6" x="1036" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">6 工程</text>
+<text id="nav-item-7" x="1124" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">7 服务</text>
+<line id="cover-hdr-rule" x1="72" y1="108" x2="1208" y2="108" stroke="#AABBC1" stroke-opacity="0.35" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="cover-accent" x="72" y="196" width="56" height="6" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="cover-kicker" x="72" y="258" font-size="18" fill="#DCEBED" letter-spacing="3" data-pptx-layer="layout" data-pptx-editable="false">储能系统 · 工程与服务培训</text>
+<path id="motif-frame" d="M912 192 H1152 V476 H912 Z M936 216 H1128 V452 H936 Z" fill="none" stroke="#AABBC1" stroke-opacity="0.3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path id="motif-bus" d="M936 268 H1000 V326 H1072 V394 H1128 M1000 268 V216 M1072 326 H1128" fill="none" stroke="#DCEBED" stroke-opacity="0.55" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path id="motif-active" d="M912 394 H984 V430 H1072" fill="none" stroke="#007F86" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="motif-node-1" cx="984" cy="394" r="5" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="motif-node-2" cx="1072" cy="430" r="5" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="cover-ftr-rule" x1="72" y1="566" x2="1208" y2="566" stroke="#AABBC1" stroke-opacity="0.35" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="cover-motto" x="1208" y="648" font-size="14" fill="#AABBC1" text-anchor="end" data-pptx-layer="layout" data-pptx-editable="false">理解系统 · 明确边界 · 落实交付</text>
+<g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="72 52 360 36"><text id="brand-label-carrier" x="72" y="77" font-size="24" font-weight="600" fill="#F7F9FA" data-pptx-carrier="true">{{BRAND_LABEL}}</text></g>
+<g id="cover-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 288 800 88"><text id="cover-title-carrier" x="72" y="350" font-size="54" font-weight="600" fill="#F7F9FA" data-pptx-carrier="true">{{TITLE}}</text></g>
+<g id="cover-subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="72 384 800 40"><text id="cover-subtitle-carrier" x="72" y="410" font-size="24" fill="#DCEBED" data-pptx-carrier="true">{{SUBTITLE}}</text></g>
+<g id="cover-author" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="72 586 720 34"><text id="cover-author-carrier" x="72" y="610" font-size="20" fill="#F7F9FA" data-pptx-carrier="true">{{AUTHOR}}</text></g>
+<g id="cover-date" data-pptx-placeholder="date" data-pptx-idx="4" data-pptx-bounds="72 628 720 28"><text id="cover-date-carrier" x="72" y="648" font-size="16" fill="#AABBC1" data-pptx-carrier="true">{{DATE}}</text></g>
+</svg>

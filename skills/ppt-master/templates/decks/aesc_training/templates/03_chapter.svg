@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_training_dark_master" data-pptx-master-name="AESC Training Dark" data-pptx-layout="aesc_training_chapter" data-pptx-layout-name="AESC Training · Chapter">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#102B3A" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="nav-active-bg" x="760" y="42" width="84" height="34" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="nav-item-1" x="596" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">1 政策</text>
+<text id="nav-item-2" x="684" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">2 需求</text>
+<text id="nav-item-3" x="772" y="65" font-size="14" font-weight="600" fill="#F7F9FA" data-pptx-layer="layout" data-pptx-editable="false">3 系统</text>
+<text id="nav-item-4" x="860" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">4 设备</text>
+<text id="nav-item-5" x="948" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">5 方案</text>
+<text id="nav-item-6" x="1036" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">6 工程</text>
+<text id="nav-item-7" x="1124" y="65" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">7 服务</text>
+<rect id="chapter-accent" x="72" y="278" width="56" height="6" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="chapter-obj-rule" x1="72" y1="508" x2="1208" y2="508" stroke="#AABBC1" stroke-opacity="0.4" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="chapter-obj-lbl" x="72" y="550" font-size="16" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">完成本层后，你应能够</text>
+<path id="layer-boxes" d="M976 216 H1208 V246 H976 Z M1008 270 H1208 V300 H1008 Z M1040 324 H1208 V354 H1040 Z" fill="none" stroke="#AABBC1" stroke-opacity="0.4" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<path id="layer-link" d="M952 232 H936 V338 H1024" fill="none" stroke="#007F86" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+<circle id="layer-dot" cx="1024" cy="338" r="4" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="chapter-ftr-note" x="72" y="648" font-size="14" fill="#AABBC1" data-pptx-layer="layout" data-pptx-editable="false">从学习目标到工程应用</text>
+<g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="72 51 360 36"><text id="brand-label-carrier" x="72" y="76" font-size="22" font-weight="600" fill="#F7F9FA" data-pptx-carrier="true">{{BRAND_LABEL}}</text></g>
+<g id="section-name" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="880 82 328 30"><text id="section-name-carrier" x="1208" y="104" font-size="16" fill="#DCEBED" text-anchor="end" data-pptx-carrier="true">{{SECTION_NAME}}</text></g>
+<g id="chapter-number" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="72 172 360 96"><text id="chapter-number-carrier" x="72" y="242" font-size="72" font-weight="600" fill="#DCEBED" data-pptx-carrier="true">{{CHAPTER_NUM}}</text></g>
+<g id="chapter-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 308 820 72"><text id="chapter-title-carrier" x="72" y="358" font-size="46" font-weight="600" fill="#F7F9FA" data-pptx-carrier="true">{{CHAPTER_TITLE}}</text></g>
+<g id="chapter-desc" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="72 390 820 38"><text id="chapter-desc-carrier" x="72" y="416" font-size="22" fill="#DCEBED" data-pptx-carrier="true">{{CHAPTER_DESC}}</text></g>
+<g id="learning-goal" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="72 566 1136 38"><text id="learning-goal-carrier" x="72" y="592" font-size="24" font-weight="600" fill="#F7F9FA" data-pptx-carrier="true">{{LEARNING_GOAL}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1140 630 68 26"><text id="page-number-carrier" x="1208" y="648" font-size="14" fill="#AABBC1" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

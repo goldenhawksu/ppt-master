@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_training_light_master" data-pptx-master-name="AESC Training Light" data-pptx-layout="aesc_training_content" data-pptx-layout-name="AESC Training · Equipment Briefing">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#F7F9FA" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="nav-active-bg" x="760" y="42" width="84" height="34" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="nav-item-1" x="596" y="65" font-size="14" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">1 政策</text>
+<text id="nav-item-2" x="684" y="65" font-size="14" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">2 需求</text>
+<text id="nav-item-3" x="772" y="65" font-size="14" font-weight="600" fill="#F7F9FA" data-pptx-layer="layout" data-pptx-editable="false">3 系统</text>
+<text id="nav-item-4" x="860" y="65" font-size="14" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">4 设备</text>
+<text id="nav-item-5" x="948" y="65" font-size="14" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">5 方案</text>
+<text id="nav-item-6" x="1036" y="65" font-size="14" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">6 工程</text>
+<text id="nav-item-7" x="1124" y="65" font-size="14" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">7 服务</text>
+<rect id="title-accent" x="72" y="116" width="4" height="32" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<line id="title-rule" x1="72" y1="198" x2="1208" y2="198" stroke="#CFDADD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="takeaway-bg" x="72" y="558" width="1136" height="56" fill="#DCEBED" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="takeaway-bar" x="88" y="574" width="4" height="24" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="takeaway-lbl" x="108" y="594" font-size="20" font-weight="600" fill="#102B3A" data-pptx-layer="layout" data-pptx-editable="false">工程启示</text>
+<image id="eq-cabinet" href="../images/equipment_battery_cabinet.png" x="104" y="220" width="300" height="300" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="eq-cabinet-cap" x="254" y="538" font-size="14" fill="#34454D" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">通用储能柜示意，以项目资料为准</text>
+<line id="eq-divider" x1="456" y1="230" x2="456" y2="512" stroke="#CFDADD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="eq-h1" x="504" y="306" font-size="20" font-weight="600" fill="#007F86" data-pptx-layer="layout" data-pptx-editable="false">功能与系统位置</text>
+<text id="eq-b1" x="504" y="338" font-size="20" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">说明设备承担的功能及上下游边界</text>
+<text id="eq-h2" x="504" y="398" font-size="20" font-weight="600" fill="#102B3A" data-pptx-layer="layout" data-pptx-editable="false">关键接口与适用条件</text>
+<text id="eq-b2" x="504" y="430" font-size="20" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">按批准资料补充输入、输出、环境与维护要求</text>
+<text id="eq-seq" x="504" y="490" font-size="18" fill="#34454D" data-pptx-layer="layout" data-pptx-editable="false">教学顺序：识别设备 → 理解功能 → 核对接口</text>
+<g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="72 51 360 36"><text id="brand-label-carrier" x="72" y="76" font-size="22" font-weight="600" fill="#102B3A" data-pptx-carrier="true">{{BRAND_LABEL}}</text></g>
+<g id="section-name" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="880 78 328 28"><text id="section-name-carrier" x="1208" y="100" font-size="16" fill="#34454D" text-anchor="end" data-pptx-carrier="true">{{SECTION_NAME}}</text></g>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="92 108 820 46"><text id="page-title-carrier" x="92" y="142" font-size="32" font-weight="600" fill="#102B3A" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+<g id="key-message" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="72 156 1136 34"><text id="key-message-carrier" x="72" y="180" font-size="20" fill="#34454D" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
+<g id="content" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-bounds="504 230 704 38"><text id="content-carrier" x="504" y="256" font-size="24" font-weight="600" fill="#102B3A" data-pptx-carrier="true">{{CONTENT_AREA}}</text></g>
+<g id="takeaway" data-pptx-placeholder="body" data-pptx-idx="90" data-pptx-bounds="280 570 912 34"><text id="takeaway-carrier" x="280" y="594" font-size="20" fill="#34454D" data-pptx-carrier="true">{{TAKEAWAY}}</text></g>
+<g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="72 630 1050 26"><text id="source-carrier" x="72" y="648" font-size="14" fill="#34454D" data-pptx-carrier="true">{{SOURCE}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1140 630 68 26"><text id="page-number-carrier" x="1208" y="648" font-size="14" fill="#34454D" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>
