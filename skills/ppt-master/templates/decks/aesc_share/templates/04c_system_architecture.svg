@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif"
+  data-pptx-master="aesc_share_master" data-pptx-master-name="AESC CTS Share"
+  data-pptx-layout="aesc_share_system_architecture" data-pptx-layout-name="AESC Share · System Architecture Overview">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <image id="header-logo" href="../images/logo_aesc_cts.png" x="1040" y="18" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="eyebrow-dash" x="72" y="34" width="24" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="header-hairline" x1="340" y1="36" x2="980" y2="36" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="header-node-l" cx="340" cy="36" r="2.5" fill="#9B9B9B" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="header-node-r" cx="980" cy="36" r="4" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-divider" x1="72" y1="128" x2="1224" y2="128" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="takeaway-bg" x="72" y="556" width="1152" height="60" rx="4" fill="#F5F5F4" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="takeaway-bar" x="72" y="556" width="5" height="60" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="takeaway-lbl" x="96" y="592" font-size="16" font-weight="700" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false">全局视角启示</text>
+  <line id="bottom-nav-rule" x1="72" y1="654" x2="1224" y2="654" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="section-name" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="104 24 228 24"><text id="section-name-carrier" x="104" y="40" font-size="14" fill="#6E6C69" data-pptx-carrier="true">{{SECTION_NAME}}</text></g>
+  <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 48 1152 46"><text id="page-title-carrier" x="72" y="80" font-size="32" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+  <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="72 96 1152 28"><text id="key-message-carrier" x="72" y="114" font-size="18" fill="#3A3838" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
+  <g id="arch-subtitle" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="72 140 940 32"><text id="arch-subtitle-carrier" x="72" y="162" font-size="18" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{CONTENT_AREA}}</text></g>
+  <g id="arch-zoom-trigger" data-pptx-bounds="1032 140 192 30">
+    <a href="#slide-13"><g id="arch-zoom-btn"><rect x="1032" y="140" width="192" height="30" rx="15" fill="#1A1818" stroke="#B78E52" stroke-width="1"/><text x="1128" y="160" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">进入细节放大页 →</text></g></a>
+  </g>
+  <g id="system-topology-slot" data-pptx-placeholder="object" data-pptx-idx="4" data-pptx-binding="proxy" data-pptx-bounds="72 184 1152 356"><g id="system-topology-visual">
+    <rect x="336" y="188" width="520" height="44" rx="4" fill="#F5F5F4" stroke="#B78E52" stroke-width="1.5"/>
+    <text x="596" y="216" font-size="16" font-weight="700" fill="#1A1818" text-anchor="middle">EMS · 全局监控与能量协调层</text>
+    <path d="M408 232 V252 H176 V274 M596 232 V274 M784 232 V252 H848 V274" fill="none" stroke="#3A3838" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <rect x="84" y="274" width="184" height="248" rx="4" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1"/>
+    <image href="../images/equipment_battery_cabinet.png" x="102" y="286" width="148" height="148" preserveAspectRatio="xMidYMid meet"/>
+    <text x="176" y="468" font-size="18" font-weight="700" fill="#1A1818" text-anchor="middle">电池系统</text>
+    <text x="176" y="494" font-size="13" fill="#6E6C69" text-anchor="middle">含 BMS 管理层</text>
+    <rect x="420" y="274" width="184" height="248" rx="4" fill="#F7F9FA" stroke="#B78E52" stroke-width="1.5"/>
+    <image href="../images/equipment_pcs.png" x="438" y="286" width="148" height="148" preserveAspectRatio="xMidYMid meet"/>
+    <text x="512" y="468" font-size="18" font-weight="700" fill="#1A1818" text-anchor="middle">PCS 变流器</text>
+    <text x="512" y="494" font-size="13" fill="#6E6C69" text-anchor="middle">交直流能量转换</text>
+    <rect x="756" y="274" width="184" height="248" rx="4" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1"/>
+    <image href="../images/equipment_transformer.png" x="774" y="286" width="148" height="148" preserveAspectRatio="xMidYMid meet"/>
+    <text x="848" y="468" font-size="18" font-weight="700" fill="#1A1818" text-anchor="middle">箱变 / 升压变</text>
+    <text x="848" y="494" font-size="13" fill="#6E6C69" text-anchor="middle">并网电压适配</text>
+    <rect x="1048" y="346" width="164" height="84" rx="4" fill="#F5F5F4" stroke="#3A3838" stroke-width="1.5"/>
+    <text x="1130" y="384" font-size="18" font-weight="700" fill="#1A1818" text-anchor="middle">并网点 / 负载</text>
+    <text x="1130" y="408" font-size="13" fill="#6E6C69" text-anchor="middle">PCC / Grid</text>
+    <g stroke="#B78E52" stroke-width="2.5"><line x1="276" y1="388" x2="412" y2="388"/><line x1="612" y1="388" x2="748" y2="388"/><line x1="948" y1="388" x2="1040" y2="388"/></g>
+    <g fill="#B78E52"><polygon points="276,388 286,382 286,394"/><polygon points="412,388 402,382 402,394"/><polygon points="612,388 622,382 622,394"/><polygon points="748,388 738,382 738,394"/><polygon points="948,388 958,382 958,394"/><polygon points="1040,388 1030,382 1030,394"/></g>
+    <g font-size="14" font-weight="700" fill="#3A3838" text-anchor="middle"><text x="344" y="370">DC 双向</text><text x="680" y="370">AC 双向</text><text x="994" y="370">HV</text></g>
+  </g></g>
+  <g id="takeaway" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="220 568 980 36"><text id="takeaway-carrier" x="220" y="592" font-size="18" fill="#1A1818" data-pptx-carrier="true">{{TAKEAWAY}}</text></g>
+  <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="72 630 1050 22"><text id="source-carrier" x="72" y="645" font-size="12" fill="#9B9B9B" data-pptx-carrier="true">{{SOURCE}}</text></g>
+  <g id="bottom-nav" data-pptx-bounds="72 664 1044 30">
+    <a href="#slide-2"><g id="nav-pill-1"><rect x="72" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="195" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">01 概览与目标</text></g></a>
+    <a href="#slide-7"><g id="nav-pill-2"><rect x="338" y="664" width="246" height="30" rx="15" fill="#1A1818" stroke="#B78E52" stroke-width="1.5"/><text x="461" y="683" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">02 架构与设备</text></g></a>
+    <a href="#slide-9"><g id="nav-pill-3"><rect x="604" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="727" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">03 进度与甘特</text></g></a>
+    <a href="#slide-12"><g id="nav-pill-4"><rect x="870" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="993" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">04 总结与详情</text></g></a>
+  </g>
+  <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1136 666 88 26"><text id="page-number-carrier" x="1224" y="684" font-size="13" fill="#6E6C69" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

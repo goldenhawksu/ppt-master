@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif"
+  data-pptx-master="aesc_share_master" data-pptx-master-name="AESC CTS Share"
+  data-pptx-layout="aesc_share_ending" data-pptx-layout-name="AESC Share · Closing">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="closing-band" x="72" y="196" width="1152" height="296" rx="4" fill="#F5F5F4" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="closing-gold-rule" x="592" y="344" width="96" height="3" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <image id="closing-logo" href="../images/logo_aesc_cts.png" x="548" y="636" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="ending-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="140 232 1000 84"><text id="ending-title-carrier" x="640" y="292" font-size="44" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{THANK_YOU}}</text></g>
+  <g id="closing-note" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="140 366 1000 44"><text id="closing-note-carrier" x="640" y="394" font-size="20" fill="#3A3838" text-anchor="middle" data-pptx-carrier="true">{{CLOSING_NOTE}}</text></g>
+  <g id="ending-contact" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="140 418 1000 32"><text id="ending-contact-carrier" x="640" y="438" font-size="15" fill="#6E6C69" text-anchor="middle" data-pptx-carrier="true">{{CONTACT_INFO}}</text></g>
+  <g id="ending-date" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="140 454 1000 28"><text id="ending-date-carrier" x="640" y="470" font-size="13" fill="#9B9B9B" text-anchor="middle" data-pptx-carrier="true">{{DATE}}</text></g>
+</svg>

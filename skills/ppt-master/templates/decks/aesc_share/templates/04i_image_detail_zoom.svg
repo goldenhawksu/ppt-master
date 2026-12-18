@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif"
+  data-pptx-master="aesc_share_master" data-pptx-master-name="AESC CTS Share"
+  data-pptx-layout="aesc_share_image_detail_zoom" data-pptx-layout-name="AESC Share · Image Detail Zoom">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <image id="header-logo" href="../images/logo_aesc_cts.png" x="1040" y="18" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="eyebrow-dash" x="72" y="34" width="24" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="zoom-eyebrow" x="106" y="40" font-size="14" font-weight="700" fill="#3A3838" letter-spacing="1" data-pptx-layer="layout" data-pptx-editable="false">IMAGE DETAIL</text>
+  <rect id="zoom-frame" x="72" y="68" width="1152" height="572" rx="4" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="bottom-nav-rule" x1="72" y1="654" x2="1224" y2="654" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="zoom-picture" data-pptx-placeholder="picture" data-pptx-idx="0" data-pptx-bounds="92 84 1112 540"><image id="zoom-picture-carrier" href="../images/equipment_pcs.png" x="92" y="84" width="1112" height="540" preserveAspectRatio="xMidYMid meet" data-pptx-carrier="true"/></g>
+  <g id="image-caption" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="72 664 920 30"><text id="image-caption-carrier" x="72" y="684" font-size="14" fill="#3A3838" data-pptx-carrier="true">{{IMAGE_CAPTION}}</text></g>
+  <g id="zoom-back-control" data-pptx-bounds="1016 664 116 30">
+    <a href="#slide-7"><g id="zoom-back-btn"><rect x="1016" y="664" width="116" height="30" rx="15" fill="#1A1818" stroke="#B78E52" stroke-width="1"/><text x="1074" y="684" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">← Back</text></g></a>
+  </g>
+  <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1144 666 80 26"><text id="page-number-carrier" x="1224" y="684" font-size="13" fill="#6E6C69" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

@@ -29,6 +29,12 @@
     "page_count": 13,
     "primary_color": "#2563EB"
   },
+  "aesc_share": {
+    "summary": "AESC CTS 项目进展、系统架构分享与工程培训综合模板（严格遵循 CTS 黑白灰金规范与字号阶梯，内置甘特图进度规则、AI 工业设备图形及「剥洋葱」三级交互放大链路）。",
+    "canvas_format": "ppt169",
+    "page_count": 14,
+    "primary_color": "#B78E52"
+  },
   "aesc_training": {
     "summary": "面向储能项目、工程交付与运维服务人员的工业科技培训模板，采用双母版分层导航、结论—证据—启示结构与优先生图的通用设备插图。",
     "canvas_format": "ppt169",

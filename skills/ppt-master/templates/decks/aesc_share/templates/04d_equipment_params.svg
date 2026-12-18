@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif"
+  data-pptx-master="aesc_share_master" data-pptx-master-name="AESC CTS Share"
+  data-pptx-layout="aesc_share_equipment_params" data-pptx-layout-name="AESC Share · Parameters and Metrics">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <image id="header-logo" href="../images/logo_aesc_cts.png" x="1040" y="18" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="eyebrow-dash" x="72" y="34" width="24" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="header-hairline" x1="340" y1="36" x2="980" y2="36" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="header-node-l" cx="340" cy="36" r="2.5" fill="#9B9B9B" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="header-node-r" cx="980" cy="36" r="4" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-divider" x1="72" y1="128" x2="1224" y2="128" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="m-card-1" x="72" y="148" width="624" height="118" rx="4" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="m-bar-1" x="72" y="148" width="5" height="118" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="m-card-2" x="72" y="285" width="624" height="118" rx="4" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="m-bar-2" x="72" y="285" width="5" height="118" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="m-card-3" x="72" y="422" width="624" height="118" rx="4" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="m-bar-3" x="72" y="422" width="5" height="118" fill="#6E6C69" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="m-pic-frame" x="728" y="148" width="496" height="392" rx="4" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="takeaway-bg" x="72" y="556" width="1152" height="60" rx="4" fill="#F5F5F4" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="takeaway-bar" x="72" y="556" width="5" height="60" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="takeaway-lbl" x="96" y="592" font-size="16" font-weight="700" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false">参数口径启示</text>
+  <line id="bottom-nav-rule" x1="72" y1="654" x2="1224" y2="654" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="section-name" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="104 24 228 24"><text id="section-name-carrier" x="104" y="40" font-size="14" fill="#6E6C69" data-pptx-carrier="true">{{SECTION_NAME}}</text></g>
+  <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 48 1152 46"><text id="page-title-carrier" x="72" y="80" font-size="32" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+  <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="72 96 1152 28"><text id="key-message-carrier" x="72" y="114" font-size="18" fill="#3A3838" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
+  <g id="metric-lbl-1" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="96 158 260 32"><text id="metric-lbl-1-carrier" x="96" y="180" font-size="18" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{LABEL_1}}</text></g>
+  <g id="metric-scope-1" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="96 198 260 54"><text id="metric-scope-1-carrier" x="96" y="218" font-size="14" fill="#6E6C69" data-pptx-carrier="true">{{SCOPE_1}}</text></g>
+  <g id="metric-val-1" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="376 158 200 76"><text id="metric-val-1-carrier" x="568" y="210" font-size="48" font-weight="700" fill="#B78E52" text-anchor="end" data-pptx-carrier="true">{{VALUE_1}}</text></g>
+  <g id="metric-unit-1" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="584 176 96 36"><text id="metric-unit-1-carrier" x="584" y="202" font-size="18" font-weight="700" fill="#3A3838" data-pptx-carrier="true">{{UNIT_1}}</text></g>
+  <g id="metric-lbl-2" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="96 295 260 32"><text id="metric-lbl-2-carrier" x="96" y="317" font-size="18" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{LABEL_2}}</text></g>
+  <g id="metric-scope-2" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="96 335 260 54"><text id="metric-scope-2-carrier" x="96" y="355" font-size="14" fill="#6E6C69" data-pptx-carrier="true">{{SCOPE_2}}</text></g>
+  <g id="metric-val-2" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="376 295 200 76"><text id="metric-val-2-carrier" x="568" y="347" font-size="48" font-weight="700" fill="#1A1818" text-anchor="end" data-pptx-carrier="true">{{VALUE_2}}</text></g>
+  <g id="metric-unit-2" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="584 313 96 36"><text id="metric-unit-2-carrier" x="584" y="339" font-size="18" font-weight="700" fill="#3A3838" data-pptx-carrier="true">{{UNIT_2}}</text></g>
+  <g id="metric-lbl-3" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="96 432 260 32"><text id="metric-lbl-3-carrier" x="96" y="454" font-size="18" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{LABEL_3}}</text></g>
+  <g id="metric-scope-3" data-pptx-placeholder="body" data-pptx-idx="12" data-pptx-bounds="96 472 260 54"><text id="metric-scope-3-carrier" x="96" y="492" font-size="14" fill="#6E6C69" data-pptx-carrier="true">{{SCOPE_3}}</text></g>
+  <g id="metric-val-3" data-pptx-placeholder="body" data-pptx-idx="13" data-pptx-bounds="376 432 200 76"><text id="metric-val-3-carrier" x="568" y="484" font-size="48" font-weight="700" fill="#1A1818" text-anchor="end" data-pptx-carrier="true">{{VALUE_3}}</text></g>
+  <g id="metric-unit-3" data-pptx-placeholder="body" data-pptx-idx="14" data-pptx-bounds="584 450 96 36"><text id="metric-unit-3-carrier" x="584" y="476" font-size="18" font-weight="700" fill="#3A3838" data-pptx-carrier="true">{{UNIT_3}}</text></g>
+  <g id="equipment-visual" data-pptx-placeholder="picture" data-pptx-idx="15" data-pptx-bounds="808 176 336 300"><image id="equipment-visual-carrier" href="../images/equipment_pcs.png" x="808" y="176" width="336" height="300" preserveAspectRatio="xMidYMid meet" data-pptx-carrier="true"/></g>
+  <g id="pic-caption" data-pptx-placeholder="body" data-pptx-idx="16" data-pptx-bounds="748 492 456 34"><text id="pic-caption-carrier" x="976" y="514" font-size="14" fill="#6E6C69" text-anchor="middle" data-pptx-carrier="true">{{PIC_CAPTION}}</text></g>
+  <g id="takeaway" data-pptx-placeholder="body" data-pptx-idx="17" data-pptx-bounds="220 568 980 36"><text id="takeaway-carrier" x="220" y="592" font-size="18" fill="#1A1818" data-pptx-carrier="true">{{TAKEAWAY}}</text></g>
+  <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="72 630 1050 22"><text id="source-carrier" x="72" y="645" font-size="12" fill="#9B9B9B" data-pptx-carrier="true">{{SOURCE}}</text></g>
+  <g id="bottom-nav" data-pptx-bounds="72 664 1044 30">
+    <a href="#slide-2"><g id="nav-pill-1"><rect x="72" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="195" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">01 概览与目标</text></g></a>
+    <a href="#slide-7"><g id="nav-pill-2"><rect x="338" y="664" width="246" height="30" rx="15" fill="#1A1818" stroke="#B78E52" stroke-width="1.5"/><text x="461" y="683" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">02 架构与设备</text></g></a>
+    <a href="#slide-9"><g id="nav-pill-3"><rect x="604" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="727" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">03 进度与甘特</text></g></a>
+    <a href="#slide-12"><g id="nav-pill-4"><rect x="870" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="993" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">04 总结与详情</text></g></a>
+  </g>
+  <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1136 666 88 26"><text id="page-number-carrier" x="1224" y="684" font-size="13" fill="#6E6C69" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>
