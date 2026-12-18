@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Calibri, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_project_master" data-pptx-master-name="AESC Project Management" data-pptx-layout="aesc_project_master_timeline" data-pptx-layout-name="AESC Project · Master Timeline">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="top-bar" x="0" y="0" width="1280" height="6" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="top-confidential" x="1162" y="24" font-size="13" fill="#000000" data-pptx-layer="layout" data-pptx-editable="false">AESC CONFIDENTIAL</text>
+<line id="title-rule" x1="20" y1="80" x2="1262" y2="80" stroke="#3B3B44" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="tl-banner" x="33" y="95" width="1214" height="30" fill="#3C3A45" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="tl-hdr-col" x="33" y="125" width="200" height="26" fill="#44546A" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="tl-hdr-lbl" x="49" y="143" font-size="13" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">Stage / Work Package</text>
+<rect id="tl-hdr-2026" x="233" y="125" width="480" height="26" fill="#5B9BD5" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="tl-hdr-2026-lbl" x="473" y="143" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2026 (Q3 - Q4)</text>
+<rect id="tl-hdr-2027" x="713" y="125" width="534" height="26" fill="#41719C" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="tl-hdr-2027-lbl" x="980" y="143" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2027 (Q1 - Q4)</text>
+<rect id="tl-phase-bg-1" x="33" y="151" width="200" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="tl-phase-bg-2" x="33" y="199" width="200" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="tl-phase-bg-3" x="33" y="247" width="200" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="tl-phase-bg-4" x="33" y="295" width="200" height="48" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="ms-card" x="33" y="351" width="1214" height="64" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="ms-title" x="49" y="377" font-size="13" font-weight="700" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false">KEY CONTRACT MILESTONES</text>
+<polygon id="ms-dot-1" points="293,389 301,397 293,405 285,397" fill="#ED7D31" data-pptx-layer="layout" data-pptx-editable="false"/>
+<polygon id="ms-dot-2" points="593,389 601,397 593,405 585,397" fill="#ED7D31" data-pptx-layer="layout" data-pptx-editable="false"/>
+<polygon id="ms-dot-3" points="933,389 941,397 933,405 925,397" fill="#ED7D31" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="footer-bg" x="0" y="656" width="1280" height="64" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="footer-logo" href="../images/logo_aesc_white.png" x="12" y="660" width="150" height="54" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="footer-legal" x="180" y="678" font-size="11" fill="#F2F2F2" font-style="italic" data-pptx-layer="layout" data-pptx-editable="false"><tspan x="180" dy="0">Without AESC’s explicit authorization, any recording of photos, screen captures, videos or other form of data collection for the purpose of reproducing</tspan><tspan x="180" dy="14">or disseminating information contained in this document is strictly prohibited, and AESC reserves the right to pursue violations of its information security</tspan><tspan x="180" dy="14">policy to the fullest extent permitted by law.</tspan></text>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="33 34 1110 42"><text id="page-title-carrier" x="33" y="65" font-size="28" font-weight="700" fill="#000000" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+<g id="timeline-title" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="49 98 1180 24"><text id="timeline-title-carrier" x="49" y="115" font-size="14" font-weight="700" fill="#FFFFFF" data-pptx-carrier="true">{{TIMELINE_TITLE}}</text></g>
+<g id="phase-1-label" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="49 163 176 26"><text id="phase-1-label-carrier" x="49" y="181" font-size="13" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{PHASE_1_LABEL}}</text></g>
+<g id="phase-2-label" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="49 211 176 26"><text id="phase-2-label-carrier" x="49" y="229" font-size="13" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{PHASE_2_LABEL}}</text></g>
+<g id="phase-3-label" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="49 259 176 26"><text id="phase-3-label-carrier" x="49" y="277" font-size="13" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{PHASE_3_LABEL}}</text></g>
+<g id="phase-4-label" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="49 307 176 26"><text id="phase-4-label-carrier" x="49" y="325" font-size="13" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{PHASE_4_LABEL}}</text></g>
+<g id="timeline-bars-slot" data-pptx-placeholder="object" data-pptx-idx="6" data-pptx-binding="proxy" data-pptx-bounds="233 151 1014 192"><g id="timeline-bars-visual">
+<rect x="233" y="151" width="1014" height="48" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="233" y="199" width="1014" height="48" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="233" y="247" width="1014" height="48" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="233" y="295" width="1014" height="48" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="273" y="163" width="280" height="24" rx="3" fill="#4472C4"/>
+<text x="413" y="179" font-size="12" fill="#FFFFFF" text-anchor="middle">Engineering &amp; Bidding</text>
+<rect x="453" y="211" width="340" height="24" rx="3" fill="#17795E"/>
+<text x="623" y="227" font-size="12" fill="#FFFFFF" text-anchor="middle">Manufacturing &amp; FAT</text>
+<rect x="713" y="259" width="260" height="24" rx="3" fill="#5B9BD5"/>
+<text x="843" y="275" font-size="12" fill="#FFFFFF" text-anchor="middle">Ocean Freight &amp; Drayage</text>
+<rect x="913" y="307" width="280" height="24" rx="3" fill="#70AD47"/>
+<text x="1053" y="323" font-size="12" fill="#FFFFFF" text-anchor="middle">Delivery &amp; Commissioning</text>
+</g></g>
+<g id="milestone-1" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="311 386 260 22"><text id="milestone-1-carrier" x="311" y="400" font-size="12" fill="#334155" data-pptx-carrier="true">{{MILESTONE_1}}</text></g>
+<g id="milestone-2" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="611 386 260 22"><text id="milestone-2-carrier" x="611" y="400" font-size="12" fill="#334155" data-pptx-carrier="true">{{MILESTONE_2}}</text></g>
+<g id="milestone-3" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="951 386 280 22"><text id="milestone-3-carrier" x="951" y="400" font-size="12" fill="#334155" data-pptx-carrier="true">{{MILESTONE_3}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1180 676 64 30"><text id="page-number-carrier" x="1240" y="700" font-size="14" fill="#FFFFFF" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

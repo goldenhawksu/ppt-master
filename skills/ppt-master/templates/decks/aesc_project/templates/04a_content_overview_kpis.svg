@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Calibri, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_project_master" data-pptx-master-name="AESC Project Management" data-pptx-layout="aesc_project_overview_kpis" data-pptx-layout-name="AESC Project · Overview and KPIs">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="top-bar" x="0" y="0" width="1280" height="6" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="top-confidential" x="1162" y="24" font-size="13" fill="#000000" data-pptx-layer="layout" data-pptx-editable="false">AESC CONFIDENTIAL</text>
+<line id="title-rule" x1="20" y1="80" x2="1262" y2="80" stroke="#3B3B44" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="kpi-tile-1" x="33" y="92" width="232" height="84" rx="4" fill="#F3F4F6" stroke="#D5D8DE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="kpi-tile-2" x="278" y="92" width="232" height="84" rx="4" fill="#F3F4F6" stroke="#D5D8DE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="kpi-tile-3" x="523" y="92" width="232" height="84" rx="4" fill="#F3F4F6" stroke="#D5D8DE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="kpi-tile-4" x="768" y="92" width="232" height="84" rx="4" fill="#F3F4F6" stroke="#D5D8DE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="kpi-tile-5" x="1013" y="92" width="234" height="84" rx="4" fill="#F3F4F6" stroke="#D5D8DE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="facts-banner" x="33" y="190" width="760" height="28" fill="#3C3A45" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="facts-banner-lbl" x="49" y="209" font-size="13" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">PROJECT FACTS</text>
+<rect id="fact-k-bg-1" x="33" y="218" width="200" height="32" fill="#E6E8EC" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="fact-v-bg-1" x="233" y="218" width="560" height="32" fill="#F3F4F6" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="fact-k-bg-2" x="33" y="250" width="200" height="32" fill="#E6E8EC" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="fact-v-bg-2" x="233" y="250" width="560" height="32" fill="#F3F4F6" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="fact-k-bg-3" x="33" y="282" width="200" height="32" fill="#E6E8EC" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="fact-v-bg-3" x="233" y="282" width="560" height="32" fill="#F3F4F6" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="fact-k-bg-4" x="33" y="314" width="200" height="32" fill="#E6E8EC" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="fact-v-bg-4" x="233" y="314" width="560" height="32" fill="#F3F4F6" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="logistics-banner" x="813" y="190" width="434" height="28" fill="#3C3A45" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="logistics-banner-lbl" x="829" y="209" font-size="13" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">SITE &amp; LOGISTICS ROUTE</text>
+<rect id="schedule-bar" x="33" y="360" width="760" height="68" rx="4" fill="#F3F4F6" stroke="#D5D8DE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="schedule-bar-lbl" x="49" y="388" font-size="14" font-weight="700" fill="#1E293B" data-pptx-layer="layout" data-pptx-editable="false">OVERALL DELIVERY SCHEDULE</text>
+<rect id="footer-bg" x="0" y="656" width="1280" height="64" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="footer-logo" href="../images/logo_aesc_white.png" x="12" y="660" width="150" height="54" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="footer-legal" x="180" y="678" font-size="11" fill="#F2F2F2" font-style="italic" data-pptx-layer="layout" data-pptx-editable="false"><tspan x="180" dy="0">Without AESC’s explicit authorization, any recording of photos, screen captures, videos or other form of data collection for the purpose of reproducing</tspan><tspan x="180" dy="14">or disseminating information contained in this document is strictly prohibited, and AESC reserves the right to pursue violations of its information security</tspan><tspan x="180" dy="14">policy to the fullest extent permitted by law.</tspan></text>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="33 34 1110 42"><text id="page-title-carrier" x="33" y="65" font-size="28" font-weight="700" fill="#000000" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+<g id="kpi-1-val" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="49 104 200 42"><text id="kpi-1-val-carrier" x="49" y="134" font-size="30" font-weight="700" fill="#17795E" data-pptx-carrier="true">{{KPI_1_VAL}}</text></g>
+<g id="kpi-1-label" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="49 146 200 24"><text id="kpi-1-label-carrier" x="49" y="160" font-size="13" fill="#22222A" data-pptx-carrier="true">{{KPI_1_LABEL}}</text></g>
+<g id="kpi-2-val" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="294 104 200 42"><text id="kpi-2-val-carrier" x="294" y="134" font-size="30" font-weight="700" fill="#17795E" data-pptx-carrier="true">{{KPI_2_VAL}}</text></g>
+<g id="kpi-2-label" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="294 146 200 24"><text id="kpi-2-label-carrier" x="294" y="160" font-size="13" fill="#22222A" data-pptx-carrier="true">{{KPI_2_LABEL}}</text></g>
+<g id="kpi-3-val" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="539 104 200 42"><text id="kpi-3-val-carrier" x="539" y="134" font-size="30" font-weight="700" fill="#17795E" data-pptx-carrier="true">{{KPI_3_VAL}}</text></g>
+<g id="kpi-3-label" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="539 146 200 24"><text id="kpi-3-label-carrier" x="539" y="160" font-size="13" fill="#22222A" data-pptx-carrier="true">{{KPI_3_LABEL}}</text></g>
+<g id="kpi-4-val" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="784 104 200 42"><text id="kpi-4-val-carrier" x="784" y="134" font-size="30" font-weight="700" fill="#17795E" data-pptx-carrier="true">{{KPI_4_VAL}}</text></g>
+<g id="kpi-4-label" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="784 146 200 24"><text id="kpi-4-label-carrier" x="784" y="160" font-size="13" fill="#22222A" data-pptx-carrier="true">{{KPI_4_LABEL}}</text></g>
+<g id="kpi-5-val" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="1029 104 202 42"><text id="kpi-5-val-carrier" x="1029" y="134" font-size="30" font-weight="700" fill="#17795E" data-pptx-carrier="true">{{KPI_5_VAL}}</text></g>
+<g id="kpi-5-label" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="1029 146 202 24"><text id="kpi-5-label-carrier" x="1029" y="160" font-size="13" fill="#22222A" data-pptx-carrier="true">{{KPI_5_LABEL}}</text></g>
+<g id="fact-1-key" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="49 224 176 22"><text id="fact-1-key-carrier" x="49" y="239" font-size="13" font-weight="700" fill="#22222A" data-pptx-carrier="true">{{FACT_1_KEY}}</text></g>
+<g id="fact-1-val" data-pptx-placeholder="body" data-pptx-idx="12" data-pptx-bounds="249 224 536 22"><text id="fact-1-val-carrier" x="249" y="239" font-size="13" fill="#22222A" data-pptx-carrier="true">{{FACT_1_VAL}}</text></g>
+<g id="fact-2-key" data-pptx-placeholder="body" data-pptx-idx="13" data-pptx-bounds="49 256 176 22"><text id="fact-2-key-carrier" x="49" y="271" font-size="13" font-weight="700" fill="#22222A" data-pptx-carrier="true">{{FACT_2_KEY}}</text></g>
+<g id="fact-2-val" data-pptx-placeholder="body" data-pptx-idx="14" data-pptx-bounds="249 256 536 22"><text id="fact-2-val-carrier" x="249" y="271" font-size="13" fill="#22222A" data-pptx-carrier="true">{{FACT_2_VAL}}</text></g>
+<g id="fact-3-key" data-pptx-placeholder="body" data-pptx-idx="15" data-pptx-bounds="49 288 176 22"><text id="fact-3-key-carrier" x="49" y="303" font-size="13" font-weight="700" fill="#22222A" data-pptx-carrier="true">{{FACT_3_KEY}}</text></g>
+<g id="fact-3-val" data-pptx-placeholder="body" data-pptx-idx="16" data-pptx-bounds="249 288 536 22"><text id="fact-3-val-carrier" x="249" y="303" font-size="13" fill="#22222A" data-pptx-carrier="true">{{FACT_3_VAL}}</text></g>
+<g id="fact-4-key" data-pptx-placeholder="body" data-pptx-idx="17" data-pptx-bounds="49 320 176 22"><text id="fact-4-key-carrier" x="49" y="335" font-size="13" font-weight="700" fill="#22222A" data-pptx-carrier="true">{{FACT_4_KEY}}</text></g>
+<g id="fact-4-val" data-pptx-placeholder="body" data-pptx-idx="18" data-pptx-bounds="249 320 536 22"><text id="fact-4-val-carrier" x="249" y="335" font-size="13" fill="#22222A" data-pptx-carrier="true">{{FACT_4_VAL}}</text></g>
+<g id="logistics-map-slot" data-pptx-placeholder="object" data-pptx-idx="19" data-pptx-binding="proxy" data-pptx-bounds="813 218 434 210"><g id="logistics-map-visual">
+<rect x="813" y="218" width="434" height="210" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1030" y="330" font-size="14" fill="#94A3B8" text-anchor="middle">[ Delivery Route / Site Map ]</text>
+</g></g>
+<g id="milestone-summary" data-pptx-placeholder="body" data-pptx-idx="20" data-pptx-bounds="49 396 728 24"><text id="milestone-summary-carrier" x="49" y="412" font-size="13" fill="#64748B" data-pptx-carrier="true">{{MILESTONE_SUMMARY}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1180 676 64 30"><text id="page-number-carrier" x="1240" y="700" font-size="14" fill="#FFFFFF" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>

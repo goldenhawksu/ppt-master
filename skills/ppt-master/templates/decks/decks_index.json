@@ -17,6 +17,12 @@
     "page_count": 10,
     "primary_color": "#2563EB"
   },
+  "aesc_project": {
+    "summary": "AESC battery storage and engineering project management review template for weekly PMO updates, master Gantt timelines, KPI dashboards, work package tracking, and production/logistics schedules.",
+    "canvas_format": "ppt169",
+    "page_count": 10,
+    "primary_color": "#3B3B44"
+  },
   "中国电信": {
     "summary": "中国电信政企数字化方案、转型规划与内部评审，用于说明方案并对齐决策和下一步；采用克制的红灰品牌视觉。",
     "canvas_format": "ppt169",

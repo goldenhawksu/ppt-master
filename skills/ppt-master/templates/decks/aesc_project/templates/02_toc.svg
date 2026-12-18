@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Calibri, &quot;Microsoft YaHei&quot;, sans-serif" data-pptx-master="aesc_project_master" data-pptx-master-name="AESC Project Management" data-pptx-layout="aesc_project_toc" data-pptx-layout-name="AESC Project · Agenda">
+<rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+<rect id="top-bar" x="0" y="0" width="1280" height="6" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="top-confidential" x="1162" y="24" font-size="13" fill="#000000" data-pptx-layer="layout" data-pptx-editable="false">AESC CONFIDENTIAL</text>
+<line id="title-rule" x1="20" y1="80" x2="1262" y2="80" stroke="#3B3B44" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="toc-card-1" x="120" y="140" width="1040" height="72" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="toc-accent-1" x="120" y="140" width="8" height="72" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-1" x="150" y="184" font-size="24" font-weight="700" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+<rect id="toc-card-2" x="120" y="235" width="1040" height="72" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="toc-accent-2" x="120" y="235" width="8" height="72" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-2" x="150" y="279" font-size="24" font-weight="700" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+<rect id="toc-card-3" x="120" y="330" width="1040" height="72" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="toc-accent-3" x="120" y="330" width="8" height="72" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-3" x="150" y="374" font-size="24" font-weight="700" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+<rect id="toc-card-4" x="120" y="425" width="1040" height="72" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="toc-accent-4" x="120" y="425" width="8" height="72" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-4" x="150" y="469" font-size="24" font-weight="700" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+<rect id="toc-card-5" x="120" y="520" width="1040" height="72" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+<rect id="toc-accent-5" x="120" y="520" width="8" height="72" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="toc-num-5" x="150" y="564" font-size="24" font-weight="700" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false">05</text>
+<rect id="footer-bg" x="0" y="656" width="1280" height="64" fill="#3B3B44" data-pptx-layer="layout" data-pptx-editable="false"/>
+<image id="footer-logo" href="../images/logo_aesc_white.png" x="12" y="660" width="150" height="54" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
+<text id="footer-legal" x="180" y="678" font-size="11" fill="#F2F2F2" font-style="italic" data-pptx-layer="layout" data-pptx-editable="false"><tspan x="180" dy="0">Without AESC’s explicit authorization, any recording of photos, screen captures, videos or other form of data collection for the purpose of reproducing</tspan><tspan x="180" dy="14">or disseminating information contained in this document is strictly prohibited, and AESC reserves the right to pursue violations of its information security</tspan><tspan x="180" dy="14">policy to the fullest extent permitted by law.</tspan></text>
+<g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="33 34 1110 42"><text id="page-title-carrier" x="33" y="65" font-size="28" font-weight="700" fill="#000000" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+<g id="toc-item-1-title" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="210 160 370 36"><text id="toc-item-1-title-carrier" x="210" y="184" font-size="20" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{TOC_ITEM_1_TITLE}}</text></g>
+<g id="toc-item-1-desc" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="600 164 540 30"><text id="toc-item-1-desc-carrier" x="600" y="184" font-size="15" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_1_DESC}}</text></g>
+<g id="toc-item-2-title" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="210 255 370 36"><text id="toc-item-2-title-carrier" x="210" y="279" font-size="20" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{TOC_ITEM_2_TITLE}}</text></g>
+<g id="toc-item-2-desc" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="600 259 540 30"><text id="toc-item-2-desc-carrier" x="600" y="279" font-size="15" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_2_DESC}}</text></g>
+<g id="toc-item-3-title" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="210 350 370 36"><text id="toc-item-3-title-carrier" x="210" y="374" font-size="20" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{TOC_ITEM_3_TITLE}}</text></g>
+<g id="toc-item-3-desc" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="600 354 540 30"><text id="toc-item-3-desc-carrier" x="600" y="374" font-size="15" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_3_DESC}}</text></g>
+<g id="toc-item-4-title" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="210 445 370 36"><text id="toc-item-4-title-carrier" x="210" y="469" font-size="20" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{TOC_ITEM_4_TITLE}}</text></g>
+<g id="toc-item-4-desc" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="600 449 540 30"><text id="toc-item-4-desc-carrier" x="600" y="469" font-size="15" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_4_DESC}}</text></g>
+<g id="toc-item-5-title" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="210 540 370 36"><text id="toc-item-5-title-carrier" x="210" y="564" font-size="20" font-weight="700" fill="#1E293B" data-pptx-carrier="true">{{TOC_ITEM_5_TITLE}}</text></g>
+<g id="toc-item-5-desc" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="600 544 540 30"><text id="toc-item-5-desc-carrier" x="600" y="564" font-size="15" fill="#64748B" data-pptx-carrier="true">{{TOC_ITEM_5_DESC}}</text></g>
+<g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1180 676 64 30"><text id="page-number-carrier" x="1240" y="700" font-size="14" fill="#FFFFFF" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+</svg>
