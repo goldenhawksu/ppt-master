@@ -100,3 +100,11 @@
 - `aesc_ppt`：合并 2026-11-03 的 10 页企业报告原型与本仓库的数据可视化扩展指针（`templates/design_spec.md` §IX），替代早期 5 页试点版本，并完成 `icon_sync.py` 图标同步。
 - `aesc_ppt_data_viz`（10 页）、`aesc_pnl`（8 页）、`aesc_project`（10 页）、`aesc_training`（14 页双母版）：均已按 v7.3.0 `--template-mode --canonical-authoring` 与 `template_preview_pptx.py` 验证并注册为内建 Deck。
 
+## 7. 5 合 2 综合模板统合（2026-12-18）
+
+经审查并对齐 CTS 部门 PPT 规范后，已将上述 5 套旧 `aesc_*` Deck 统合并重构为 2 套结构化综合 Deck：
+
+- **`aesc_report`**（`skills/ppt-master/templates/decks/aesc_report/`，13 页）：整合 `aesc_ppt` + `aesc_ppt_data_viz` + `aesc_pnl`，沿用公司摄影封面/封底与四分区保密页眉（仅 R1 CTS 经营复盘场景叠加 `logo_aesc_cts.png`），支持 R1–R4 四类汇报场景选择与原生 Chart/Table JSON。
+- **`aesc_share`**（`skills/ppt-master/templates/decks/aesc_share/`，14 页）：整合 `CTS_课件模板_黑白灰金_交互版V1` + `aesc_project` + `aesc_training`，采用黑白灰金视觉、底部交互导航条、强制甘特图进度规则与 AI 工业图形「剥洋葱」三级放大链路（`04c` → `04b`/`04d` → `04i` + `← Back`）。
+- 原 5 套旧 Deck 已从 `decks_index.json` 与活跃目录移除，历史内容可通过 `backup/pre-upstream-merge-20261218` 分支或 Git 历史追溯。
+

@@ -49,8 +49,8 @@
 
 | ID | Rule (one line) | Owner | Pointer only |
 |---|---|---|---|
-| AESC-V1 | Evidence-led chart preference and AESC-specific adaptation of the vendored source grammar | `templates/decks/aesc_ppt_data_viz/templates/design_spec.md` §VIII | `templates/decks/aesc_ppt/templates/design_spec.md` §IX; `docs/zh/aesc-data-viz.md`; source grammar: `references/data-viz-grammar/SKILL.md` |
-| AESC-V2 | Supplementary SVG audit attributes, discovery, exit codes, and evidence boundaries | `scripts/docs/aesc-data-viz.md` §1–§3 | `templates/decks/aesc_ppt_data_viz/templates/design_spec.md` §VIII; `templates/decks/aesc_ppt/templates/design_spec.md` §IX; `docs/zh/aesc-data-viz.md` |
+| AESC-V1 | Evidence-led chart preference and AESC-specific adaptation of the vendored source grammar | `templates/decks/aesc_report/templates/design_spec.md` §IX | `docs/zh/aesc-data-viz.md`; source grammar: `references/data-viz-grammar/SKILL.md` |
+| AESC-V2 | Supplementary SVG audit attributes, discovery, exit codes, and evidence boundaries | `scripts/docs/aesc-data-viz.md` §1–§3 | `templates/decks/aesc_report/templates/design_spec.md` §IX; `docs/zh/aesc-data-viz.md` |
 
 ## 4. Term renames (recorded here when decided)
 

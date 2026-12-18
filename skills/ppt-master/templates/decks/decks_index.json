@@ -1,28 +1,4 @@
 {
-  "aesc_pnl": {
-    "summary": "AESC CTS 经营业绩与损益复盘品牌模板——白底四象限卡片、编号经营仪表盘、痛点破局双徽标与核心转变横条，全页右上角固定 AESC | CTS GLOBAL SERVICE Logo。",
-    "canvas_format": "ppt169",
-    "page_count": 8,
-    "primary_color": "#0F243E"
-  },
-  "aesc_ppt": {
-    "summary": "AESC corporate management reviews for CTS, quality, cost, and service logistics — storyline-led, evidence-first decks that turn data into decisions and follow-up actions.",
-    "canvas_format": "ppt169",
-    "page_count": 10,
-    "primary_color": "#2563EB"
-  },
-  "aesc_ppt_data_viz": {
-    "summary": "AESC branded data insights for CTS, quality, cost, and service-logistics management reviews.",
-    "canvas_format": "ppt169",
-    "page_count": 10,
-    "primary_color": "#2563EB"
-  },
-  "aesc_project": {
-    "summary": "AESC battery storage and engineering project management review template for weekly PMO updates, master Gantt timelines, KPI dashboards, work package tracking, and production/logistics schedules.",
-    "canvas_format": "ppt169",
-    "page_count": 10,
-    "primary_color": "#3B3B44"
-  },
   "aesc_report": {
     "summary": "AESC 综合工作汇报与管理决策模板（整合经营损益复盘、原生数据洞察与专项决策申报，提供四类汇报场景选择，统一采用公司摄影封面封底与四分区保密页眉）。",
     "canvas_format": "ppt169",
@@ -34,12 +10,6 @@
     "canvas_format": "ppt169",
     "page_count": 14,
     "primary_color": "#B78E52"
-  },
-  "aesc_training": {
-    "summary": "面向储能项目、工程交付与运维服务人员的工业科技培训模板，采用双母版分层导航、结论—证据—启示结构与优先生图的通用设备插图。",
-    "canvas_format": "ppt169",
-    "page_count": 14,
-    "primary_color": "#007F86"
   },
   "中国电信": {
     "summary": "中国电信政企数字化方案、转型规划与内部评审，用于说明方案并对齐决策和下一步；采用克制的红灰品牌视觉。",

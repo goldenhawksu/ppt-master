@@ -101,3 +101,8 @@ Generate 仍按原流程确认使用模板，不自动替用户选择。
 
 后续真实项目仍需用真实来源填充并执行图表审计、Verify Charts、最终 SVG 检查和原生导出验证。
 本轮验证的是模板与演示数据导出能力，不等同于已完成一份真实业务报告。
+
+## 6. 2026-12-18 统合更新
+
+- `aesc_ppt`、`aesc_ppt_data_viz` 与 `aesc_pnl` 已统合为综合工作汇报模板 `skills/ppt-master/templates/decks/aesc_report/`（13 页原生结构化 Deck），其中 `templates/design_spec.md` §IX 为 AESC 图表规则与 `data-viz-grammar` 适配的唯一所有权入口（`AESC-V1`）。
+- 原先的 5 套旧 `aesc_*` Deck 已从 `decks_index.json` 退役，完整归档版本保留在 `backup/pre-upstream-merge-20261218` 分支与当前分支前序提交中。

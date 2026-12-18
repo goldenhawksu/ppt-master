@@ -4,7 +4,7 @@
 
 `check_aesc_viz.py` is a supplementary, read-only SVG audit. AESC's chart
 preference and adaptation rules are owned by
-`templates/decks/aesc_ppt_data_viz/templates/design_spec.md` §VIII, not by this tool. It does not activate a runtime, select a template,
+`templates/decks/aesc_report/templates/design_spec.md` §IX, not by this tool. It does not activate a runtime, select a template,
 create a Design Spec, modify a lock, or certify native PPTX export.
 
 ```powershell
