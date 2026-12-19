@@ -57,7 +57,7 @@ placeholders:
 | Primary (Volt Blue) | `#2563EB` | Title accents, section markers, focused data series, bars, and headline metrics |
 | Deep Navy | `#0F243E` | High-density PNL headers, numbered quadrant badges, breakthrough pills, and shift bar |
 | Steel Blue | `#4A7EAF` | Secondary business-mix bars and third opportunity domain |
-| Eco-Green | `#00C87A` / `#10A37F` | Source-supported positive attainment, target met, and second opportunity domain |
+| Eco-Green | `#00C87A` / `#10A37F` / `#047857` | Source-supported positive attainment, target met, and second opportunity domain (use `#047857` behind white text or on light tinted fills for WCAG-AA contrast) |
 | Amber | `#D5862D` | Share/trend accent line, watch-level variance, and fourth opportunity domain |
 | Main text | `#1A1818` / `#0F172A` | Primary page titles, card headers, and key values |
 | Charcoal | `#374151` / `#1F2937` | Key messages, table cells, secondary totals, and context series |
@@ -96,6 +96,13 @@ Root bilingual stack across all prototypes: `Arial, "Microsoft YaHei", sans-seri
 - **Unified four-zone confidential header (`02_toc`–`04j`)**: editable `brand-label` slot at `x = 24`, fixed `aesc-group.com` centered at `x = 480`, fixed `document level : confidential` centered at `x = 880`, centered `slide-number` slot at `x = 1200`, vertical rules at `x = 320, 640, 1120` (`y = 10..28`), and bottom rule at `y = 38`.
 - **Conditional CTS department logo (`logo_aesc_cts.png`)**: `01_cover`–`04e`, `04i`, `04j`, and `05_ending` stay strictly clean with the corporate four-zone header only. Only CTS executive/PNL review prototypes (`04f`, `04g`, `04h`) or explicit CTS-branded sub-scenarios carry `logo_aesc_cts.png` at top-right (`x = 1042, y = 46, 182 × 26`), keeping subtitle width constrained (`x = 620, w = 410`) so zero overlap occurs.
 - **Master/Layout ownership**: `aesc_report_master` owns `#FFFFFF` background only; header chrome, photographs, dividers, headings, and card frames belong to Layouts; chart/table JSON and variable copy belong to typed placeholders.
+- **Visual craft & anti-degeneration contract (binding)**:
+  1. Never collapse `04_content` (`aesc_report_canvas`) into bare unbordered color blocks or floating unframed text; enforce the BCG 4-layer tonal depth (framed rounded cards, solid header bands, accent rules, and synthesis strips).
+  2. Visually translate structural mechanisms (timelines, renewal windows, feedback flywheels, capability ladders, and failure-rate curves) into compact editable SVG diagrams rather than prose walls; label non-empirical schematics explicitly (for example, `"概念示意 · 非实测"` / `"Conceptual · non-empirical"`) without fabricating data.
+  3. When source material contains explicit risk redlines or a "not-do list" (`"不做清单"`), render them as a dedicated framed block using §II Semantic Red (`#DC2626`) rather than scattering them into footnotes.
+  4. Never place an unvalidated hypothesis or pilot under `04b_comparison_swing`'s fixed `"RECOMMENDED"` pill; switch to `04_content` (`aesc_report_canvas`) for neutral boundary comparisons.
+  5. Style native `semantic-table.v2` tables with Deep Navy `#0F243E` bold white headers and `#FFFFFF` / `#F8FAFC` zebra rows; never use pale gray headers.
+  6. Actively deploy synced `chunk-filled` icons from §X as semantic anchors (avoid `icons: 0` across multi-slide decks unless the user explicitly disables icons).
 
 ## V. Page Roster
 
@@ -132,7 +139,7 @@ Native Chart/Table JSON payloads (`04a`, `04c`, `04d`, `04e`) and proxy visuals 
 
 ## VII. Placeholder Overrides
 
-- `{{BRAND_LABEL}}`: `"ΛESC"` (English) or `"远景动力"` (Chinese); never mix both in one slide's brand label.
+- `{{BRAND_LABEL}}`: `"ΛESC"` (English) or `"远景动力"` (Chinese); never mix both in one slide's brand label, and never append department suffixes such as `"AESC CTS"` (which duplicates `logo_aesc_cts.png` on `04f`–`04h`).
 - `{{KEY_MESSAGE}}` (`04`–`04e`) / `{{SUBTITLE}}` (`04f`–`04h`): concise management implication (`[value] vs [benchmark] — [implication]`) or scope/cutoff note. Keep `04f`–`04h` subtitles within `410 px` (`x = 620..1030`) so they never collide with `logo_aesc_cts.png` (`x = 1042`).
 - Native `chart` (`04a`, `04c`, `04d`, `04e`) and `table` (`04e`) carriers use `data-pptx-native-authority="json"`; keep valid native schema or place unsupported custom diagrams inside `04_content` (`object` slot) or an adaptive Layout.
 

@@ -66,6 +66,7 @@ from server_common import (  # noqa: E402
     clear_lock as _clear_lock,
     find_free_port as _find_free_port,
     lock_pid as _lock_pid,
+    open_loopback_url as _open_loopback_url,
     open_preview_browser,
     plain_request_log,
     popen_detached as _popen_detached,
@@ -906,7 +907,7 @@ def _wait_for_server_ready(
             logger.error('confirm UI exited during startup (code=%s)', returncode)
             return 0
         try:
-            with urllib.request.urlopen(health_url, timeout=1) as resp:
+            with _open_loopback_url(health_url, timeout=1) as resp:
                 data = json.load(resp)
                 lock = _read_lock(project_path / LOCK_FILE_NAME)
                 server_pid = _lock_pid(lock)
@@ -2202,7 +2203,8 @@ def _shutdown_existing(lock_file: Path) -> int:
                 headers={'Content-Type': 'application/json'},
                 method='POST',
             )
-            urllib.request.urlopen(req, timeout=3)
+            with _open_loopback_url(req, timeout=3):
+                pass
         except OSError:
             pass  # server may already be exiting; fall through to the kill path
     for _ in range(20):  # up to ~2s for the graceful exit to land

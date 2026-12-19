@@ -77,6 +77,7 @@ from server_common import (  # noqa: E402
     clear_lock as _clear_lock,
     find_free_port as _find_free_port,
     lock_pid as _lock_pid,
+    open_loopback_url as _open_loopback_url,
     open_preview_browser,
     plain_request_log,
     popen_detached as _popen_detached,
@@ -1397,7 +1398,8 @@ def _shutdown_existing(project_path: Path) -> int:
                 headers={'Content-Type': 'application/json'},
                 method='POST',
             )
-            urllib.request.urlopen(req, timeout=3)
+            with _open_loopback_url(req, timeout=3):
+                pass
         except OSError:
             pass
 
@@ -1418,7 +1420,7 @@ def _shutdown_existing(project_path: Path) -> int:
 def _require_server_identity(project_path: Path, port: int, pid: int) -> None:
     """Require the live endpoint to agree with the project and lock pid."""
     _validate_port(port)
-    with urllib.request.urlopen(_server_url(port, '/api/health'), timeout=1) as response:
+    with _open_loopback_url(_server_url(port, '/api/health'), timeout=1) as response:
         data = json.load(response)
         if (
             response.status != 200

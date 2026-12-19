@@ -11,10 +11,14 @@ Dependencies:
     flask
 """
 
+import json
 import logging
+import os
 import sys
 import tempfile
+import threading
 import unittest
+from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
@@ -126,3 +130,43 @@ class LauncherSpawnErrorTests(unittest.TestCase):
                 code = confirm_server.main([str(project), '--daemon', '--no-browser'])
         self.assertEqual(code, 1)
         self.assertIn('spawn failed', logs.output[0])
+
+
+class LoopbackProxyBypassTests(unittest.TestCase):
+    def test_open_loopback_url_ignores_socks_proxy_env(self) -> None:
+        payload = {'service': 'test_loopback', 'status': 'ok'}
+
+        class Handler(BaseHTTPRequestHandler):
+            def do_GET(self) -> None:  # noqa: N802
+                body = json.dumps(payload).encode('utf-8')
+                self.send_response(200)
+                self.send_header('Content-Type', 'application/json')
+                self.send_header('Content-Length', str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+
+            def log_message(self, format: str, *args: object) -> None:
+                return
+
+        httpd = HTTPServer(('127.0.0.1', 0), Handler)
+        port = httpd.server_address[1]
+        thread = threading.Thread(target=httpd.serve_forever, daemon=True)
+        thread.start()
+        try:
+            proxy_env = {
+                'HTTP_PROXY': 'socks5h://127.0.0.1:9',
+                'HTTPS_PROXY': 'socks5h://127.0.0.1:9',
+                'ALL_PROXY': 'socks://127.0.0.1:9',
+                'http_proxy': 'socks5h://127.0.0.1:9',
+                'https_proxy': 'socks5h://127.0.0.1:9',
+                'all_proxy': 'socks://127.0.0.1:9',
+            }
+            with patch.dict(os.environ, proxy_env, clear=False):
+                with common.open_loopback_url(
+                    f'http://127.0.0.1:{port}/api/health', timeout=2,
+                ) as resp:
+                    self.assertEqual(resp.status, 200)
+                    self.assertEqual(json.load(resp), payload)
+        finally:
+            httpd.shutdown()
+            httpd.server_close()

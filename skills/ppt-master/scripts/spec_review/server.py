@@ -48,6 +48,7 @@ from server_common import (  # noqa: E402
     clear_lock,
     find_free_port,
     lock_pid,
+    open_loopback_url,
     open_preview_browser,
     plain_request_log,
     popen_detached,
@@ -205,7 +206,7 @@ def _call(port: int, path: str, data: dict | None = None) -> dict:
     url = f"http://{PUBLIC_HOST}:{validate_port(port)}{path}"
     request_data = None if data is None else json.dumps(data).encode("utf-8")
     req = urllib.request.Request(url, data=request_data, headers={"Content-Type": "application/json"})
-    with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(req, timeout=2) as response:
+    with open_loopback_url(req, timeout=2) as response:
         return json.load(response)
 
 

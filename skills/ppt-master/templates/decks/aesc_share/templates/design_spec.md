@@ -92,6 +92,12 @@ Root bilingual stack across all prototypes: `Arial, "Microsoft YaHei", sans-seri
 - **Interactive bottom chapter bar (`#slide-N` jumps)**: Slide-local `<g id="bottom-nav">` at `y = 664..694` carrying 4 rounded navigation capsules (`01 概览与目标` → `#slide-2`, `02 架构与设备` → `#slide-7`, `03 进度与甘特` → `#slide-9`, `04 总结与详情` → `#slide-12`) plus `{{PAGE_NUM}}` at bottom right (`x = 1224, y = 684`). Downstream decks retarget `#slide-N` anchors strictly to actual 1-based slide indices of the generated deck.
 - **Interactive `IMAGE DETAIL` zoom (`04i`)**: dedicated full-canvas (`1112 × 540`) detail page with `{{IMAGE_CAPTION}}` and a clickable `← Back` capsule (`<a href="#slide-N">`) returning directly to the parent overview/equipment slide (`04c` / `04b`).
 - **Pre-delivery CTS QA discipline**: verify zero confidential customer data leaks in shared materials, confirm real schedule dates and parameter scopes, and check hyperlink targets match final slide numbers before export.
+- **Visual craft & anti-degeneration contract (binding)**:
+  1. Never collapse `04_content` into bare unframed color blocks or floating unframed text; maintain the CTS 4-layer `"黑白灰金"` depth (`#1A1818` anchor headers, `#F5F3EE` warm gold-tint synthesis strips, and `#FFFFFF` bordered cards over `#F7F6F3`).
+  2. Style native `semantic-table.v2` matrices with `#1A1818` bold white headers and crisp hairline borders rather than pale gray headers.
+  3. Deploy semantic `chunk-filled` icons as purposeful anchors where helpful (avoid `icons: 0` across multi-slide decks unless explicitly disabled).
+  4. Label non-empirical schematic diagrams explicitly (for example, `"概念示意 · 非实测"` / `"Conceptual · non-empirical"`) without fabricating technical ratings or dates.
+  5. Keep large dark-blue backgrounds strictly excluded throughout the deck.
 
 ## V. Page Roster
 

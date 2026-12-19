@@ -42,7 +42,7 @@ class PreviewIdentityTests(unittest.TestCase):
             self.health = health
         with ExitStack() as stack:
             request = stack.enter_context(patch.object(
-                server.urllib.request, 'urlopen', side_effect=network_error or self._response,
+                server, '_open_loopback_url', side_effect=network_error or self._response,
             ))
             kill = stack.enter_context(patch.object(server.os, 'kill'))
             browser = stack.enter_context(patch.object(server, '_open_browser'))
@@ -123,7 +123,7 @@ class PreviewIdentityTests(unittest.TestCase):
 
     def test_stale_lock_is_cleared_without_contacting_service(self) -> None:
         with patch.object(server, '_process_alive', return_value=False), patch.object(
-            server.urllib.request, 'urlopen',
+            server, '_open_loopback_url',
         ) as request, patch.object(server.os, 'kill') as kill:
             self.assertEqual(server.main([str(self.project), '--shutdown']), 0)
         request.assert_not_called()

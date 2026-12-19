@@ -25,6 +25,7 @@ import shutil
 import socket
 import subprocess
 import sys
+import urllib.request
 import webbrowser
 from pathlib import Path
 from typing import Optional
@@ -50,6 +51,16 @@ def _wsl_powershell() -> Optional[str]:
     if found:
         return found
     return WSL_POWERSHELL if os.access(WSL_POWERSHELL, os.X_OK) else None
+
+
+def open_loopback_url(
+    url_or_req: str | urllib.request.Request,
+    *,
+    timeout: float = 2,
+):
+    """Open a loopback (127.0.0.1) URL bypassing any system/env HTTP or SOCKS proxy."""
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    return opener.open(url_or_req, timeout=timeout)
 
 
 def open_preview_browser(url: str, logger: Optional[logging.Logger] = None) -> bool:
