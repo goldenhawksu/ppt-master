@@ -10,53 +10,72 @@
   <text id="header-domain" x="480" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
   <text id="header-confidential" x="880" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
   <line id="header-bottom" x1="0" y1="38" x2="1280" y2="38" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="toc-underline" x1="56" y1="104" x2="128" y2="104" stroke="#2563EB" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="toc-number-1" x="56" y="160" fill="#2563EB" fill-opacity="0.3" font-size="28" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">01</text>
-  <line id="toc-divider-1" x1="56" y1="200" x2="1224" y2="200" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="toc-number-2" x="56" y="270" fill="#2563EB" fill-opacity="0.3" font-size="28" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">02</text>
-  <line id="toc-divider-2" x1="56" y1="310" x2="1224" y2="310" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="toc-number-3" x="56" y="380" fill="#2563EB" fill-opacity="0.3" font-size="28" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">03</text>
-  <line id="toc-divider-3" x1="56" y1="420" x2="1224" y2="420" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="toc-number-4" x="56" y="490" fill="#2563EB" fill-opacity="0.3" font-size="28" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">04</text>
-  <line id="toc-divider-4" x1="56" y1="530" x2="1224" y2="530" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="toc-number-5" x="56" y="600" fill="#2563EB" fill-opacity="0.3" font-size="28" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">05</text>
+  <rect id="toc-left-panel" x="56" y="64" width="300" height="602" rx="6" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-left-accent" x="88" y="138" width="56" height="4" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="toc-left-rule" x1="88" y1="538" x2="324" y2="538" stroke="#334155" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-left-tag" x="88" y="122" fill="#93C5FD" font-size="12" font-weight="700" letter-spacing="2" data-pptx-layer="layout" data-pptx-editable="false">AGENDA · 汇报脉络</text>
+  <text id="toc-left-foot" x="88" y="570" fill="#CBD5E1" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">结论先行 · 证据闭环</text>
+  <text id="toc-left-foot2" x="88" y="594" fill="#94A3B8" font-size="12" data-pptx-layer="layout" data-pptx-editable="false">聚焦问题根因、行动路径与管理决策</text>
+  <rect id="toc-card-1" x="384" y="64" width="840" height="106" rx="6" fill="#F8FAFC" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-bar-1" x="384" y="64" width="5" height="106" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="toc-badge-1" cx="430" cy="117" r="20" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-num-1" x="430" y="123" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <rect id="toc-card-2" x="384" y="188" width="840" height="106" rx="6" fill="#F8FAFC" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-bar-2" x="384" y="188" width="5" height="106" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="toc-badge-2" cx="430" cy="241" r="20" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-num-2" x="430" y="247" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <rect id="toc-card-3" x="384" y="312" width="840" height="106" rx="6" fill="#F8FAFC" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-bar-3" x="384" y="312" width="5" height="106" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="toc-badge-3" cx="430" cy="365" r="20" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-num-3" x="430" y="371" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <rect id="toc-card-4" x="384" y="436" width="840" height="106" rx="6" fill="#F8FAFC" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-bar-4" x="384" y="436" width="5" height="106" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="toc-badge-4" cx="430" cy="489" r="20" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-num-4" x="430" y="495" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">04</text>
+  <rect id="toc-card-5" x="384" y="560" width="840" height="106" rx="6" fill="#EFF4FA" stroke="#BFDBFE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-bar-5" x="384" y="560" width="5" height="106" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="toc-badge-5" cx="430" cy="613" r="20" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-num-5" x="430" y="619" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">05</text>
   <g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="97" data-pptx-bounds="24 6 280 28">
     <text id="brand-label-carrier" data-pptx-carrier="true" x="24" y="24" fill="#1A1818" font-size="16" font-weight="700" letter-spacing="2">{{BRAND_LABEL}}</text>
   </g>
   <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1140 6 120 28">
     <text id="page-number-carrier" data-pptx-carrier="true" x="1200" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13">{{PAGE_NUM}}</text>
   </g>
-  <g id="toc-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="56 60 1168 42">
-    <text id="toc-title-carrier" data-pptx-carrier="true" x="56" y="90" fill="#1A1818" font-size="28" font-weight="700">{{TOC_TITLE}}</text>
+  <g id="toc-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="88 164 236 120">
+    <text id="toc-title-carrier" data-pptx-carrier="true" x="88" y="206" fill="#FFFFFF" font-size="36" font-weight="700">{{TOC_TITLE}}</text>
   </g>
-  <g id="toc-item-1-title" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="116 136 1108 33">
-    <text id="toc-item-1-title-carrier" data-pptx-carrier="true" x="116" y="160" fill="#1A1818" font-size="22" font-weight="700">{{TOC_ITEM_1_TITLE}}</text>
+  <g id="toc-subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="11" data-pptx-bounds="88 300 236 160">
+    <text id="toc-subtitle-carrier" data-pptx-carrier="true" x="88" y="328" fill="#CBD5E1" font-size="16">{{TOC_SUBTITLE}}</text>
   </g>
-  <g id="toc-item-1-desc" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="116 170 1108 25">
-    <text id="toc-item-1-desc-carrier" data-pptx-carrier="true" x="116" y="186" fill="#3A3838" font-size="16">{{TOC_ITEM_1_DESC}}</text>
+  <g id="toc-item-1-title" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="472 78 724 34">
+    <text id="toc-item-1-title-carrier" data-pptx-carrier="true" x="472" y="102" fill="#0F172A" font-size="22" font-weight="700">{{TOC_ITEM_1_TITLE}}</text>
   </g>
-  <g id="toc-item-2-title" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="116 246 1108 33">
-    <text id="toc-item-2-title-carrier" data-pptx-carrier="true" x="116" y="270" fill="#1A1818" font-size="22" font-weight="700">{{TOC_ITEM_2_TITLE}}</text>
+  <g id="toc-item-1-desc" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="472 116 724 40">
+    <text id="toc-item-1-desc-carrier" data-pptx-carrier="true" x="472" y="138" fill="#475569" font-size="15">{{TOC_ITEM_1_DESC}}</text>
   </g>
-  <g id="toc-item-2-desc" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="116 280 1108 25">
-    <text id="toc-item-2-desc-carrier" data-pptx-carrier="true" x="116" y="296" fill="#3A3838" font-size="16">{{TOC_ITEM_2_DESC}}</text>
+  <g id="toc-item-2-title" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="472 202 724 34">
+    <text id="toc-item-2-title-carrier" data-pptx-carrier="true" x="472" y="226" fill="#0F172A" font-size="22" font-weight="700">{{TOC_ITEM_2_TITLE}}</text>
   </g>
-  <g id="toc-item-3-title" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="116 356 1108 33">
-    <text id="toc-item-3-title-carrier" data-pptx-carrier="true" x="116" y="380" fill="#1A1818" font-size="22" font-weight="700">{{TOC_ITEM_3_TITLE}}</text>
+  <g id="toc-item-2-desc" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="472 240 724 40">
+    <text id="toc-item-2-desc-carrier" data-pptx-carrier="true" x="472" y="262" fill="#475569" font-size="15">{{TOC_ITEM_2_DESC}}</text>
   </g>
-  <g id="toc-item-3-desc" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="116 390 1108 25">
-    <text id="toc-item-3-desc-carrier" data-pptx-carrier="true" x="116" y="406" fill="#3A3838" font-size="16">{{TOC_ITEM_3_DESC}}</text>
+  <g id="toc-item-3-title" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="472 326 724 34">
+    <text id="toc-item-3-title-carrier" data-pptx-carrier="true" x="472" y="350" fill="#0F172A" font-size="22" font-weight="700">{{TOC_ITEM_3_TITLE}}</text>
   </g>
-  <g id="toc-item-4-title" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="116 466 1108 33">
-    <text id="toc-item-4-title-carrier" data-pptx-carrier="true" x="116" y="490" fill="#1A1818" font-size="22" font-weight="700">{{TOC_ITEM_4_TITLE}}</text>
+  <g id="toc-item-3-desc" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="472 364 724 40">
+    <text id="toc-item-3-desc-carrier" data-pptx-carrier="true" x="472" y="386" fill="#475569" font-size="15">{{TOC_ITEM_3_DESC}}</text>
   </g>
-  <g id="toc-item-4-desc" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="116 500 1108 25">
-    <text id="toc-item-4-desc-carrier" data-pptx-carrier="true" x="116" y="516" fill="#3A3838" font-size="16">{{TOC_ITEM_4_DESC}}</text>
+  <g id="toc-item-4-title" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="472 450 724 34">
+    <text id="toc-item-4-title-carrier" data-pptx-carrier="true" x="472" y="474" fill="#0F172A" font-size="22" font-weight="700">{{TOC_ITEM_4_TITLE}}</text>
   </g>
-  <g id="toc-item-5-title" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="116 576 1108 33">
-    <text id="toc-item-5-title-carrier" data-pptx-carrier="true" x="116" y="600" fill="#1A1818" font-size="22" font-weight="700">{{TOC_ITEM_5_TITLE}}</text>
+  <g id="toc-item-4-desc" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="472 488 724 40">
+    <text id="toc-item-4-desc-carrier" data-pptx-carrier="true" x="472" y="510" fill="#475569" font-size="15">{{TOC_ITEM_4_DESC}}</text>
   </g>
-  <g id="toc-item-5-desc" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="116 610 1108 25">
-    <text id="toc-item-5-desc-carrier" data-pptx-carrier="true" x="116" y="626" fill="#3A3838" font-size="16">{{TOC_ITEM_5_DESC}}</text>
+  <g id="toc-item-5-title" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="472 574 724 34">
+    <text id="toc-item-5-title-carrier" data-pptx-carrier="true" x="472" y="598" fill="#0F243E" font-size="22" font-weight="700">{{TOC_ITEM_5_TITLE}}</text>
+  </g>
+  <g id="toc-item-5-desc" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="472 612 724 40">
+    <text id="toc-item-5-desc-carrier" data-pptx-carrier="true" x="472" y="634" fill="#334155" font-size="15">{{TOC_ITEM_5_DESC}}</text>
   </g>
 </svg>

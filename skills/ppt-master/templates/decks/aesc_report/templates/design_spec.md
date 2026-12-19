@@ -14,21 +14,23 @@ source_canvas_height: 720
 source_viewbox: "0 0 1280 720"
 replication_mode: fidelity
 native_structure_mode: structured
-page_count: 13
+page_count: 15
 placeholders:
-  01_cover: ["{{BRAND_LABEL}}", "{{TITLE}}", "{{SUBTITLE}}", "{{AUTHOR}}", "{{DATE}}"]
-  02_toc: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{TOC_TITLE}}", "{{TOC_ITEM_1_TITLE}}", "{{TOC_ITEM_1_DESC}}", "{{TOC_ITEM_2_TITLE}}", "{{TOC_ITEM_2_DESC}}", "{{TOC_ITEM_3_TITLE}}", "{{TOC_ITEM_3_DESC}}", "{{TOC_ITEM_4_TITLE}}", "{{TOC_ITEM_4_DESC}}", "{{TOC_ITEM_5_TITLE}}", "{{TOC_ITEM_5_DESC}}"]
-  03_chapter: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{CHAPTER_NUM}}", "{{CHAPTER_TITLE}}", "{{CHAPTER_DESC}}"]
-  04_content: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{CONTENT_AREA}}", "{{SOURCE}}"]
-  04a_chart_insight: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{INSIGHT}}", "{{EVIDENCE}}", "{{ACTION}}", "{{SOURCE}}"]
+  01_cover: ["{{BRAND_LABEL}}", "{{DOC_CATEGORY}}", "{{TITLE}}", "{{SUBTITLE}}", "{{AUTHOR}}", "{{DATE}}"]
+  02_toc: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{TOC_TITLE}}", "{{TOC_SUBTITLE}}", "{{TOC_ITEM_1_TITLE}}", "{{TOC_ITEM_1_DESC}}", "{{TOC_ITEM_2_TITLE}}", "{{TOC_ITEM_2_DESC}}", "{{TOC_ITEM_3_TITLE}}", "{{TOC_ITEM_3_DESC}}", "{{TOC_ITEM_4_TITLE}}", "{{TOC_ITEM_4_DESC}}", "{{TOC_ITEM_5_TITLE}}", "{{TOC_ITEM_5_DESC}}"]
+  03_chapter: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{CHAPTER_NUM}}", "{{CHAPTER_TITLE}}", "{{CHAPTER_DESC}}", "{{CHAPTER_GOAL}}"]
+  04_content: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{SECTION_TAG}}", "{{KEY_MESSAGE}}", "{{CONTENT_AREA}}", "{{TAKEAWAY}}", "{{SOURCE}}"]
+  04a_chart_insight: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{CHART_TITLE}}", "{{CHART_KPI}}", "{{INSIGHT}}", "{{EVIDENCE}}", "{{ACTION}}", "{{TAKEAWAY}}", "{{SOURCE}}"]
   04b_comparison_swing: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{BASELINE_LABEL}}", "{{PROPOSED_LABEL}}", "{{BASELINE_EVIDENCE}}", "{{PROPOSED_EVIDENCE}}", "{{COMPARISON_TAKEAWAY}}", "{{SOURCE}}"]
-  04c_hero_number: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{METRIC_LABEL}}", "{{VALUE}}", "{{BASELINE}}", "{{IMPLICATION}}", "{{SOURCE}}"]
-  04d_bridge_waterfall: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{BRIDGE_TAKEAWAY}}", "{{SOURCE}}"]
+  04c_hero_number: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{METRIC_LABEL}}", "{{VALUE}}", "{{BASELINE}}", "{{IMPLICATION}}", "{{TREND_TITLE}}", "{{SOURCE}}"]
+  04d_bridge_waterfall: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{BRIDGE_SUMMARY}}", "{{BRIDGE_TAKEAWAY}}", "{{SOURCE}}"]
   04e_table_with_trend: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{TABLE_NOTE}}", "{{ACTION}}", "{{SOURCE}}"]
   04f_quadrant_dashboard: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{SUBTITLE}}", "{{Q1_TITLE}}", "{{Q1_NOTE}}", "{{Q2_TITLE}}", "{{Q3_TITLE}}", "{{Q4_TITLE}}", "{{DECISION_1}}", "{{DECISION_2}}", "{{DECISION_3}}", "{{SOURCE}}"]
   04g_challenges_breakthrough: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{SUBTITLE}}", "{{CHIP_1}}", "{{CHIP_2}}", "{{CHIP_3}}", "{{CHIP_4}}", "{{CARD_1_TITLE}}", "{{CARD_1_TAG}}", "{{CARD_1_PAIN}}", "{{CARD_1_PATH_1}}", "{{CARD_1_PATH_2}}", "{{CARD_1_PATH_3}}", "{{CARD_1_PATH_4}}", "{{CARD_2_TITLE}}", "{{CARD_2_TAG}}", "{{CARD_2_PAIN}}", "{{CARD_2_PATH_1}}", "{{CARD_2_PATH_2}}", "{{CARD_2_PATH_3}}", "{{CARD_2_PATH_4}}", "{{CARD_3_TITLE}}", "{{CARD_3_TAG}}", "{{CARD_3_PAIN}}", "{{CARD_3_PATH_1}}", "{{CARD_3_PATH_2}}", "{{CARD_3_PATH_3}}", "{{CARD_3_PATH_4}}", "{{CARD_4_TITLE}}", "{{CARD_4_TAG}}", "{{CARD_4_PAIN}}", "{{CARD_4_PATH_1}}", "{{CARD_4_PATH_2}}", "{{CARD_4_PATH_3}}", "{{CARD_4_PATH_4}}", "{{SHIFT_1}}", "{{SHIFT_2}}", "{{SHIFT_3}}", "{{SHIFT_4}}", "{{SOURCE}}"]
   04h_opportunities_decision: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{SUBTITLE}}", "{{CARD_1_TITLE}}", "{{CARD_1_SUBTITLE}}", "{{CARD_1A_TITLE}}", "{{CARD_1A_BODY_1}}", "{{CARD_1A_BODY_2}}", "{{CARD_1B_TITLE}}", "{{CARD_1B_BODY_1}}", "{{CARD_1B_BODY_2}}", "{{CARD_2_TITLE}}", "{{CARD_2_SUBTITLE}}", "{{CARD_2A_TITLE}}", "{{CARD_2A_BODY_1}}", "{{CARD_2A_BODY_2}}", "{{CARD_2B_TITLE}}", "{{CARD_2B_BODY_1}}", "{{CARD_2B_BODY_2}}", "{{CARD_3_TITLE}}", "{{CARD_3_SUBTITLE}}", "{{CARD_3A_TITLE}}", "{{CARD_3A_BODY_1}}", "{{CARD_3A_BODY_2}}", "{{CARD_3B_TITLE}}", "{{CARD_3B_BODY_1}}", "{{CARD_3B_BODY_2}}", "{{CARD_4_TITLE}}", "{{CARD_4_SUBTITLE}}", "{{CARD_4_TAG}}", "{{CARD_4A_TITLE}}", "{{CARD_4A_BODY_1}}", "{{CARD_4A_BODY_2}}", "{{CARD_4B_TITLE}}", "{{CARD_4B_BODY_1}}", "{{CARD_4B_BODY_2}}", "{{SOURCE}}"]
-  05_ending: ["{{THANK_YOU}}", "{{BRAND_LABEL}}", "{{CONTACT_INFO}}", "{{DATE}}"]
+  04i_exec_pyramid: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{EXEC_SUMMARY}}", "{{EXEC_SUB}}", "{{PILLAR_1_TITLE}}", "{{PILLAR_1_BODY}}", "{{PILLAR_2_TITLE}}", "{{PILLAR_2_BODY}}", "{{PILLAR_3_TITLE}}", "{{PILLAR_3_BODY}}", "{{SUB_1_HEAD}}", "{{SUB_1_BODY}}", "{{SUB_2_HEAD}}", "{{SUB_2_BODY}}", "{{SUB_3_HEAD}}", "{{SUB_3_BODY}}", "{{SUB_4_HEAD}}", "{{SUB_4_BODY}}", "{{SUB_5_HEAD}}", "{{SUB_5_BODY}}", "{{SUB_6_HEAD}}", "{{SUB_6_BODY}}", "{{TAKEAWAY}}", "{{SOURCE}}"]
+  04j_matrix_strategy: ["{{BRAND_LABEL}}", "{{PAGE_NUM}}", "{{PAGE_TITLE}}", "{{KEY_MESSAGE}}", "{{RAIL_TITLE}}", "{{ROW_1_LABEL}}", "{{ROW_1_ACTION}}", "{{ROW_2_LABEL}}", "{{ROW_2_ACTION}}", "{{ROW_3_LABEL}}", "{{ROW_3_ACTION}}", "{{ROW_4_LABEL}}", "{{ROW_4_ACTION}}", "{{MATRIX_TAKEAWAY}}", "{{SOURCE}}"]
+  05_ending: ["{{THANK_YOU}}", "{{CLOSING_SUMMARY}}", "{{BRAND_LABEL}}", "{{CONTACT_INFO}}", "{{DATE}}"]
 ---
 
 # AESC Work Report — Design Specification
@@ -46,7 +48,7 @@ placeholders:
 
 - **Visual voice**: clean, evidence-led, data-dense, restrained, and bilingual-capable (English uses `ΛESC`; Chinese uses `"远景动力"`).
 - **Theme mode**: single white interior Master `aesc_report_master` (`#FFFFFF`), natural-tone photographic cover (`cover.jpg`), and dark photographic ending (`end.jpg`).
-- **Structure**: 13 distinct structured Layouts under `aesc_report_master`. The roster provides reusable prototypes rather than a fixed page count or sequence; Strategist selects, repeats, skips, or reorders prototypes by chosen reporting scenario (§VIII).
+- **Structure**: 15 distinct structured Layouts under `aesc_report_master`. The roster provides reusable prototypes rather than a fixed page count or sequence; Strategist selects, repeats, skips, or reorders prototypes by chosen reporting scenario (§VIII).
 
 ## II. Color Scheme
 
@@ -62,7 +64,7 @@ placeholders:
 | Body text | `#3A3838` / `#3F4A5A` | Prose explanations and numbered action items |
 | Neutral gray | `#6B7280` / `#64748B` | Subtitles, context/baseline series, and non-problem decreases |
 | Header gray | `#9B9B9B` | Four-zone header metadata and source lines |
-| Panels & borders | `#F4F7FA` / `#F1F5F9` / `#DCE3EB` / `#DDDDDD` / `#EEEEEE` | Sub-panels, quadrant cards, dividers, and table hairlines |
+| Panels & borders | `#EFF4FA` / `#E6EEF8` / `#F4F7FA` / `#F8FAFC` / `#F1F5F9` / `#DCE3EB` / `#CBD5E1` | BCG 4-layer tonal hierarchy: tinted pillar/takeaway strips, micro-headers, zebra table rows, elevated cards, and hairline dividers |
 | White | `#FFFFFF` | Shared Master background and cover text over photography |
 | Ending dark | `#1C1C1C` / `#DEDEDE` / `#888888` | Dark photographic ending headline and contact metadata |
 | Alert Red | `#DC2626` | Semantic risk/problem indicator only — see binding rule below |
@@ -89,30 +91,33 @@ Root bilingual stack across all prototypes: `Arial, "Microsoft YaHei", sans-seri
 
 ## IV. Signature Design Elements
 
-- **Locked corporate shell (`01_cover` & `05_ending`)**: `01_cover` renders `cover.jpg` full-width (`y = 44..578`) in natural photographic tones with **no overlay, scrim, gradient, or local darkening**, and author/date on the bottom white strip; `05_ending` renders `end.jpg` with centered closing typography.
-- **Unified four-zone confidential header (`02_toc`–`04h`)**: editable `brand-label` slot at `x = 24`, fixed `aesc-group.com` centered at `x = 480`, fixed `document level : confidential` centered at `x = 880`, centered `slide-number` slot at `x = 1200`, vertical rules at `x = 320, 640, 1120` (`y = 10..28`), and bottom rule at `y = 38`.
-- **Conditional CTS department logo (`logo_aesc_cts.png`)**: `01_cover`–`04e` and `05_ending` stay strictly clean with the corporate four-zone header only. Only CTS executive/PNL review prototypes (`04f`, `04g`, `04h`) or explicit CTS-branded sub-scenarios carry `logo_aesc_cts.png` at top-right (`x = 1042, y = 46, 182 × 26`), keeping subtitle width constrained (`x = 620, w = 410`) so zero overlap occurs.
+- **BCG 4-layer tonal depth (visual standard)**: every analytical slide avoids bare floating text and builds clear hierarchy using four layers — (1) Deep Navy `#0F243E` anchor banner, table header, hero KPI card, or rail header (Volt Blue `#2563EB` strictly for focus accents, active pills, and lead series), (2) Tinted synthesis layer (`#EFF4FA` / `#E6EEF8`) for takeaway strips, key questions, pillar headers, and conclusion cards, (3) Elevated white/slate framed cards (`#FFFFFF` or `#F8FAFC` with `1px #DCE3EB` stroke) for charts, tables, comparisons, and evidence sub-cards, and (4) crisp bottom synthesis bar anchoring the "so what" above `{{SOURCE}}`.
+- **Locked corporate shell (`01_cover` & `05_ending`)**: `01_cover` renders `cover.jpg` full-width (`y = 44..578`) in natural photographic tones with **no overlay, scrim, gradient, or local darkening**, top `#0F243E` 4 px rule, `{{DOC_CATEGORY}}` pill, and author/date on the bottom white strip with `#0F243E` accent bar; `05_ending` renders `end.jpg` with Volt Blue accent bar and centered closing synthesis (`{{CLOSING_SUMMARY}}`).
+- **Unified four-zone confidential header (`02_toc`–`04j`)**: editable `brand-label` slot at `x = 24`, fixed `aesc-group.com` centered at `x = 480`, fixed `document level : confidential` centered at `x = 880`, centered `slide-number` slot at `x = 1200`, vertical rules at `x = 320, 640, 1120` (`y = 10..28`), and bottom rule at `y = 38`.
+- **Conditional CTS department logo (`logo_aesc_cts.png`)**: `01_cover`–`04e`, `04i`, `04j`, and `05_ending` stay strictly clean with the corporate four-zone header only. Only CTS executive/PNL review prototypes (`04f`, `04g`, `04h`) or explicit CTS-branded sub-scenarios carry `logo_aesc_cts.png` at top-right (`x = 1042, y = 46, 182 × 26`), keeping subtitle width constrained (`x = 620, w = 410`) so zero overlap occurs.
 - **Master/Layout ownership**: `aesc_report_master` owns `#FFFFFF` background only; header chrome, photographs, dividers, headings, and card frames belong to Layouts; chart/table JSON and variable copy belong to typed placeholders.
 
 ## V. Page Roster
 
-All 13 structured prototypes share Master `aesc_report_master` (`AESC Work Report`):
+All 15 structured prototypes share Master `aesc_report_master` (`AESC Work Report`):
 
 | File | Layout key | Picker name | Role & key slots |
 | --- | --- | --- | --- |
-| `01_cover.svg` | `aesc_report_cover` | AESC Report · Cover | Natural photographic cover; `brand-label`, `title`, `subtitle`, `author`, `date` |
-| `02_toc.svg` | `aesc_report_toc` | AESC Report · Contents | 4-zone header + 5 numbered agenda rows; `toc-title`, 5 title/desc pairs |
-| `03_chapter.svg` | `aesc_report_chapter` | AESC Report · Chapter | 4-zone header + tall Volt Blue accent bar; `chapter-num`, `title`, `subtitle` |
-| `04_content.svg` | `aesc_report_content` | AESC Report · Flexible Content | 4-zone header + claim title block + open `1168 × 502` `object` canvas |
-| `04a_chart_insight.svg` | `aesc_report_chart_insight` | AESC Report · Chart and Insight | Native `bar` Chart JSON (~62% left) + right `CONCLUSION / EVIDENCE / ACTION` rail |
-| `04b_comparison_swing.svg` | `aesc_report_comparison` | AESC Report · Comparison | Baseline vs Proposed parallel columns + full-width takeaway |
-| `04c_hero_number.svg` | `aesc_report_hero_number` | AESC Report · Hero Metric | Left `80 px` KPI + baseline/implication + right native `line` Chart JSON |
-| `04d_bridge_waterfall.svg` | `aesc_report_bridge` | AESC Report · Attribution Bridge | Full-width native `waterfall` Chart JSON + attribution takeaway bar |
-| `04e_table_with_trend.svg` | `aesc_report_table_trend` | AESC Report · Table and Trend | Left native `semantic-table.v2` Table JSON + right native `line` trend + note & action |
-| `04f_quadrant_dashboard.svg` | `aesc_report_quadrant_dashboard` | AESC Report · Quadrant Dashboard | 4-zone header + CTS logo + 2×2 numbered cards (Q1–Q3 `object` proxies + Q4 3 decisions) + source |
-| `04g_challenges_breakthrough.svg` | `aesc_report_challenges` | AESC Report · Challenges and Breakthroughs | 4-zone header + CTS logo + 4 pain chips + 2×2 pain (`#DC2626`) / breakthrough cards + `核心转变` bar |
-| `04h_opportunities_decision.svg` | `aesc_report_opportunities_decision` | AESC Report · Opportunities and Decision | 4-zone header + CTS logo + 2×2 color-coded opportunity / decision-ask domain cards + source |
-| `05_ending.svg` | `aesc_report_ending` | AESC Report · Closing | Dark photographic ending (`end.jpg`); `thank_you`, `brand-label`, `contact`, `date` |
+| `01_cover.svg` | `aesc_report_cover` | AESC Report · Cover | Natural photographic cover + `{{DOC_CATEGORY}}` pill + Navy author accent; `brand-label`, `title`, `subtitle`, `author`, `date` |
+| `02_toc.svg` | `aesc_report_toc` | AESC Report · Contents | Left Deep Navy panel (`toc-title`, `toc-subtitle`) + right 5 elevated agenda cards with circular `01`–`05` badges |
+| `03_chapter.svg` | `aesc_report_chapter` | AESC Report · Chapter | Navy+Volt Blue accent strip, `64 px` numeral, `#EFF4FA` `KEY QUESTION` card (`chapter-goal`), right 5-step reporting arc rail |
+| `04_content.svg` | `aesc_report_content` | AESC Report · Flexible Content | Section tag pill, `1.5 px #0F243E` rule, framed white `object` canvas, bottom `#EFF4FA` takeaway strip |
+| `04a_chart_insight.svg` | `aesc_report_chart_insight` | AESC Report · Chart and Insight | Framed native `bar` Chart JSON w/ header (`chart-title` + `chart-kpi` pill) + 3 framed right insight cards + bottom takeaway |
+| `04b_comparison_swing.svg` | `aesc_report_comparison` | AESC Report · Comparison | 2 elevated comparison cards (`#475569` baseline vs `#0F243E` proposed + `RECOMMENDED` pill), circular `→` badge, bottom verdict banner |
+| `04c_hero_number.svg` | `aesc_report_hero_number` | AESC Report · Hero Metric | Left Deep Navy hero KPI card (`76 px` white metric + baseline pill) & implication card + right framed native `line` Chart JSON (`trend-title`) |
+| `04d_bridge_waterfall.svg` | `aesc_report_bridge` | AESC Report · Attribution Bridge | `BRIDGE SUMMARY` strip + framed native `waterfall` Chart JSON + bottom `#EFF4FA` attribution bar |
+| `04e_table_with_trend.svg` | `aesc_report_table_trend` | AESC Report · Table and Trend | Left native `semantic-table.v2` (`#0F243E` header + `#F8FAFC` zebra rows) + note bar + right framed native `line` trend & action card |
+| `04f_quadrant_dashboard.svg` | `aesc_report_quadrant_dashboard` | AESC Report · Quadrant Dashboard | 4-zone header + CTS logo + 2×2 accented cards (Q1–Q3 `object` proxies + tinted Q4 3 decisions) + source |
+| `04g_challenges_breakthrough.svg` | `aesc_report_challenges` | AESC Report · Challenges and Breakthroughs | 4-zone header + CTS logo + 4 pain chips + 2×2 accented pain (`#DC2626`) / breakthrough cards + Navy `核心转变` bar |
+| `04h_opportunities_decision.svg` | `aesc_report_opportunities_decision` | AESC Report · Opportunities and Decision | 4-zone header + CTS logo + 2×2 color-coded opportunity / decision-ask domain cards + amber tag pill + source |
+| `04i_exec_pyramid.svg` | `aesc_report_exec_pyramid` | AESC Report · Executive Pyramid | BCG pyramid: Deep Navy `CORE RECOMMENDATION` banner → orthogonal tree → 3 `#EFF4FA` pillars → 6 `#F8FAFC` evidence sub-cards → takeaway |
+| `04j_matrix_strategy.svg` | `aesc_report_matrix_strategy` | AESC Report · Strategic Matrix | BCG 2×2 matrix (`object` proxy w/ white crosshair, proportional bubbles & pill badges) + right Navy-headed 4-row recommendation rail + takeaway |
+| `05_ending.svg` | `aesc_report_ending` | AESC Report · Closing | Dark photographic ending (`end.jpg`) w/ Volt Blue bar; `thank_you`, `closing-summary`, `brand-label`, `contact`, `date` |
 
 Native Chart/Table JSON payloads (`04a`, `04c`, `04d`, `04e`) and proxy visuals (`04f`) contain illustrative placeholder data only; downstream execution replaces all sample figures, categories, units, periods, and sources with verified inputs.
 
@@ -141,10 +146,10 @@ After `aesc_report` is selected in Stage 1, Strategist infers the best-fit start
 
 | Code | Scenario | Target use cases | Primary prototype subset | Key emphasis |
 | --- | --- | --- | --- | --- |
-| **R1** | 经营业绩 / PNL 复盘 | Quarterly/annual PNL & business reviews, CTS regional attainment, cost-reduction & efficiency drives | `04f`, `04g`, `04h`, `04d`, `04e` | High-density 2x2 «Result → Gap → Mix → Decision» dashboard; carries `logo_aesc_cts.png` on `04f`–`04h` |
-| **R2** | 数据洞察与专题分析 | Quality, service-logistics, cost, and overseas operations deep-dive diagnostics | `04a`, `04c`, `04d`, `04e`, `04b` | Native editable Charts/Tables, `data-viz-grammar`, and mandatory `check_aesc_viz.py` audit |
-| **R3** | 专项汇报与决策申请 | Strategic initiatives, investment/resource requests, multi-option trade-off reviews | Full 6-stage arc: `04b`, `04a`, `04d`, `04h` | Explicit trade-offs, SMART owners/deadlines, and decision ask / resource ROI / delay risk |
-| **R4** | 常规周 / 月度工作总结 | Weekly/monthly department summaries, highlight commentary, and escalation items | `04e`, `04a`, `04`, `04h` (compact 5–8 slides) | Concise status table + 1–2 headline insight charts + brief commentary + escalation requests |
+| **R1** | 经营业绩 / PNL 复盘 | Quarterly/annual PNL & business reviews, CTS regional attainment, cost-reduction & efficiency drives | `04i`, `04f`, `04g`, `04h`, `04d`, `04e` | Executive pyramid summary + high-density 2x2 «Result → Gap → Mix → Decision» dashboard; carries `logo_aesc_cts.png` on `04f`–`04h` |
+| **R2** | 数据洞察与专题分析 | Quality, service-logistics, cost, and overseas operations deep-dive diagnostics | `04i`, `04j`, `04a`, `04c`, `04d`, `04e`, `04b` | Strategic 2x2 matrix, native editable Charts/Tables, `data-viz-grammar`, and mandatory `check_aesc_viz.py` audit |
+| **R3** | 专项汇报与决策申请 | Strategic initiatives, investment/resource requests, multi-option trade-off reviews | Full 6-stage arc: `04i`, `04j`, `04b`, `04a`, `04d`, `04h` | Top-down answer-first pyramid, 2x2 portfolio matrix, explicit trade-offs, SMART owners/deadlines, and decision ask / ROI / delay risk |
+| **R4** | 常规周 / 月度工作总结 | Weekly/monthly department summaries, highlight commentary, and escalation items | `04i`, `04e`, `04a`, `04`, `04h` (compact 5–8 slides) | Executive takeaway pyramid + concise status table + 1–2 headline insight charts + brief commentary + escalation requests |
 
 ### 2. Six-Stage Management Reporting Arc
 

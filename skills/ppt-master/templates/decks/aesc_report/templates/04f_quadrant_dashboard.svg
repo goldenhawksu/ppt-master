@@ -11,12 +11,14 @@
   <text id="header-confidential" x="880" y="24" font-size="13" fill="#9B9B9B" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
   <line id="header-bottom" x1="0" y1="38" x2="1280" y2="38" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
   <image id="header-logo" href="../images/logo_aesc_cts.png" x="1042" y="46" width="182" height="26" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="title-rule" x1="56" y1="82" x2="1224" y2="82" stroke="#0F172A" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="q1-card" x="56" y="96" width="576" height="270" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-rule" x1="56" y1="82" x2="1224" y2="82" stroke="#0F243E" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="q1-card" x="56" y="96" width="576" height="270" rx="8" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="q1-accent" x="56" y="96" width="576" height="4" rx="2" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
   <circle id="q1-badge" cx="78" cy="120" r="10" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="q1-badge-num" x="78" y="124" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">1</text>
-  <rect id="q2-card" x="648" y="96" width="576" height="270" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <circle id="q2-badge" cx="670" cy="120" r="10" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="q2-card" x="648" y="96" width="576" height="270" rx="8" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="q2-accent" x="648" y="96" width="576" height="4" rx="2" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="q2-badge" cx="670" cy="120" r="10" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="q2-badge-num" x="670" y="124" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2</text>
   <rect id="q2-legend-box-1" x="930" y="117" width="10" height="10" rx="2" fill="#C9D1DA" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="q2-legend-lbl-1" x="944" y="126" font-size="10.5" fill="#64748B" data-pptx-layer="layout" data-pptx-editable="false">调整前目标</text>
@@ -24,22 +26,24 @@
   <text id="q2-legend-lbl-2" x="1032" y="126" font-size="10.5" fill="#64748B" data-pptx-layer="layout" data-pptx-editable="false">调整后目标</text>
   <rect id="q2-legend-box-3" x="1106" y="117" width="10" height="10" rx="2" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="q2-legend-lbl-3" x="1120" y="126" font-size="10.5" fill="#64748B" data-pptx-layer="layout" data-pptx-editable="false">当前已达成</text>
-  <rect id="q3-card" x="56" y="380" width="576" height="270" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <circle id="q3-badge" cx="78" cy="404" r="10" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="q3-card" x="56" y="380" width="576" height="270" rx="8" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="q3-accent" x="56" y="380" width="576" height="4" rx="2" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="q3-badge" cx="78" cy="404" r="10" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="q3-badge-num" x="78" y="408" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">3</text>
   <rect id="q3-legend-box-1" x="468" y="401" width="10" height="10" rx="2" fill="#4A7EAF" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="q3-legend-lbl-1" x="482" y="410" font-size="10.5" fill="#64748B" data-pptx-layer="layout" data-pptx-editable="false">PO金额</text>
   <rect id="q3-legend-box-2" x="556" y="401" width="10" height="10" rx="2" fill="#D5862D" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="q3-legend-lbl-2" x="570" y="410" font-size="10.5" fill="#64748B" data-pptx-layer="layout" data-pptx-editable="false">占比</text>
-  <rect id="q4-card" x="648" y="380" width="576" height="270" rx="10" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="q4-card" x="648" y="380" width="576" height="270" rx="8" fill="#EFF4FA" stroke="#BFDBFE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="q4-accent" x="648" y="380" width="576" height="4" rx="2" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
   <circle id="q4-badge" cx="670" cy="404" r="10" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="q4-badge-num" x="670" y="408" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">4</text>
-  <rect id="q4-decision-bg-1" x="672" y="430" width="528" height="58" rx="8" fill="#F1F5F9" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="q4-decision-num-1" x="692" y="464" font-size="13" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">1.</text>
-  <rect id="q4-decision-bg-2" x="672" y="500" width="528" height="58" rx="8" fill="#FEF5EB" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="q4-decision-num-2" x="692" y="534" font-size="13" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">2.</text>
-  <rect id="q4-decision-bg-3" x="672" y="570" width="528" height="58" rx="8" fill="#F1F5F9" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="q4-decision-num-3" x="692" y="604" font-size="13" fill="#1F2937" data-pptx-layer="layout" data-pptx-editable="false">3.</text>
+  <rect id="q4-decision-bg-1" x="672" y="430" width="528" height="58" rx="6" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="q4-decision-num-1" x="692" y="464" font-size="13" font-weight="700" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false">1.</text>
+  <rect id="q4-decision-bg-2" x="672" y="500" width="528" height="58" rx="6" fill="#FEF5EB" stroke="#FCD34D" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="q4-decision-num-2" x="692" y="534" font-size="13" font-weight="700" fill="#B45309" data-pptx-layer="layout" data-pptx-editable="false">2.</text>
+  <rect id="q4-decision-bg-3" x="672" y="570" width="528" height="58" rx="6" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="q4-decision-num-3" x="692" y="604" font-size="13" font-weight="700" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false">3.</text>
   <g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="97" data-pptx-bounds="24 6 280 28"><text id="brand-label-carrier" x="24" y="24" font-size="16" font-weight="700" fill="#1A1818" letter-spacing="2" data-pptx-carrier="true">{{BRAND_LABEL}}</text></g>
   <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1140 6 120 28"><text id="page-number-carrier" x="1200" y="24" font-size="13" fill="#9B9B9B" text-anchor="middle" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
   <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="56 44 548 40"><text id="page-title-carrier" x="56" y="73" font-size="28" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>

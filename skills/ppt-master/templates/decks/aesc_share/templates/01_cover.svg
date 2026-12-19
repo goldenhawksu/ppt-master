@@ -5,37 +5,53 @@
   data-pptx-layout="aesc_share_cover" data-pptx-layout-name="AESC Share · Cover">
   <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
   <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-top-rule" x="14" y="0" width="1266" height="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
   <image id="header-logo" href="../images/logo_aesc_cts.png" x="1040" y="18" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="cover-gold-dash" x="72" y="34" width="28" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <text id="cover-eyebrow" x="110" y="40" font-size="13" font-weight="700" fill="#6E6C69" letter-spacing="1.5" data-pptx-layer="layout" data-pptx-editable="false">AESC CTS · KNOWLEDGE &amp; PROJECT SHARING</text>
-  <rect id="cover-visual-frame" x="72" y="70" width="1152" height="366" rx="4" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="cover-meta-rule" x1="840" y1="476" x2="840" y2="652" stroke="#B78E52" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="cover-bottom-hairline" x1="72" y1="674" x2="1224" y2="674" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <g id="cover-visual-slot" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-binding="proxy" data-pptx-bounds="96 86 1104 334"><g id="cover-visual-geometry">
-    <line x1="120" y1="168" x2="1176" y2="168" stroke="#E5E5E3" stroke-width="1"/>
-    <line x1="120" y1="254" x2="1176" y2="254" stroke="#E5E5E3" stroke-width="1"/>
-    <line x1="120" y1="340" x2="1176" y2="340" stroke="#E5E5E3" stroke-width="1"/>
-    <rect x="160" y="132" width="220" height="84" rx="4" fill="#FFFFFF" stroke="#3A3838" stroke-width="1.5"/>
-    <rect x="160" y="132" width="6" height="84" fill="#1A1818"/>
-    <text x="184" y="168" font-size="16" font-weight="700" fill="#1A1818">01 GLOBAL VIEW</text>
-    <text x="184" y="194" font-size="13" fill="#6E6C69">System · Schedule · Context</text>
-    <rect x="536" y="198" width="220" height="84" rx="4" fill="#FFFFFF" stroke="#B78E52" stroke-width="2"/>
-    <rect x="536" y="198" width="6" height="84" fill="#B78E52"/>
-    <text x="560" y="234" font-size="16" font-weight="700" fill="#1A1818">02 ARCHITECTURE</text>
-    <text x="560" y="260" font-size="13" fill="#6E6C69">Subsystem · Gantt · Flow</text>
-    <rect x="912" y="264" width="220" height="84" rx="4" fill="#FFFFFF" stroke="#3A3838" stroke-width="1.5"/>
-    <rect x="912" y="264" width="6" height="84" fill="#3A3838"/>
-    <text x="936" y="300" font-size="16" font-weight="700" fill="#1A1818">03 DETAIL DRILL</text>
-    <text x="936" y="326" font-size="13" fill="#6E6C69">Equipment · Risk · Action</text>
-    <path d="M380 174 H458 V240 H536" fill="none" stroke="#9B9B9B" stroke-width="1.5" stroke-dasharray="4 4"/>
-    <path d="M756 240 H834 V306 H912" fill="none" stroke="#B78E52" stroke-width="2"/>
-    <circle cx="536" cy="240" r="4" fill="#B78E52"/>
-    <circle cx="912" cy="306" r="4" fill="#1A1818"/>
+  <rect id="cover-visual-frame" x="72" y="70" width="1152" height="366" rx="4" fill="#F7F6F3" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-visual-header" x="72" y="70" width="1152" height="34" rx="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-visual-header-flat" x="72" y="92" width="1152" height="12" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-visual-gold-line" x="72" y="104" width="1152" height="2.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="cover-visual-hdr-lbl" x="96" y="92" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.2" data-pptx-layer="layout" data-pptx-editable="false">STRUCTURED BRIEFING ARCHITECTURE  ·  OVERVIEW  →  SYSTEM  →  DETAIL</text>
+  <rect id="cover-title-bar" x="72" y="468" width="6" height="184" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="cover-meta-rule" x1="840" y1="472" x2="840" y2="652" stroke="#B78E52" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="cover-bottom-hairline" x1="72" y1="676" x2="1224" y2="676" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="cover-footer-tag" x="72" y="698" font-size="11" fill="#9B9B9B" letter-spacing="1" data-pptx-layer="layout" data-pptx-editable="false">AESC CTS GLOBAL SERVICE  ·  INTERNAL SHARING &amp; TECHNICAL COURSEWARE</text>
+  <g id="cover-visual-slot" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-binding="proxy" data-pptx-bounds="96 118 1104 302"><g id="cover-visual-geometry">
+    <line x1="120" y1="184" x2="1176" y2="184" stroke="#E5E5E3" stroke-width="1"/>
+    <line x1="120" y1="268" x2="1176" y2="268" stroke="#E5E5E3" stroke-width="1"/>
+    <line x1="120" y1="352" x2="1176" y2="352" stroke="#E5E5E3" stroke-width="1"/>
+    <line x1="360" y1="132" x2="360" y2="404" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="648" y1="132" x2="648" y2="404" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="936" y1="132" x2="936" y2="404" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="3 3"/>
+    <rect x="132" y="142" width="256" height="96" rx="4" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1.2"/>
+    <rect x="132" y="142" width="256" height="5" fill="#1A1818"/>
+    <rect x="152" y="160" width="60" height="20" rx="10" fill="#1A1818"/>
+    <text x="182" y="174" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">LAYER 0</text>
+    <text x="152" y="202" font-size="17" font-weight="700" fill="#1A1818">GLOBAL VIEW</text>
+    <text x="152" y="224" font-size="12.5" fill="#6E6C69">System · Schedule · Context</text>
+    <rect x="520" y="216" width="256" height="100" rx="4" fill="#F5F3EE" stroke="#B78E52" stroke-width="1.8"/>
+    <rect x="520" y="216" width="256" height="6" fill="#B78E52"/>
+    <rect x="540" y="236" width="60" height="20" rx="10" fill="#B78E52"/>
+    <text x="570" y="250" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">LAYER 1</text>
+    <text x="540" y="278" font-size="17" font-weight="700" fill="#1A1818">ARCHITECTURE</text>
+    <text x="540" y="300" font-size="12.5" fill="#3A3838">Subsystem · Gantt · Flow</text>
+    <rect x="908" y="294" width="256" height="96" rx="4" fill="#FFFFFF" stroke="#3A3838" stroke-width="1.4"/>
+    <rect x="908" y="294" width="256" height="5" fill="#3A3838"/>
+    <rect x="928" y="312" width="60" height="20" rx="10" fill="#3A3838"/>
+    <text x="958" y="326" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">LAYER 2</text>
+    <text x="928" y="354" font-size="17" font-weight="700" fill="#1A1818">DETAIL DRILL</text>
+    <text x="928" y="376" font-size="12.5" fill="#6E6C69">Equipment · Risk · Action</text>
+    <path d="M388 190 H454 V266 H512" fill="none" stroke="#3A3838" stroke-width="1.8" stroke-dasharray="5 3"/>
+    <polygon points="520,266 510,260 510,272" fill="#B78E52"/>
+    <path d="M776 266 H842 V342 H900" fill="none" stroke="#B78E52" stroke-width="2.2"/>
+    <polygon points="908,342 898,336 898,348" fill="#1A1818"/>
   </g></g>
-  <g id="cover-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 470 740 112"><text id="cover-title-carrier" x="72" y="520" font-size="44" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{TITLE}}</text></g>
-  <g id="cover-subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="72 588 740 68"><text id="cover-subtitle-carrier" x="72" y="616" font-size="22" fill="#3A3838" data-pptx-carrier="true">{{SUBTITLE}}</text></g>
+  <g id="cover-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="94 470 720 112"><text id="cover-title-carrier" x="94" y="520" font-size="44" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{TITLE}}</text></g>
+  <g id="cover-subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="94 588 720 68"><text id="cover-subtitle-carrier" x="94" y="616" font-size="21" fill="#3A3838" data-pptx-carrier="true">{{SUBTITLE}}</text></g>
   <g id="cover-version" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="868 482 356 42"><text id="cover-version-carrier" x="868" y="506" font-size="16" font-weight="700" fill="#B78E52" data-pptx-carrier="true">{{VERSION}}</text></g>
   <g id="cover-author" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="868 538 356 48"><text id="cover-author-carrier" x="868" y="564" font-size="20" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{AUTHOR}}</text></g>
   <g id="cover-date" data-pptx-placeholder="date" data-pptx-idx="4" data-pptx-bounds="868 598 356 42"><text id="cover-date-carrier" x="868" y="622" font-size="16" fill="#6E6C69" data-pptx-carrier="true">{{DATE}}</text></g>

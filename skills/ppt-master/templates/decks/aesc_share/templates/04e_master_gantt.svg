@@ -5,63 +5,75 @@
   data-pptx-layout="aesc_share_master_gantt" data-pptx-layout-name="AESC Share · Master Gantt Schedule">
   <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
   <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <image id="header-logo" href="../images/logo_aesc_cts.png" x="1040" y="18" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="eyebrow-dash" x="72" y="34" width="24" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <line id="header-hairline" x1="340" y1="36" x2="980" y2="36" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
   <circle id="header-node-l" cx="340" cy="36" r="2.5" fill="#9B9B9B" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <circle id="header-node-r" cx="980" cy="36" r="4" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="title-divider" x1="72" y1="128" x2="1224" y2="128" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="tl-banner" x="72" y="146" width="1152" height="32" rx="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="tl-hdr-col" x="72" y="182" width="208" height="28" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="tl-hdr-lbl" x="88" y="201" font-size="13" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">Stage / Work Package</text>
-  <rect id="tl-hdr-2026" x="280" y="182" width="448" height="28" fill="#6E6C69" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="tl-hdr-2026-lbl" x="504" y="201" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2026 (Q3 - Q4)</text>
-  <rect id="tl-hdr-2027" x="728" y="182" width="496" height="28" fill="#B78E52" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="tl-hdr-2027-lbl" x="976" y="201" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2027 (Q1 - Q4)</text>
-  <rect id="tl-phase-bg-1" x="72" y="210" width="208" height="56" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="tl-phase-bg-2" x="72" y="266" width="208" height="56" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="tl-phase-bg-3" x="72" y="322" width="208" height="56" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="tl-phase-bg-4" x="72" y="378" width="208" height="56" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="ms-card" x="72" y="452" width="1152" height="162" rx="4" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="ms-accent" x="72" y="452" width="5" height="162" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="ms-title" x="96" y="480" font-size="14" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">KEY CONTRACT MILESTONES</text>
-  <polygon id="ms-dot-1" points="104,514 112,522 104,530 96,522" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <polygon id="ms-dot-2" points="488,514 496,522 488,530 480,522" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <polygon id="ms-dot-3" points="872,514 880,522 872,530 864,522" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="header-node-r" cx="980" cy="36" r="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-divider" x1="72" y1="128" x2="1224" y2="128" stroke="#1A1818" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-divider-gold" x="72" y="126.5" width="120" height="3" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="tl-frame" x="72" y="144" width="1152" height="292" rx="4" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="tl-banner" x="72" y="144" width="1152" height="34" rx="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="tl-banner-flat" x="72" y="166" width="1152" height="12" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="tl-banner-gold" x="72" y="178" width="1152" height="2.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="tl-hdr-col" x="72" y="180.5" width="208" height="30" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="tl-hdr-lbl" x="88" y="200" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">Stage / Work Package</text>
+  <rect id="tl-hdr-2026" x="280" y="180.5" width="448" height="30" fill="#6E6C69" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="tl-hdr-2026-lbl" x="504" y="200" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2026  (Q3 – Q4)</text>
+  <rect id="tl-hdr-2027" x="728" y="180.5" width="496" height="30" fill="#B78E52" stroke="#FFFFFF" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="tl-hdr-2027-lbl" x="976" y="200" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2027  (Q1 – Q4)</text>
+  <rect id="tl-phase-bg-1" x="72" y="210.5" width="208" height="56" fill="#F5F3EE" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="tl-phase-bg-2" x="72" y="266.5" width="208" height="56" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="tl-phase-bg-3" x="72" y="322.5" width="208" height="56" fill="#F5F3EE" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="tl-phase-bg-4" x="72" y="378.5" width="208" height="56" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-card" x="72" y="454" width="1152" height="162" rx="4" fill="#F7F6F3" stroke="#D2D0CD" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-hdr" x="72" y="454" width="1152" height="32" rx="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-hdr-flat" x="72" y="474" width="1152" height="12" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-accent" x="72" y="454" width="6" height="162" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="ms-title" x="96" y="475" font-size="12" font-weight="700" fill="#FFFFFF" letter-spacing="0.8" data-pptx-layer="layout" data-pptx-editable="false">KEY CONTRACT MILESTONES  ·  关键交付里程碑</text>
+  <rect id="ms-sub-1" x="92" y="496" width="364" height="106" rx="4" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-sub-1-top" x="92" y="496" width="364" height="4" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <polygon id="ms-dot-1" points="116,516 124,524 116,532 108,524" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-sub-2" x="472" y="496" width="364" height="106" rx="4" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-sub-2-top" x="472" y="496" width="364" height="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <polygon id="ms-dot-2" points="496,516 504,524 496,532 488,524" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-sub-3" x="852" y="496" width="356" height="106" rx="4" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ms-sub-3-top" x="852" y="496" width="356" height="4" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <polygon id="ms-dot-3" points="876,516 884,524 876,532 868,524" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <line id="bottom-nav-rule" x1="72" y1="654" x2="1224" y2="654" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
   <g id="section-name" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="104 24 228 24"><text id="section-name-carrier" x="104" y="40" font-size="14" fill="#6E6C69" data-pptx-carrier="true">{{SECTION_NAME}}</text></g>
   <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 48 1152 46"><text id="page-title-carrier" x="72" y="80" font-size="32" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
   <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="72 96 1152 28"><text id="key-message-carrier" x="72" y="114" font-size="18" fill="#3A3838" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
-  <g id="timeline-title" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="88 148 1120 28"><text id="timeline-title-carrier" x="88" y="167" font-size="14" font-weight="700" fill="#FFFFFF" data-pptx-carrier="true">{{TIMELINE_TITLE}}</text></g>
-  <g id="phase-1-label" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="88 222 180 32"><text id="phase-1-label-carrier" x="88" y="243" font-size="14" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PHASE_1_LABEL}}</text></g>
-  <g id="phase-2-label" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="88 278 180 32"><text id="phase-2-label-carrier" x="88" y="299" font-size="14" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PHASE_2_LABEL}}</text></g>
-  <g id="phase-3-label" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="88 334 180 32"><text id="phase-3-label-carrier" x="88" y="355" font-size="14" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PHASE_3_LABEL}}</text></g>
-  <g id="phase-4-label" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="88 390 180 32"><text id="phase-4-label-carrier" x="88" y="411" font-size="14" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PHASE_4_LABEL}}</text></g>
+  <g id="timeline-title" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="88 148 1120 26"><text id="timeline-title-carrier" x="88" y="166" font-size="13.5" font-weight="700" fill="#FFFFFF" data-pptx-carrier="true">{{TIMELINE_TITLE}}</text></g>
+  <g id="phase-1-label" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="88 222 180 32"><text id="phase-1-label-carrier" x="88" y="243" font-size="13.5" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PHASE_1_LABEL}}</text></g>
+  <g id="phase-2-label" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="88 278 180 32"><text id="phase-2-label-carrier" x="88" y="299" font-size="13.5" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PHASE_2_LABEL}}</text></g>
+  <g id="phase-3-label" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="88 334 180 32"><text id="phase-3-label-carrier" x="88" y="355" font-size="13.5" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PHASE_3_LABEL}}</text></g>
+  <g id="phase-4-label" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="88 390 180 32"><text id="phase-4-label-carrier" x="88" y="411" font-size="13.5" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PHASE_4_LABEL}}</text></g>
   <g id="timeline-bars-slot" data-pptx-placeholder="object" data-pptx-idx="8" data-pptx-binding="proxy" data-pptx-bounds="280 210 944 224"><g id="timeline-bars-visual">
-    <rect x="280" y="210" width="944" height="56" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1"/>
-    <rect x="280" y="266" width="944" height="56" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1"/>
-    <rect x="280" y="322" width="944" height="56" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1"/>
-    <rect x="280" y="378" width="944" height="56" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1"/>
-    <line x1="504" y1="210" x2="504" y2="434" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="3 3"/>
-    <line x1="728" y1="210" x2="728" y2="434" stroke="#D2D0CD" stroke-width="1.2"/>
-    <line x1="976" y1="210" x2="976" y2="434" stroke="#E5E5E3" stroke-width="1" stroke-dasharray="3 3"/>
-    <rect x="308" y="224" width="268" height="28" rx="3" fill="#1A1818"/>
-    <text x="442" y="243" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Engineering &amp; Design</text>
-    <rect x="492" y="280" width="310" height="28" rx="3" fill="#B78E52"/>
-    <text x="647" y="299" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Manufacturing &amp; FAT</text>
-    <rect x="744" y="336" width="248" height="28" rx="3" fill="#3A3838"/>
-    <text x="868" y="355" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Logistics &amp; Customs</text>
-    <rect x="920" y="392" width="268" height="28" rx="3" fill="#6E6C69"/>
-    <text x="1054" y="411" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Site Delivery &amp; SAT</text>
-    <polygon points="576,238 584,246 576,254 568,246" fill="#B78E52"/>
-    <polygon points="802,294 810,302 802,310 794,302" fill="#1A1818"/>
-    <polygon points="1188,406 1196,414 1188,422 1180,414" fill="#B78E52"/>
+    <rect x="280" y="210.5" width="944" height="56" fill="#F7F6F3" stroke="#E5E5E3" stroke-width="1"/>
+    <rect x="280" y="266.5" width="944" height="56" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1"/>
+    <rect x="280" y="322.5" width="944" height="56" fill="#F7F6F3" stroke="#E5E5E3" stroke-width="1"/>
+    <rect x="280" y="378.5" width="944" height="56" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1"/>
+    <line x1="504" y1="210.5" x2="504" y2="434.5" stroke="#D2D0CD" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="728" y1="210.5" x2="728" y2="434.5" stroke="#3A3838" stroke-width="1.4"/>
+    <line x1="976" y1="210.5" x2="976" y2="434.5" stroke="#D2D0CD" stroke-width="1" stroke-dasharray="3 3"/>
+    <rect x="308" y="222" width="268" height="32" rx="16" fill="#1A1818"/>
+    <text x="442" y="242" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Engineering &amp; Design</text>
+    <rect x="492" y="278" width="310" height="32" rx="16" fill="#B78E52"/>
+    <text x="647" y="298" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Manufacturing &amp; FAT</text>
+    <rect x="744" y="334" width="248" height="32" rx="16" fill="#3A3838"/>
+    <text x="868" y="354" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Logistics &amp; Customs</text>
+    <rect x="920" y="390" width="268" height="32" rx="16" fill="#6E6C69"/>
+    <text x="1054" y="410" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Site Delivery &amp; SAT</text>
+    <polygon points="576,229 585,238 576,247 567,238" fill="#B78E52" stroke="#FFFFFF" stroke-width="1.5"/>
+    <polygon points="802,285 811,294 802,303 793,294" fill="#1A1818" stroke="#FFFFFF" stroke-width="1.5"/>
+    <polygon points="1188,397 1197,406 1188,415 1179,406" fill="#B78E52" stroke="#FFFFFF" stroke-width="1.5"/>
   </g></g>
-  <g id="milestone-1" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="124 498 336 96"><text id="milestone-1-carrier" x="124" y="526" font-size="14" fill="#1A1818" data-pptx-carrier="true">{{MILESTONE_1}}</text></g>
-  <g id="milestone-2" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="508 498 336 96"><text id="milestone-2-carrier" x="508" y="526" font-size="14" fill="#1A1818" data-pptx-carrier="true">{{MILESTONE_2}}</text></g>
-  <g id="milestone-3" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="892 498 312 96"><text id="milestone-3-carrier" x="892" y="526" font-size="14" fill="#1A1818" data-pptx-carrier="true">{{MILESTONE_3}}</text></g>
+  <g id="milestone-1" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="134 510 310 82"><text id="milestone-1-carrier" x="134" y="530" font-size="14" fill="#1A1818" data-pptx-carrier="true">{{MILESTONE_1}}</text></g>
+  <g id="milestone-2" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="514 510 310 82"><text id="milestone-2-carrier" x="514" y="530" font-size="14" fill="#1A1818" data-pptx-carrier="true">{{MILESTONE_2}}</text></g>
+  <g id="milestone-3" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="894 510 300 82"><text id="milestone-3-carrier" x="894" y="530" font-size="14" fill="#1A1818" data-pptx-carrier="true">{{MILESTONE_3}}</text></g>
   <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="72 630 1050 22"><text id="source-carrier" x="72" y="645" font-size="12" fill="#9B9B9B" data-pptx-carrier="true">{{SOURCE}}</text></g>
   <g id="bottom-nav" data-pptx-bounds="72 664 1044 30">
     <a href="#slide-2"><g id="nav-pill-1"><rect x="72" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="195" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">01 概览与目标</text></g></a>

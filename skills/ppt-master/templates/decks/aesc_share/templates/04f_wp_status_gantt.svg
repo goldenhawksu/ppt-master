@@ -5,109 +5,117 @@
   data-pptx-layout="aesc_share_wp_status_gantt" data-pptx-layout-name="AESC Share · WP Status and Dual-Track Gantt">
   <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
   <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <image id="header-logo" href="../images/logo_aesc_cts.png" x="1040" y="18" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="eyebrow-dash" x="72" y="34" width="24" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <line id="header-hairline" x1="340" y1="36" x2="980" y2="36" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
   <circle id="header-node-l" cx="340" cy="36" r="2.5" fill="#9B9B9B" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <circle id="header-node-r" cx="980" cy="36" r="4" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="title-divider" x1="72" y1="128" x2="1224" y2="128" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="status-hdr" x="72" y="142" width="292" height="26" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="status-wp-lbl" x="84" y="160" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">WP:</text>
-  <rect id="status-box" x="72" y="168" width="292" height="132" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <ellipse id="dot-behind" cx="122" cy="192" rx="12" ry="12" fill="#D2D0CD" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="lbl-behind" x="122" y="218" font-size="11" font-weight="700" fill="#6E6C69" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">BEHIND</text>
-  <ellipse id="dot-ontrack" cx="218" cy="192" rx="12" ry="12" fill="#00B050" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="lbl-ontrack" x="218" y="218" font-size="11" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">ON TRACK</text>
-  <ellipse id="dot-ahead" cx="314" cy="192" rx="12" ry="12" fill="#D2D0CD" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="lbl-ahead" x="314" y="218" font-size="11" font-weight="700" fill="#6E6C69" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">AHEAD</text>
-  <text id="status-lbl" x="86" y="246" font-size="12" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">Status:</text>
-  <text id="variance-lbl" x="86" y="266" font-size="12" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">Variance:</text>
-  <text id="owner-lbl" x="86" y="286" font-size="12" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">Owner:</text>
-  <text id="week-lbl" x="242" y="286" font-size="12" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">| Wk:</text>
-  <rect id="prog-hdr" x="380" y="142" width="844" height="26" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="prog-hdr-lbl" x="394" y="160" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">PROGRESS TIMELINE (BASELINE VS. FORECAST GANTT)</text>
-  <rect id="prog-box" x="380" y="168" width="844" height="132" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="act-hdr" x="72" y="312" width="564" height="26" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-hdr-lbl" x="84" y="330" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">CURRENT ACTIVITIES / PRIORITIES</text>
-  <rect id="act-col-num" x="72" y="338" width="36" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-col-num-lbl" x="90" y="355" font-size="11.5" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">#</text>
-  <rect id="act-col-act" x="108" y="338" width="308" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-col-act-lbl" x="118" y="355" font-size="11.5" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">ACTIVITY / PRIORITY</text>
-  <rect id="act-col-own" x="416" y="338" width="86" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-col-own-lbl" x="459" y="355" font-size="11.5" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">OWNER</text>
-  <rect id="act-col-due" x="502" y="338" width="74" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-col-due-lbl" x="539" y="355" font-size="11.5" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">DUE</text>
-  <rect id="act-col-sts" x="576" y="338" width="60" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-col-sts-lbl" x="606" y="355" font-size="11.5" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">STATUS</text>
-  <rect id="act-row-bg-1" x="72" y="362" width="564" height="44" fill="#F5F5F4" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-row-num-1" x="90" y="388" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">1</text>
-  <rect id="act-row-bg-2" x="72" y="406" width="564" height="44" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-row-num-2" x="90" y="432" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2</text>
-  <rect id="act-row-bg-3" x="72" y="450" width="564" height="44" fill="#F5F5F4" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-row-num-3" x="90" y="476" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">3</text>
-  <rect id="act-summary-card" x="72" y="504" width="564" height="110" rx="4" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="act-summary-bar" x="72" y="504" width="4" height="110" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="act-summary-lbl" x="90" y="528" font-size="12" font-weight="700" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false">NEXT-WEEK FOCUS &amp; ESCALATION</text>
-  <rect id="ms-hdr" x="652" y="312" width="572" height="26" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="ms-hdr-lbl" x="664" y="330" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">UPCOMING MILESTONES (NEXT 4-6 WEEKS)</text>
-  <rect id="ms-col-ms" x="652" y="338" width="268" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="ms-col-ms-lbl" x="662" y="355" font-size="11.5" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">MILESTONE</text>
-  <rect id="ms-col-base" x="920" y="338" width="102" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="ms-col-base-lbl" x="971" y="355" font-size="11.5" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">BASELINE</text>
-  <rect id="ms-col-fcst" x="1022" y="338" width="102" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="ms-col-fcst-lbl" x="1073" y="355" font-size="11.5" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">FORECAST</text>
-  <rect id="ms-col-var" x="1124" y="338" width="100" height="24" fill="#E5E5E3" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="ms-col-var-lbl" x="1174" y="355" font-size="11.5" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">VAR (DAYS)</text>
-  <rect id="ms-row-bg" x="652" y="362" width="572" height="44" fill="#F5F5F4" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="risk-hdr" x="652" y="422" width="572" height="26" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="risk-hdr-lbl" x="664" y="440" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">RISKS / BLOCKERS &amp; MITIGATION</text>
-  <rect id="risk-box" x="652" y="448" width="572" height="166" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="risk-mit-lbl" x="668" y="532" font-size="12" font-weight="700" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false">Mitigation / Action:</text>
+  <circle id="header-node-r" cx="980" cy="36" r="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-divider" x1="72" y1="128" x2="1224" y2="128" stroke="#1A1818" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-divider-gold" x="72" y="126.5" width="120" height="3" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="status-hdr" x="72" y="142" width="292" height="28" rx="3" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="status-hdr-gold" x="72" y="167.5" width="292" height="2.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="status-wp-lbl" x="84" y="161" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">WP:</text>
+  <rect id="status-box" x="72" y="170" width="292" height="130" fill="#F7F6F3" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <ellipse id="dot-behind" cx="122" cy="194" rx="12" ry="12" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="lbl-behind" x="122" y="220" font-size="10.5" font-weight="700" fill="#6E6C69" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">BEHIND</text>
+  <ellipse id="dot-ontrack" cx="218" cy="194" rx="12" ry="12" fill="#00B050" stroke="#FFFFFF" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="lbl-ontrack" x="218" y="220" font-size="10.5" font-weight="700" fill="#1A1818" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">ON TRACK</text>
+  <ellipse id="dot-ahead" cx="314" cy="194" rx="12" ry="12" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="lbl-ahead" x="314" y="220" font-size="10.5" font-weight="700" fill="#6E6C69" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">AHEAD</text>
+  <line id="status-inner-rule" x1="86" y1="229" x2="350" y2="229" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="status-lbl" x="86" y="247" font-size="12" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">Status:</text>
+  <text id="variance-lbl" x="86" y="267" font-size="12" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">Variance:</text>
+  <text id="owner-lbl" x="86" y="287" font-size="12" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">Owner:</text>
+  <text id="week-lbl" x="242" y="287" font-size="12" font-weight="700" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false">| Wk:</text>
+  <rect id="prog-hdr" x="380" y="142" width="844" height="28" rx="3" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="prog-hdr-gold" x="380" y="167.5" width="844" height="2.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="prog-hdr-lbl" x="394" y="161" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">PROGRESS TIMELINE  (BASELINE VS. FORECAST GANTT)</text>
+  <rect id="prog-box" x="380" y="170" width="844" height="130" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="act-hdr" x="72" y="312" width="564" height="28" rx="3" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-hdr-lbl" x="84" y="331" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">CURRENT ACTIVITIES / PRIORITIES</text>
+  <rect id="act-col-num" x="72" y="340" width="36" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-col-num-lbl" x="90" y="356" font-size="11" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">#</text>
+  <rect id="act-col-act" x="108" y="340" width="308" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-col-act-lbl" x="118" y="356" font-size="11" font-weight="700" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false">ACTIVITY / PRIORITY</text>
+  <rect id="act-col-own" x="416" y="340" width="86" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-col-own-lbl" x="459" y="356" font-size="11" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">OWNER</text>
+  <rect id="act-col-due" x="502" y="340" width="74" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-col-due-lbl" x="539" y="356" font-size="11" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">DUE</text>
+  <rect id="act-col-sts" x="576" y="340" width="60" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-col-sts-lbl" x="606" y="356" font-size="11" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">STATUS</text>
+  <rect id="act-row-bg-1" x="72" y="364" width="564" height="43" fill="#F7F6F3" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-row-num-1" x="90" y="390" font-size="12" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">1</text>
+  <rect id="act-row-bg-2" x="72" y="407" width="564" height="43" fill="#FFFFFF" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-row-num-2" x="90" y="433" font-size="12" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">2</text>
+  <rect id="act-row-bg-3" x="72" y="450" width="564" height="43" fill="#F7F6F3" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-row-num-3" x="90" y="476" font-size="12" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">3</text>
+  <rect id="act-summary-card" x="72" y="504" width="564" height="110" rx="4" fill="#F5F3EE" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="act-summary-bar" x="72" y="504" width="5" height="110" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="act-summary-lbl" x="90" y="528" font-size="11.5" font-weight="700" fill="#1A1818" letter-spacing="0.5" data-pptx-layer="layout" data-pptx-editable="false">NEXT-WEEK FOCUS &amp; ESCALATION</text>
+  <rect id="ms-hdr" x="652" y="312" width="572" height="28" rx="3" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="ms-hdr-lbl" x="664" y="331" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">UPCOMING MILESTONES  (NEXT 4–6 WEEKS)</text>
+  <rect id="ms-col-ms" x="652" y="340" width="268" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="ms-col-ms-lbl" x="662" y="356" font-size="11" font-weight="700" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false">MILESTONE</text>
+  <rect id="ms-col-base" x="920" y="340" width="102" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="ms-col-base-lbl" x="971" y="356" font-size="11" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">BASELINE</text>
+  <rect id="ms-col-fcst" x="1022" y="340" width="102" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="ms-col-fcst-lbl" x="1073" y="356" font-size="11" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">FORECAST</text>
+  <rect id="ms-col-var" x="1124" y="340" width="100" height="24" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="ms-col-var-lbl" x="1174" y="356" font-size="11" font-weight="700" fill="#3A3838" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">VAR (DAYS)</text>
+  <rect id="ms-row-bg" x="652" y="364" width="572" height="44" fill="#F7F6F3" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="risk-hdr" x="652" y="422" width="572" height="28" rx="3" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="risk-hdr-red" x="652" y="422" width="6" height="28" fill="#DC2626" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="risk-hdr-lbl" x="668" y="441" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-layer="layout" data-pptx-editable="false">RISKS / BLOCKERS &amp; MITIGATION</text>
+  <rect id="risk-box" x="652" y="450" width="572" height="164" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="risk-mit-bg" x="666" y="514" width="544" height="86" rx="3" fill="#F7F6F3" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="risk-mit-lbl" x="680" y="534" font-size="11.5" font-weight="700" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false">Mitigation / Action:</text>
   <line id="bottom-nav-rule" x1="72" y1="654" x2="1224" y2="654" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
   <g id="section-name" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="104 24 228 24"><text id="section-name-carrier" x="104" y="40" font-size="14" fill="#6E6C69" data-pptx-carrier="true">{{SECTION_NAME}}</text></g>
   <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 48 1152 46"><text id="page-title-carrier" x="72" y="80" font-size="32" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
   <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="72 96 1152 28"><text id="key-message-carrier" x="72" y="114" font-size="18" fill="#3A3838" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
-  <g id="wp-name" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="114 143 242 24"><text id="wp-name-carrier" x="114" y="159" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-carrier="true">{{WP_NAME}}</text></g>
-  <g id="schedule-status" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="138 230 218 22"><text id="schedule-status-carrier" x="138" y="246" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{SCHEDULE_STATUS}}</text></g>
-  <g id="variance-days" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="152 250 204 22"><text id="variance-days-carrier" x="152" y="266" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{VARIANCE_DAYS}}</text></g>
-  <g id="wp-owner" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="138 270 98 22"><text id="wp-owner-carrier" x="138" y="286" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{WP_OWNER}}</text></g>
-  <g id="week-num" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="276 270 80 22"><text id="week-num-carrier" x="276" y="286" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{WEEK_NUM}}</text></g>
+  <g id="wp-name" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="114 144 242 24"><text id="wp-name-carrier" x="114" y="161" font-size="12" font-weight="700" fill="#FFFFFF" data-pptx-carrier="true">{{WP_NAME}}</text></g>
+  <g id="schedule-status" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="138 231 218 22"><text id="schedule-status-carrier" x="138" y="247" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{SCHEDULE_STATUS}}</text></g>
+  <g id="variance-days" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="152 251 204 22"><text id="variance-days-carrier" x="152" y="267" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{VARIANCE_DAYS}}</text></g>
+  <g id="wp-owner" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="138 271 98 22"><text id="wp-owner-carrier" x="138" y="287" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{WP_OWNER}}</text></g>
+  <g id="week-num" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="276 271 80 22"><text id="week-num-carrier" x="276" y="287" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{WEEK_NUM}}</text></g>
   <g id="progress-timeline-slot" data-pptx-placeholder="object" data-pptx-idx="8" data-pptx-binding="proxy" data-pptx-bounds="396 180 812 110"><g id="progress-timeline-visual">
-    <text x="396" y="202" font-size="12" fill="#6E6C69">Baseline Plan:</text>
-    <text x="396" y="234" font-size="12" fill="#1A1818" font-weight="700">Forecast / Actual:</text>
-    <rect x="520" y="188" width="560" height="18" fill="none" stroke="#3A3838" stroke-dasharray="4 4" stroke-width="1.5"/>
-    <rect x="520" y="220" width="524" height="18" fill="#B78E52"/>
-    <polygon points="1096,220 1105,229 1096,238 1087,229" fill="#00B050"/>
-    <text x="1116" y="234" font-size="12" font-weight="700" fill="#1A1818">MS Target</text>
-    <rect x="396" y="266" width="20" height="10" fill="none" stroke="#3A3838" stroke-dasharray="3 3"/>
-    <rect x="496" y="266" width="20" height="10" fill="#B78E52"/>
-    <polygon points="606,266 612,271 606,276 600,271" fill="#00B050"/>
-    <text x="422" y="276" font-size="11.5" fill="#6E6C69">Baseline</text>
-    <text x="522" y="276" font-size="11.5" fill="#6E6C69">Forecast</text>
-    <text x="620" y="276" font-size="11.5" fill="#6E6C69">Milestone</text>
+    <line x1="780" y1="193" x2="780" y2="258" stroke="#D2D0CD" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="780" y="190" font-size="9.5" font-weight="700" fill="#6E6C69" text-anchor="middle">TODAY</text>
+    <text x="396" y="211" font-size="12" fill="#6E6C69">Baseline Plan:</text>
+    <text x="396" y="242" font-size="12" fill="#1A1818" font-weight="700">Forecast / Actual:</text>
+    <rect x="520" y="197" width="560" height="20" rx="10" fill="#F7F6F3" stroke="#3A3838" stroke-dasharray="4 3" stroke-width="1.4"/>
+    <rect x="520" y="228" width="524" height="20" rx="10" fill="#B78E52"/>
+    <polygon points="1096,228 1106,238 1096,248 1086,238" fill="#00B050" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="1116" y="242" font-size="12" font-weight="700" fill="#1A1818">MS Target</text>
+    <rect x="396" y="268" width="22" height="10" rx="5" fill="#F7F6F3" stroke="#3A3838" stroke-dasharray="3 2"/>
+    <rect x="498" y="268" width="22" height="10" rx="5" fill="#B78E52"/>
+    <polygon points="610,267 616,273 610,279 604,273" fill="#00B050"/>
+    <text x="424" y="277" font-size="11" fill="#6E6C69">Baseline</text>
+    <text x="526" y="277" font-size="11" fill="#6E6C69">Forecast</text>
+    <text x="624" y="277" font-size="11" fill="#6E6C69">Milestone</text>
   </g></g>
-  <g id="activity-1" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="114 370 296 28"><text id="activity-1-carrier" x="114" y="388" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{ACTIVITY_1}}</text></g>
-  <g id="owner-1" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="420 370 78 28"><text id="owner-1-carrier" x="459" y="388" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{OWNER_1}}</text></g>
-  <g id="due-1" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="506 370 66 28"><text id="due-1-carrier" x="539" y="388" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{DUE_1}}</text></g>
-  <g id="status-1" data-pptx-placeholder="body" data-pptx-idx="12" data-pptx-bounds="580 370 52 28"><text id="status-1-carrier" x="606" y="389" font-size="14" font-weight="700" fill="#00B050" text-anchor="middle" data-pptx-carrier="true">{{STATUS_1}}</text></g>
-  <g id="activity-2" data-pptx-placeholder="body" data-pptx-idx="13" data-pptx-bounds="114 414 296 28"><text id="activity-2-carrier" x="114" y="432" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{ACTIVITY_2}}</text></g>
-  <g id="owner-2" data-pptx-placeholder="body" data-pptx-idx="14" data-pptx-bounds="420 414 78 28"><text id="owner-2-carrier" x="459" y="432" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{OWNER_2}}</text></g>
-  <g id="due-2" data-pptx-placeholder="body" data-pptx-idx="15" data-pptx-bounds="506 414 66 28"><text id="due-2-carrier" x="539" y="432" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{DUE_2}}</text></g>
+  <g id="activity-1" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="114 371 296 28"><text id="activity-1-carrier" x="114" y="390" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{ACTIVITY_1}}</text></g>
+  <g id="owner-1" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="420 371 78 28"><text id="owner-1-carrier" x="459" y="390" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{OWNER_1}}</text></g>
+  <g id="due-1" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="506 371 66 28"><text id="due-1-carrier" x="539" y="390" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{DUE_1}}</text></g>
+  <g id="status-1" data-pptx-placeholder="body" data-pptx-idx="12" data-pptx-bounds="580 371 52 28"><text id="status-1-carrier" x="606" y="390" font-size="14" font-weight="700" fill="#00B050" text-anchor="middle" data-pptx-carrier="true">{{STATUS_1}}</text></g>
+  <g id="activity-2" data-pptx-placeholder="body" data-pptx-idx="13" data-pptx-bounds="114 414 296 28"><text id="activity-2-carrier" x="114" y="433" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{ACTIVITY_2}}</text></g>
+  <g id="owner-2" data-pptx-placeholder="body" data-pptx-idx="14" data-pptx-bounds="420 414 78 28"><text id="owner-2-carrier" x="459" y="433" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{OWNER_2}}</text></g>
+  <g id="due-2" data-pptx-placeholder="body" data-pptx-idx="15" data-pptx-bounds="506 414 66 28"><text id="due-2-carrier" x="539" y="433" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{DUE_2}}</text></g>
   <g id="status-2" data-pptx-placeholder="body" data-pptx-idx="16" data-pptx-bounds="580 414 52 28"><text id="status-2-carrier" x="606" y="433" font-size="14" font-weight="700" fill="#00B050" text-anchor="middle" data-pptx-carrier="true">{{STATUS_2}}</text></g>
-  <g id="activity-3" data-pptx-placeholder="body" data-pptx-idx="17" data-pptx-bounds="114 458 296 28"><text id="activity-3-carrier" x="114" y="476" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{ACTIVITY_3}}</text></g>
-  <g id="owner-3" data-pptx-placeholder="body" data-pptx-idx="18" data-pptx-bounds="420 458 78 28"><text id="owner-3-carrier" x="459" y="476" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{OWNER_3}}</text></g>
-  <g id="due-3" data-pptx-placeholder="body" data-pptx-idx="19" data-pptx-bounds="506 458 66 28"><text id="due-3-carrier" x="539" y="476" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{DUE_3}}</text></g>
-  <g id="status-3" data-pptx-placeholder="body" data-pptx-idx="20" data-pptx-bounds="580 458 52 28"><text id="status-3-carrier" x="606" y="477" font-size="14" font-weight="700" fill="#D97706" text-anchor="middle" data-pptx-carrier="true">{{STATUS_3}}</text></g>
+  <g id="activity-3" data-pptx-placeholder="body" data-pptx-idx="17" data-pptx-bounds="114 457 296 28"><text id="activity-3-carrier" x="114" y="476" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{ACTIVITY_3}}</text></g>
+  <g id="owner-3" data-pptx-placeholder="body" data-pptx-idx="18" data-pptx-bounds="420 457 78 28"><text id="owner-3-carrier" x="459" y="476" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{OWNER_3}}</text></g>
+  <g id="due-3" data-pptx-placeholder="body" data-pptx-idx="19" data-pptx-bounds="506 457 66 28"><text id="due-3-carrier" x="539" y="476" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{DUE_3}}</text></g>
+  <g id="status-3" data-pptx-placeholder="body" data-pptx-idx="20" data-pptx-bounds="580 457 52 28"><text id="status-3-carrier" x="606" y="476" font-size="14" font-weight="700" fill="#D97706" text-anchor="middle" data-pptx-carrier="true">{{STATUS_3}}</text></g>
   <g id="next-focus" data-pptx-placeholder="body" data-pptx-idx="21" data-pptx-bounds="90 540 532 64"><text id="next-focus-carrier" x="90" y="560" font-size="13" fill="#3A3838" data-pptx-carrier="true">{{NEXT_FOCUS}}</text></g>
-  <g id="milestone-1" data-pptx-placeholder="body" data-pptx-idx="22" data-pptx-bounds="660 370 252 28"><text id="milestone-1-carrier" x="660" y="388" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{MILESTONE_1}}</text></g>
-  <g id="ms-baseline-1" data-pptx-placeholder="body" data-pptx-idx="23" data-pptx-bounds="924 370 94 28"><text id="ms-baseline-1-carrier" x="971" y="388" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{MS_BASELINE_1}}</text></g>
-  <g id="ms-forecast-1" data-pptx-placeholder="body" data-pptx-idx="24" data-pptx-bounds="1026 370 94 28"><text id="ms-forecast-1-carrier" x="1073" y="388" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{MS_FORECAST_1}}</text></g>
-  <g id="ms-var-1" data-pptx-placeholder="body" data-pptx-idx="25" data-pptx-bounds="1128 370 92 28"><text id="ms-var-1-carrier" x="1174" y="388" font-size="12" font-weight="700" fill="#00B050" text-anchor="middle" data-pptx-carrier="true">{{MS_VAR_1}}</text></g>
+  <g id="milestone-1" data-pptx-placeholder="body" data-pptx-idx="22" data-pptx-bounds="660 371 252 28"><text id="milestone-1-carrier" x="660" y="390" font-size="12" fill="#1A1818" data-pptx-carrier="true">{{MILESTONE_1}}</text></g>
+  <g id="ms-baseline-1" data-pptx-placeholder="body" data-pptx-idx="23" data-pptx-bounds="924 371 94 28"><text id="ms-baseline-1-carrier" x="971" y="390" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{MS_BASELINE_1}}</text></g>
+  <g id="ms-forecast-1" data-pptx-placeholder="body" data-pptx-idx="24" data-pptx-bounds="1026 371 94 28"><text id="ms-forecast-1-carrier" x="1073" y="390" font-size="12" fill="#1A1818" text-anchor="middle" data-pptx-carrier="true">{{MS_FORECAST_1}}</text></g>
+  <g id="ms-var-1" data-pptx-placeholder="body" data-pptx-idx="25" data-pptx-bounds="1128 371 92 28"><text id="ms-var-1-carrier" x="1174" y="390" font-size="12" font-weight="700" fill="#00B050" text-anchor="middle" data-pptx-carrier="true">{{MS_VAR_1}}</text></g>
   <g id="risk-1-type" data-pptx-placeholder="body" data-pptx-idx="26" data-pptx-bounds="668 462 110 34"><text id="risk-1-type-carrier" x="668" y="482" font-size="13" font-weight="700" fill="#DC2626" data-pptx-carrier="true">{{RISK_1_TYPE}}</text></g>
   <g id="risk-1-desc" data-pptx-placeholder="body" data-pptx-idx="27" data-pptx-bounds="784 462 424 44"><text id="risk-1-desc-carrier" x="784" y="482" font-size="13" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{RISK_1_DESC}}</text></g>
-  <g id="risk-1-mitigation" data-pptx-placeholder="body" data-pptx-idx="28" data-pptx-bounds="668 544 540 58"><text id="risk-1-mitigation-carrier" x="668" y="564" font-size="13" fill="#3A3838" data-pptx-carrier="true">{{RISK_1_MITIGATION}}</text></g>
+  <g id="risk-1-mitigation" data-pptx-placeholder="body" data-pptx-idx="28" data-pptx-bounds="680 542 520 50"><text id="risk-1-mitigation-carrier" x="680" y="562" font-size="13" fill="#3A3838" data-pptx-carrier="true">{{RISK_1_MITIGATION}}</text></g>
   <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="72 630 1050 22"><text id="source-carrier" x="72" y="645" font-size="12" fill="#9B9B9B" data-pptx-carrier="true">{{SOURCE}}</text></g>
   <g id="bottom-nav" data-pptx-bounds="72 664 1044 30">
     <a href="#slide-2"><g id="nav-pill-1"><rect x="72" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="195" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">01 概览与目标</text></g></a>

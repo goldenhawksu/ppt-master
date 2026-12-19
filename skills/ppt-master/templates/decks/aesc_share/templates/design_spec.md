@@ -60,7 +60,7 @@ Aligned strictly with the CTS department PPT standardization guide (`黑白灰�
 | Accent Gold | `#B78E52` | Restrained emphasis: eyebrow dash, edge notch, active borders, Layer highlights, energy lines, chapter numerals |
 | Muted Ink | `#6E6C69` | Eyebrow section labels, inactive navigation text, captions, scope notes |
 | Chrome Gray | `#9B9B9B` | Source footnotes, minor metadata, architectural connector lines |
-| Soft Surfaces | `#F2F0EE` / `#F5F5F4` / `#F7F9FA` | Left architectural strip, summary/metric/nav panels, framed equipment visual containers |
+| Soft Surfaces | `#F2F0EE` / `#F5F3EE` / `#F7F6F3` / `#F5F5F4` | BCG 4-layer tonal hierarchy in CTS palette: warm gold-tint synthesis strips (`#F5F3EE`), stone framing surfaces (`#F7F6F3`), and left architectural strip (`#F2F0EE`) |
 | Hairline Rules | `#D2D0CD` / `#E5E5E3` | Header/footer separators, card outlines, table gridlines |
 | PMO Status Green *(restricted)* | `#00B050` | **Only** for explicit `ON TRACK` / positive variance status marks on `04e`, `04f`, `04g` |
 | PMO Caution Amber *(restricted)* | `#D97706` | **Only** for explicit `AT RISK` / monitor status marks on `04f`, `04g` |
@@ -87,7 +87,8 @@ Root bilingual stack across all prototypes: `Arial, "Microsoft YaHei", sans-seri
 
 ## IV. Signature Design Elements
 
-- **CTS architectural frame**: `14 px` left vertical strip (`#F2F0EE`) capped with `#3A3838` (`h = 68`) and a `#B78E52` gold notch (`y = 68, h = 6`), paired with top-right `logo_aesc_cts.png` (`x = 1040, y = 18, 184 × 27`) on slides 1–13 and bottom-center on `05_ending`.
+- **BCG 4-layer tonal depth in CTS 黑白灰金**: zero bare floating text and zero dark blue — (1) Deep Charcoal Ink `#1A1818` anchor headers/banners paired with crisp `#B78E52` gold accent rules, (2) Warm Gold-Tint `#F5F3EE` synthesis strips and micro-headers, (3) Elevated `#FFFFFF` framed cards (`1–1.2px #D2D0CD` stroke) atop subtle `#F7F6F3` stages, and (4) solid `#1A1818` or gold-accented bottom synthesis bar anchoring the key takeaway above `{{SOURCE}}`.
+- **CTS architectural frame**: `14 px` left vertical strip (`#F2F0EE`) capped with `#1A1818` (`h = 68`) and a `#B78E52` gold notch (`y = 68, h = 6`), top `#1A1818` hairline on cover/closing, paired with top-right `logo_aesc_cts.png` (`x = 1040, y = 18, 184 × 27`) on slides 1–13 and bottom-center on `05_ending`.
 - **Interactive bottom chapter bar (`#slide-N` jumps)**: Slide-local `<g id="bottom-nav">` at `y = 664..694` carrying 4 rounded navigation capsules (`01 概览与目标` → `#slide-2`, `02 架构与设备` → `#slide-7`, `03 进度与甘特` → `#slide-9`, `04 总结与详情` → `#slide-12`) plus `{{PAGE_NUM}}` at bottom right (`x = 1224, y = 684`). Downstream decks retarget `#slide-N` anchors strictly to actual 1-based slide indices of the generated deck.
 - **Interactive `IMAGE DETAIL` zoom (`04i`)**: dedicated full-canvas (`1112 × 540`) detail page with `{{IMAGE_CAPTION}}` and a clickable `← Back` capsule (`<a href="#slide-N">`) returning directly to the parent overview/equipment slide (`04c` / `04b`).
 - **Pre-delivery CTS QA discipline**: verify zero confidential customer data leaks in shared materials, confirm real schedule dates and parameter scopes, and check hyperlink targets match final slide numbers before export.

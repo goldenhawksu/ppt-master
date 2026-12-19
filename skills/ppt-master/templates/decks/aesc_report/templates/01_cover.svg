@@ -5,9 +5,18 @@
   data-pptx-layout="aesc_report_cover" data-pptx-layout-name="AESC Report · Cover">
   <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
   <image id="cover-photo" href="../images/cover.jpg" x="0" y="44" width="1280" height="534" preserveAspectRatio="xMidYMid slice" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="cover-strip-rule" x1="0" y1="44" x2="1280" y2="44" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="97" data-pptx-bounds="24 8 280 32">
-    <text id="brand-label-carrier" data-pptx-carrier="true" x="24" y="28" fill="#1A1818" font-size="16" font-weight="700" letter-spacing="2">{{BRAND_LABEL}}</text>
+  <line id="cover-strip-rule" x1="0" y1="44" x2="1280" y2="44" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-top-accent" x="0" y="0" width="1280" height="4" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-author-accent" x="56" y="598" width="5" height="86" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-rhythm-bar-1" x="1088" y="616" width="68" height="4" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-rhythm-bar-2" x="1164" y="616" width="12" height="4" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-rhythm-bar-3" x="1184" y="616" width="40" height="4" fill="#CBD5E1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-cat-bg" x="980" y="11" width="244" height="24" rx="12" fill="#EFF4FA" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="97" data-pptx-bounds="24 8 280 30">
+    <text id="brand-label-carrier" data-pptx-carrier="true" x="24" y="28" fill="#0F243E" font-size="16" font-weight="700" letter-spacing="2">{{BRAND_LABEL}}</text>
+  </g>
+  <g id="cover-category" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="990 11 224 24">
+    <text id="cover-category-carrier" data-pptx-carrier="true" x="1102" y="27" text-anchor="middle" fill="#0F243E" font-size="11.5" font-weight="700">{{DOC_CATEGORY}}</text>
   </g>
   <g id="cover-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="60 124 1100 100">
     <text id="cover-title-carrier" data-pptx-carrier="true" x="60" y="180" fill="#FFFFFF" font-size="56" font-weight="700">{{TITLE}}</text>
@@ -15,10 +24,10 @@
   <g id="cover-subtitle" data-pptx-placeholder="subtitle" data-pptx-idx="1" data-pptx-bounds="60 242 1100 76">
     <text id="cover-subtitle-carrier" data-pptx-carrier="true" x="60" y="270" fill="#FFFFFF" font-size="24">{{SUBTITLE}}</text>
   </g>
-  <g id="cover-author" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="56 604 1168 46">
-    <text id="cover-author-carrier" data-pptx-carrier="true" x="56" y="636" fill="#1A1818" font-size="28" font-weight="700">{{AUTHOR}}</text>
+  <g id="cover-author" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="78 598 920 46">
+    <text id="cover-author-carrier" data-pptx-carrier="true" x="78" y="630" fill="#0F172A" font-size="26" font-weight="700">{{AUTHOR}}</text>
   </g>
-  <g id="cover-date" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="56 654 1168 32">
-    <text id="cover-date-carrier" data-pptx-carrier="true" x="56" y="674" fill="#3A3838" font-size="16">{{DATE}}</text>
+  <g id="cover-date" data-pptx-placeholder="date" data-pptx-idx="3" data-pptx-bounds="78 650 920 34">
+    <text id="cover-date-carrier" data-pptx-carrier="true" x="78" y="672" fill="#475569" font-size="16">{{DATE}}</text>
   </g>
 </svg>

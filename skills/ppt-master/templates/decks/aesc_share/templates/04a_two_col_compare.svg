@@ -5,32 +5,39 @@
   data-pptx-layout="aesc_share_two_col_compare" data-pptx-layout-name="AESC Share · Two-Column Comparison">
   <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
   <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <image id="header-logo" href="../images/logo_aesc_cts.png" x="1040" y="18" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="eyebrow-dash" x="72" y="34" width="24" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <line id="header-hairline" x1="340" y1="36" x2="980" y2="36" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
   <circle id="header-node-l" cx="340" cy="36" r="2.5" fill="#9B9B9B" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <circle id="header-node-r" cx="980" cy="36" r="4" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="title-divider" x1="72" y1="128" x2="1224" y2="128" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="col-left-card" x="72" y="148" width="554" height="392" rx="4" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="col-left-top" x="72" y="148" width="554" height="6" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="col-left-rule" x1="96" y1="208" x2="602" y2="208" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="col-right-card" x="670" y="148" width="554" height="392" rx="4" fill="#F5F5F4" stroke="#B78E52" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="col-right-top" x="670" y="148" width="554" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="col-right-rule" x1="694" y1="208" x2="1200" y2="208" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="takeaway-bg" x="72" y="556" width="1152" height="60" rx="4" fill="#F5F5F4" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="takeaway-bar" x="72" y="556" width="5" height="60" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="takeaway-lbl" x="96" y="592" font-size="16" font-weight="700" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false">要点总结</text>
+  <circle id="header-node-r" cx="980" cy="36" r="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-divider" x1="72" y1="128" x2="1224" y2="128" stroke="#1A1818" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-divider-gold" x="72" y="126.5" width="120" height="3" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="col-left-card" x="72" y="148" width="548" height="390" rx="4" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="col-left-hdr" x="72" y="148" width="548" height="58" rx="4" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="col-left-hdr-flat" x="72" y="192" width="548" height="14" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="col-right-card" x="676" y="148" width="548" height="390" rx="4" fill="#F7F6F3" stroke="#B78E52" stroke-width="1.6" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="col-right-hdr" x="676" y="148" width="548" height="58" rx="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="col-right-hdr-flat" x="676" y="192" width="548" height="14" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="col-right-gold" x="676" y="206" width="548" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="col-right-pill" x="1116" y="165" width="88" height="24" rx="12" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="col-right-pill-lbl" x="1160" y="181" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">FOCUS</text>
+  <circle id="vs-badge" cx="648" cy="342" r="20" fill="#1A1818" stroke="#B78E52" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="vs-badge-txt" x="648" y="348" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">→</text>
+  <rect id="takeaway-bg" x="72" y="556" width="1152" height="60" rx="4" fill="#F5F3EE" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="takeaway-bar" x="72" y="556" width="6" height="60" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="takeaway-pill" x="94" y="572" width="90" height="28" rx="14" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="takeaway-lbl" x="139" y="591" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" data-pptx-layer="layout" data-pptx-editable="false">要点总结</text>
   <line id="bottom-nav-rule" x1="72" y1="654" x2="1224" y2="654" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
   <g id="section-name" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="104 24 228 24"><text id="section-name-carrier" x="104" y="40" font-size="14" fill="#6E6C69" data-pptx-carrier="true">{{SECTION_NAME}}</text></g>
   <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 48 1152 46"><text id="page-title-carrier" x="72" y="80" font-size="32" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
   <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="2" data-pptx-bounds="72 96 1152 28"><text id="key-message-carrier" x="72" y="114" font-size="18" fill="#3A3838" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
-  <g id="col-left-title" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="96 164 506 38"><text id="col-left-title-carrier" x="96" y="192" font-size="22" font-weight="700" fill="#3A3838" data-pptx-carrier="true">{{LEFT_TITLE}}</text></g>
-  <g id="col-right-title" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="694 164 506 38"><text id="col-right-title-carrier" x="694" y="192" font-size="22" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{RIGHT_TITLE}}</text></g>
-  <g id="col-left-body" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-bounds="96 224 506 300"><text id="col-left-body-carrier" x="96" y="250" font-size="18" fill="#3A3838" data-pptx-carrier="true">{{LEFT_CONTENT}}</text></g>
-  <g id="col-right-body" data-pptx-placeholder="object" data-pptx-idx="6" data-pptx-bounds="694 224 506 300"><text id="col-right-body-carrier" x="694" y="250" font-size="18" fill="#1A1818" data-pptx-carrier="true">{{RIGHT_CONTENT}}</text></g>
-  <g id="takeaway" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="192 568 1008 36"><text id="takeaway-carrier" x="192" y="592" font-size="18" fill="#1A1818" data-pptx-carrier="true">{{TAKEAWAY}}</text></g>
+  <g id="col-left-title" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="96 160 500 36"><text id="col-left-title-carrier" x="96" y="185" font-size="21" font-weight="700" fill="#FFFFFF" data-pptx-carrier="true">{{LEFT_TITLE}}</text></g>
+  <g id="col-right-title" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="700 160 400 36"><text id="col-right-title-carrier" x="700" y="185" font-size="21" font-weight="700" fill="#FFFFFF" data-pptx-carrier="true">{{RIGHT_TITLE}}</text></g>
+  <g id="col-left-body" data-pptx-placeholder="object" data-pptx-idx="5" data-pptx-bounds="96 226 500 296"><text id="col-left-body-carrier" x="96" y="256" font-size="18" fill="#3A3838" data-pptx-carrier="true">{{LEFT_CONTENT}}</text></g>
+  <g id="col-right-body" data-pptx-placeholder="object" data-pptx-idx="6" data-pptx-bounds="700 226 500 296"><text id="col-right-body-carrier" x="700" y="256" font-size="18" fill="#1A1818" data-pptx-carrier="true">{{RIGHT_CONTENT}}</text></g>
+  <g id="takeaway" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="204 568 996 36"><text id="takeaway-carrier" x="204" y="592" font-size="17" font-weight="700" fill="#1A1818" data-pptx-carrier="true">{{TAKEAWAY}}</text></g>
   <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="72 630 1050 22"><text id="source-carrier" x="72" y="645" font-size="12" fill="#9B9B9B" data-pptx-carrier="true">{{SOURCE}}</text></g>
   <g id="bottom-nav" data-pptx-bounds="72 664 1044 30">
     <a href="#slide-2"><g id="nav-pill-1"><rect x="72" y="664" width="246" height="30" rx="15" fill="#F5F5F4" stroke="#D2D0CD" stroke-width="1"/><text x="195" y="683" font-size="12" fill="#6E6C69" text-anchor="middle">01 概览与目标</text></g></a>

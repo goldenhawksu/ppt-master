@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Arial, &quot;Microsoft YaHei&quot;, sans-serif"
+  data-pptx-master="aesc_report_master" data-pptx-master-name="AESC Work Report"
+  data-pptx-layout="aesc_report_matrix_strategy" data-pptx-layout-name="AESC Report · Strategic Matrix">
+  <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
+  <line id="header-divider-320" x1="320" y1="10" x2="320" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="header-divider-640" x1="640" y1="10" x2="640" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="header-divider-1120" x1="1120" y1="10" x2="1120" y2="28" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="header-domain" x="480" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
+  <text id="header-confidential" x="880" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
+  <line id="header-bottom" x1="0" y1="38" x2="1280" y2="38" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-accent" x="56" y="54" width="5" height="40" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-accent-tip" x="56" y="54" width="5" height="16" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-separator" x1="56" y1="142" x2="1224" y2="142" stroke="#0F243E" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="matrix-bg" x="56" y="158" width="680" height="442" rx="6" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="matrix-cross-v" x1="396" y1="158" x2="396" y2="600" stroke="#FFFFFF" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="matrix-cross-h" x1="56" y1="379" x2="736" y2="379" stroke="#FFFFFF" stroke-width="3" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="rail-hdr" x="756" y="158" width="468" height="48" rx="6" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="rail-hdr-fix" x="756" y="190" width="468" height="16" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="row-card-1" x="756" y="216" width="468" height="88" rx="6" fill="#EFF4FA" stroke="#BFDBFE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="row-bar-1" x="756" y="216" width="5" height="88" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="row-div-1" x1="922" y1="232" x2="922" y2="288" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="row-card-2" x="756" y="314" width="468" height="88" rx="6" fill="#F8FAFC" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="row-bar-2" x="756" y="314" width="5" height="88" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="row-div-2" x1="922" y1="330" x2="922" y2="386" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="row-card-3" x="756" y="412" width="468" height="88" rx="6" fill="#F8FAFC" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="row-bar-3" x="756" y="412" width="5" height="88" fill="#10A37F" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="row-div-3" x1="922" y1="428" x2="922" y2="484" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="row-card-4" x="756" y="510" width="468" height="88" rx="6" fill="#F8FAFC" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="row-bar-4" x="756" y="510" width="5" height="88" fill="#64748B" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="row-div-4" x1="922" y1="526" x2="922" y2="582" stroke="#CBD5E1" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="takeaway-bg" x="56" y="614" width="1168" height="46" rx="6" fill="#EFF4FA" stroke="#BFDBFE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="takeaway-bar" x="56" y="614" width="6" height="46" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="97" data-pptx-bounds="24 6 280 28"><text id="brand-label-carrier" data-pptx-carrier="true" x="24" y="24" fill="#1A1818" font-size="16" font-weight="700" letter-spacing="2">{{BRAND_LABEL}}</text></g>
+  <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1140 6 120 28"><text id="page-number-carrier" data-pptx-carrier="true" x="1200" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13">{{PAGE_NUM}}</text></g>
+  <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 48 1152 46"><text id="page-title-carrier" x="72" y="82" font-size="30" font-weight="700" fill="#0F172A" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+  <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="72 98 1152 34"><text id="key-message-carrier" x="72" y="122" font-size="18" fill="#475569" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
+  <g id="matrix-visual-slot" data-pptx-placeholder="object" data-pptx-idx="2" data-pptx-binding="proxy" data-pptx-bounds="64 166 664 426"><g id="matrix-visual">
+    <text x="86" y="196" font-size="16" font-weight="700" fill="#0F243E">Star · 重点投入</text>
+    <circle cx="290" cy="252" r="44" fill="#0F243E" fill-opacity="0.9"/>
+    <text x="290" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Core A</text>
+    <rect x="86" y="324" width="112" height="28" rx="14" fill="#0F243E"/>
+    <text x="142" y="342" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">优先扩张</text>
+    <text x="418" y="196" font-size="16" font-weight="700" fill="#2563EB">Build · 试点验证</text>
+    <circle cx="622" cy="260" r="34" fill="#2563EB" fill-opacity="0.88"/>
+    <text x="622" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Bet B</text>
+    <rect x="418" y="324" width="112" height="28" rx="14" fill="#2563EB"/>
+    <text x="474" y="342" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">小步试点</text>
+    <text x="86" y="416" font-size="16" font-weight="700" fill="#10A37F">Anchor · 稳定现金</text>
+    <circle cx="290" cy="480" r="38" fill="#10A37F" fill-opacity="0.85"/>
+    <text x="290" y="485" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Base C</text>
+    <rect x="86" y="544" width="112" height="28" rx="14" fill="#10A37F"/>
+    <text x="142" y="562" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">持续变现</text>
+    <text x="418" y="416" font-size="16" font-weight="700" fill="#64748B">Enable · 入口杠杆</text>
+    <circle cx="622" cy="488" r="26" fill="#64748B" fill-opacity="0.85"/>
+    <text x="622" y="493" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">D</text>
+    <rect x="418" y="544" width="112" height="28" rx="14" fill="#64748B"/>
+    <text x="474" y="562" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">控本增效</text>
+  </g></g>
+  <g id="rail-title" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="780 166 420 34"><text id="rail-title-carrier" x="780" y="188" font-size="17" font-weight="700" fill="#FFFFFF" data-pptx-carrier="true">{{RAIL_TITLE}}</text></g>
+  <g id="row-1-label" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="772 228 140 64"><text id="row-1-label-carrier" x="772" y="254" font-size="15" font-weight="700" fill="#0F243E" data-pptx-carrier="true">{{ROW_1_LABEL}}</text></g>
+  <g id="row-1-action" data-pptx-placeholder="body" data-pptx-idx="5" data-pptx-bounds="936 228 272 64"><text id="row-1-action-carrier" x="936" y="252" font-size="13" fill="#334155" data-pptx-carrier="true">{{ROW_1_ACTION}}</text></g>
+  <g id="row-2-label" data-pptx-placeholder="body" data-pptx-idx="6" data-pptx-bounds="772 326 140 64"><text id="row-2-label-carrier" x="772" y="352" font-size="15" font-weight="700" fill="#2563EB" data-pptx-carrier="true">{{ROW_2_LABEL}}</text></g>
+  <g id="row-2-action" data-pptx-placeholder="body" data-pptx-idx="7" data-pptx-bounds="936 326 272 64"><text id="row-2-action-carrier" x="936" y="350" font-size="13" fill="#334155" data-pptx-carrier="true">{{ROW_2_ACTION}}</text></g>
+  <g id="row-3-label" data-pptx-placeholder="body" data-pptx-idx="8" data-pptx-bounds="772 424 140 64"><text id="row-3-label-carrier" x="772" y="450" font-size="15" font-weight="700" fill="#059669" data-pptx-carrier="true">{{ROW_3_LABEL}}</text></g>
+  <g id="row-3-action" data-pptx-placeholder="body" data-pptx-idx="9" data-pptx-bounds="936 424 272 64"><text id="row-3-action-carrier" x="936" y="448" font-size="13" fill="#334155" data-pptx-carrier="true">{{ROW_3_ACTION}}</text></g>
+  <g id="row-4-label" data-pptx-placeholder="body" data-pptx-idx="10" data-pptx-bounds="772 522 140 64"><text id="row-4-label-carrier" x="772" y="548" font-size="15" font-weight="700" fill="#475569" data-pptx-carrier="true">{{ROW_4_LABEL}}</text></g>
+  <g id="row-4-action" data-pptx-placeholder="body" data-pptx-idx="11" data-pptx-bounds="936 522 272 64"><text id="row-4-action-carrier" x="936" y="546" font-size="13" fill="#334155" data-pptx-carrier="true">{{ROW_4_ACTION}}</text></g>
+  <g id="matrix-takeaway" data-pptx-placeholder="body" data-pptx-idx="12" data-pptx-bounds="80 622 1122 30"><text id="matrix-takeaway-carrier" x="80" y="642" font-size="14" font-weight="700" fill="#0F243E" data-pptx-carrier="true">{{MATRIX_TAKEAWAY}}</text></g>
+  <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="56 672 1168 28"><text id="source-carrier" x="56" y="690" font-size="12" fill="#9B9B9B" data-pptx-carrier="true">{{SOURCE}}</text></g>
+</svg>

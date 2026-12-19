@@ -11,38 +11,46 @@
   <text id="header-domain" x="480" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">aesc-group.com</text>
   <text id="header-confidential" x="880" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13" data-pptx-layer="layout" data-pptx-editable="false">document level : confidential</text>
   <line id="header-bottom" x1="0" y1="38" x2="1280" y2="38" stroke="#DDDDDD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="title-accent" x="56" y="62" width="5" height="36" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="title-underline" x1="76" y1="116" x2="276" y2="116" stroke="#2563EB" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="title-separator" x1="56" y1="184" x2="1224" y2="184" stroke="#EEEEEE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="bridge-takeaway-rule" x1="56" y1="592" x2="1224" y2="592" stroke="#2563EB" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-accent" x="56" y="54" width="5" height="40" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="title-accent-tip" x="56" y="54" width="5" height="16" fill="#2563EB" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="title-separator" x1="56" y1="142" x2="1224" y2="142" stroke="#0F243E" stroke-width="1.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="bridge-strip-bg" x="56" y="158" width="1168" height="44" rx="6" fill="#F4F7FA" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="bridge-strip-pill" x="72" y="168" width="116" height="24" rx="12" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="bridge-strip-lbl" x="130" y="184" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">BRIDGE SUMMARY</text>
+  <rect id="bridge-panel" x="56" y="216" width="1168" height="364" rx="6" fill="#FFFFFF" stroke="#DCE3EB" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="bridge-takeaway-bg" x="56" y="594" width="1168" height="62" rx="6" fill="#EFF4FA" stroke="#BFDBFE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="bridge-takeaway-bar" x="56" y="594" width="6" height="62" fill="#0F243E" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="bridge-takeaway-lbl" x="80" y="629" fill="#2563EB" font-size="13" font-weight="700" data-pptx-layer="layout" data-pptx-editable="false">归因结论</text>
+  <line id="bridge-takeaway-sep" x1="156" y1="610" x2="156" y2="640" stroke="#BFDBFE" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
   <g id="brand-label" data-pptx-placeholder="body" data-pptx-idx="97" data-pptx-bounds="24 6 280 28">
     <text id="brand-label-carrier" data-pptx-carrier="true" x="24" y="24" fill="#1A1818" font-size="16" font-weight="700" letter-spacing="2">{{BRAND_LABEL}}</text>
   </g>
   <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1140 6 120 28">
     <text id="page-number-carrier" data-pptx-carrier="true" x="1200" y="24" text-anchor="middle" fill="#9B9B9B" font-size="13">{{PAGE_NUM}}</text>
   </g>
-  <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="76 60 1148 52"><text id="page-title-carrier" x="76" y="94" font-size="32" fill="#1A1818" font-weight="700" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
-  <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="76 132 1148 40"><text id="key-message-carrier" x="76" y="154" font-size="20" fill="#374151" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
-  <g id="bridge-evidence-slot" data-pptx-placeholder="chart" data-pptx-idx="2" data-pptx-bounds="56 214 1168 354"><g id="bridge-evidence" data-pptx-carrier="true" data-pptx-replace-with="chart" data-pptx-native-authority="json" data-viz-intent="flow" data-viz-chart="waterfall_chart" data-viz-title="page-title-carrier" data-viz-source="source-carrier"><metadata type="application/json">{&quot;type&quot;: &quot;waterfall&quot;, &quot;categories&quot;: [&quot;Baseline&quot;, &quot;Freight&quot;, &quot;Rework&quot;, &quot;Mix&quot;, &quot;Current&quot;], &quot;values&quot;: [120, -18, -12, 6, 96], &quot;subtotals&quot;: [0, 4], &quot;style&quot;: {&quot;colors&quot;: [&quot;#2563EB&quot;, &quot;#6B7280&quot;, &quot;#374151&quot;], &quot;font_family&quot;: &quot;Arial&quot;, &quot;axis_font_size&quot;: 16, &quot;text_color&quot;: &quot;#374151&quot;, &quot;axis_color&quot;: &quot;#DDDDDD&quot;, &quot;grid_color&quot;: &quot;#EEEEEE&quot;, &quot;chart_area_fill&quot;: &quot;#FFFFFF&quot;, &quot;plot_area_fill&quot;: &quot;#FFFFFF&quot;, &quot;note_font_size&quot;: 12}, &quot;name&quot;: &quot;bridge-evidence&quot;, &quot;x&quot;: 56, &quot;y&quot;: 214, &quot;width&quot;: 1168, &quot;height&quot;: 354}</metadata>
-  <rect id="bridge-bar-0" x="150" y="270" width="112" height="240" fill="#374151"/>
-  <text id="bridge-value-0" x="206" y="256" font-size="22" fill="#374151" text-anchor="middle" font-weight="700">120</text>
-  <text id="bridge-category-0" x="206" y="540" font-size="18" fill="#374151" text-anchor="middle">Baseline</text>
-  <rect id="bridge-bar-1" x="360" y="270" width="112" height="36" fill="#2563EB"/>
-  <text id="bridge-value-1" x="416" y="256" font-size="22" fill="#374151" text-anchor="middle" font-weight="700">-18</text>
-  <text id="bridge-category-1" x="416" y="540" font-size="18" fill="#374151" text-anchor="middle">Freight</text>
-  <line id="bridge-connector-1" x1="472" y1="306" x2="570" y2="306" stroke="#DDDDDD" stroke-width="1"/>
-  <rect id="bridge-bar-2" x="570" y="306" width="112" height="24" fill="#2563EB"/>
-  <text id="bridge-value-2" x="626" y="292" font-size="22" fill="#374151" text-anchor="middle" font-weight="700">-12</text>
-  <text id="bridge-category-2" x="626" y="540" font-size="18" fill="#374151" text-anchor="middle">Rework</text>
-  <line id="bridge-connector-2" x1="682" y1="330" x2="780" y2="330" stroke="#DDDDDD" stroke-width="1"/>
-  <rect id="bridge-bar-3" x="780" y="318" width="112" height="12" fill="#2563EB"/>
-  <text id="bridge-value-3" x="836" y="304" font-size="22" fill="#374151" text-anchor="middle" font-weight="700">+6</text>
-  <text id="bridge-category-3" x="836" y="540" font-size="18" fill="#374151" text-anchor="middle">Mix</text>
-  <line id="bridge-connector-3" x1="892" y1="318" x2="990" y2="318" stroke="#DDDDDD" stroke-width="1"/>
-  <rect id="bridge-bar-4" x="990" y="318" width="112" height="192" fill="#374151"/>
-  <text id="bridge-value-4" x="1046" y="304" font-size="22" fill="#374151" text-anchor="middle" font-weight="700">96</text>
-  <text id="bridge-category-4" x="1046" y="540" font-size="18" fill="#374151" text-anchor="middle">Current</text>
-  <text id="bridge-demo" x="56" y="564" font-size="12" fill="#6B7280">Illustrative units; 120 - 18 - 12 + 6 = 96</text></g></g>
-  <g id="bridge-takeaway" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="56 606 1168 46"><text id="bridge-takeaway-carrier" x="56" y="630" font-size="24" fill="#2563EB" font-weight="700" data-pptx-carrier="true">{{BRIDGE_TAKEAWAY}}</text></g>
-  <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="56 672 1168 28"><text id="source-carrier" x="56" y="688" font-size="12" fill="#6B7280" data-pptx-carrier="true">{{SOURCE}}</text></g>
+  <g id="page-title" data-pptx-placeholder="title" data-pptx-idx="0" data-pptx-bounds="72 48 1152 46"><text id="page-title-carrier" x="72" y="82" font-size="30" fill="#0F172A" font-weight="700" data-pptx-carrier="true">{{PAGE_TITLE}}</text></g>
+  <g id="key-message" data-pptx-placeholder="body" data-pptx-idx="1" data-pptx-bounds="72 98 1152 34"><text id="key-message-carrier" x="72" y="122" font-size="18" fill="#475569" data-pptx-carrier="true">{{KEY_MESSAGE}}</text></g>
+  <g id="bridge-summary" data-pptx-placeholder="body" data-pptx-idx="4" data-pptx-bounds="204 166 1000 28"><text id="bridge-summary-carrier" x="204" y="185" font-size="14" font-weight="700" fill="#0F243E" data-pptx-carrier="true">{{BRIDGE_SUMMARY}}</text></g>
+  <g id="bridge-evidence-slot" data-pptx-placeholder="chart" data-pptx-idx="2" data-pptx-bounds="76 226 1128 344"><g id="bridge-evidence" data-pptx-carrier="true" data-pptx-replace-with="chart" data-pptx-native-authority="json" data-viz-intent="flow" data-viz-chart="waterfall_chart" data-viz-title="page-title-carrier" data-viz-source="source-carrier"><metadata type="application/json">{&quot;type&quot;: &quot;waterfall&quot;, &quot;categories&quot;: [&quot;Baseline&quot;, &quot;Freight&quot;, &quot;Rework&quot;, &quot;Mix&quot;, &quot;Current&quot;], &quot;values&quot;: [120, -18, -12, 6, 96], &quot;subtotals&quot;: [0, 4], &quot;style&quot;: {&quot;colors&quot;: [&quot;#2563EB&quot;, &quot;#64748B&quot;, &quot;#0F243E&quot;], &quot;font_family&quot;: &quot;Arial&quot;, &quot;axis_font_size&quot;: 15, &quot;text_color&quot;: &quot;#334155&quot;, &quot;axis_color&quot;: &quot;#CBD5E1&quot;, &quot;grid_color&quot;: &quot;#EDF1F6&quot;, &quot;chart_area_fill&quot;: &quot;#FFFFFF&quot;, &quot;plot_area_fill&quot;: &quot;#FFFFFF&quot;, &quot;note_font_size&quot;: 12}, &quot;name&quot;: &quot;bridge-evidence&quot;, &quot;x&quot;: 76, &quot;y&quot;: 226, &quot;width&quot;: 1128, &quot;height&quot;: 344}</metadata>
+  <rect id="bridge-bar-0" x="150" y="276" width="112" height="226" rx="2" fill="#0F243E"/>
+  <text id="bridge-value-0" x="206" y="262" font-size="18" fill="#0F243E" text-anchor="middle" font-weight="700">120</text>
+  <text id="bridge-category-0" x="206" y="530" font-size="15" fill="#0F172A" font-weight="700" text-anchor="middle">Baseline</text>
+  <rect id="bridge-bar-1" x="360" y="276" width="112" height="34" rx="2" fill="#2563EB"/>
+  <text id="bridge-value-1" x="416" y="262" font-size="18" fill="#2563EB" text-anchor="middle" font-weight="700">-18</text>
+  <text id="bridge-category-1" x="416" y="530" font-size="15" fill="#334155" text-anchor="middle">Freight</text>
+  <line id="bridge-connector-1" x1="472" y1="310" x2="570" y2="310" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 2"/>
+  <rect id="bridge-bar-2" x="570" y="310" width="112" height="23" rx="2" fill="#2563EB"/>
+  <text id="bridge-value-2" x="626" y="296" font-size="18" fill="#2563EB" text-anchor="middle" font-weight="700">-12</text>
+  <text id="bridge-category-2" x="626" y="530" font-size="15" fill="#334155" text-anchor="middle">Rework</text>
+  <line id="bridge-connector-2" x1="682" y1="333" x2="780" y2="333" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 2"/>
+  <rect id="bridge-bar-3" x="780" y="321" width="112" height="12" rx="2" fill="#10A37F"/>
+  <text id="bridge-value-3" x="836" y="307" font-size="18" fill="#10A37F" text-anchor="middle" font-weight="700">+6</text>
+  <text id="bridge-category-3" x="836" y="530" font-size="15" fill="#334155" text-anchor="middle">Mix</text>
+  <line id="bridge-connector-3" x1="892" y1="321" x2="990" y2="321" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 2"/>
+  <rect id="bridge-bar-4" x="990" y="321" width="112" height="181" rx="2" fill="#0F243E"/>
+  <text id="bridge-value-4" x="1046" y="307" font-size="18" fill="#0F243E" text-anchor="middle" font-weight="700">96</text>
+  <text id="bridge-category-4" x="1046" y="530" font-size="15" fill="#0F172A" font-weight="700" text-anchor="middle">Current</text>
+  <text id="bridge-demo" x="76" y="560" font-size="12" fill="#64748B">Illustrative units; 120 - 18 - 12 + 6 = 96</text></g></g>
+  <g id="bridge-takeaway" data-pptx-placeholder="body" data-pptx-idx="3" data-pptx-bounds="174 606 1030 38"><text id="bridge-takeaway-carrier" x="174" y="630" font-size="18" fill="#0F243E" font-weight="700" data-pptx-carrier="true">{{BRIDGE_TAKEAWAY}}</text></g>
+  <g id="source" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="56 672 1168 28"><text id="source-carrier" x="56" y="690" font-size="12" fill="#9B9B9B" data-pptx-carrier="true">{{SOURCE}}</text></g>
 </svg>

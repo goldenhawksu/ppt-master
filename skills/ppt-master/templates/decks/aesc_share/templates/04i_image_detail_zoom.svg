@@ -5,17 +5,26 @@
   data-pptx-layout="aesc_share_image_detail_zoom" data-pptx-layout-name="AESC Share · Image Detail Zoom">
   <rect id="master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" data-pptx-layer="master" data-pptx-editable="false"/>
   <rect id="edge-strip" x="0" y="0" width="14" height="720" fill="#F2F0EE" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#3A3838" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="edge-tab" x="0" y="0" width="14" height="68" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="edge-gold" x="0" y="68" width="14" height="6" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
   <image id="header-logo" href="../images/logo_aesc_cts.png" x="1040" y="18" width="184" height="27" preserveAspectRatio="xMidYMid meet" data-pptx-layer="layout" data-pptx-editable="false"/>
   <rect id="eyebrow-dash" x="72" y="34" width="24" height="3.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <text id="zoom-eyebrow" x="106" y="40" font-size="14" font-weight="700" fill="#3A3838" letter-spacing="1" data-pptx-layer="layout" data-pptx-editable="false">IMAGE DETAIL</text>
-  <rect id="zoom-frame" x="72" y="68" width="1152" height="572" rx="4" fill="#F7F9FA" stroke="#D2D0CD" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <line id="bottom-nav-rule" x1="72" y1="654" x2="1224" y2="654" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
-  <g id="zoom-picture" data-pptx-placeholder="picture" data-pptx-idx="0" data-pptx-bounds="92 84 1112 540"><image id="zoom-picture-carrier" href="../images/equipment_pcs.png" x="92" y="84" width="1112" height="540" preserveAspectRatio="xMidYMid meet" data-pptx-carrier="true"/></g>
-  <g id="image-caption" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="72 664 920 30"><text id="image-caption-carrier" x="72" y="684" font-size="14" fill="#3A3838" data-pptx-carrier="true">{{IMAGE_CAPTION}}</text></g>
-  <g id="zoom-back-control" data-pptx-bounds="1016 664 116 30">
-    <a href="#slide-7"><g id="zoom-back-btn"><rect x="1016" y="664" width="116" height="30" rx="15" fill="#1A1818" stroke="#B78E52" stroke-width="1"/><text x="1074" y="684" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">← Back</text></g></a>
+  <text id="zoom-eyebrow" x="106" y="40" font-size="14" font-weight="700" fill="#1A1818" letter-spacing="1.2" data-pptx-layer="layout" data-pptx-editable="false">IMAGE DETAIL  ·  LAYER 2</text>
+  <rect id="zoom-frame" x="72" y="64" width="1152" height="576" rx="4" fill="#FFFFFF" stroke="#D2D0CD" stroke-width="1.2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="zoom-hdr" x="72" y="64" width="1152" height="34" rx="4" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="zoom-hdr-flat" x="72" y="86" width="1152" height="12" fill="#1A1818" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="zoom-hdr-gold" x="72" y="98" width="1152" height="2.5" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="zoom-hdr-lbl" x="94" y="86" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.9" data-pptx-layer="layout" data-pptx-editable="false">HIGH-RESOLUTION DETAIL INSPECT  ·  CLICK ← BACK TO RETURN TO OVERVIEW</text>
+  <path id="zoom-tick-tl" d="M88 128 V114 H102" fill="none" stroke="#B78E52" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="zoom-tick-tr" d="M1194 114 H1208 V128" fill="none" stroke="#B78E52" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="zoom-tick-bl" d="M88 612 V626 H102" fill="none" stroke="#B78E52" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="zoom-tick-br" d="M1194 626 H1208 V612" fill="none" stroke="#B78E52" stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="zoom-caption-bg" x="72" y="654" width="928" height="44" rx="4" fill="#F5F3EE" stroke="#E5E5E3" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="zoom-caption-bar" x="72" y="654" width="4" height="44" fill="#B78E52" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <g id="zoom-picture" data-pptx-placeholder="picture" data-pptx-idx="0" data-pptx-bounds="98 118 1100 504"><image id="zoom-picture-carrier" href="../images/equipment_pcs.png" x="98" y="118" width="1100" height="504" preserveAspectRatio="xMidYMid meet" data-pptx-carrier="true"/></g>
+  <g id="image-caption" data-pptx-placeholder="footer" data-pptx-idx="99" data-pptx-bounds="90 662 894 28"><text id="image-caption-carrier" x="90" y="681" font-size="13.5" fill="#1A1818" data-pptx-carrier="true">{{IMAGE_CAPTION}}</text></g>
+  <g id="zoom-back-control" data-pptx-bounds="1016 660 116 32">
+    <a href="#slide-7"><g id="zoom-back-btn"><rect x="1016" y="660" width="116" height="32" rx="16" fill="#1A1818" stroke="#B78E52" stroke-width="1.4"/><text x="1074" y="681" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">← Back</text></g></a>
   </g>
-  <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1144 666 80 26"><text id="page-number-carrier" x="1224" y="684" font-size="13" fill="#6E6C69" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
+  <g id="page-number" data-pptx-placeholder="slide-number" data-pptx-idx="98" data-pptx-bounds="1144 664 80 26"><text id="page-number-carrier" x="1224" y="682" font-size="13" fill="#6E6C69" text-anchor="end" data-pptx-carrier="true">{{PAGE_NUM}}</text></g>
 </svg>
